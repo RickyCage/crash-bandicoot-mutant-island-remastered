@@ -15,6 +15,30 @@ Rediscover the classic J2ME mobile adventure on modern Windows PCs. This indepen
 
 **The original game JAR is required and is not included in this download.**
 
+## Original game and compatibility
+
+A native Windows port of Crash Bandicoot: Mutant Island, a J2ME (mobile Java) game. The port uses a native C++ runtime rather than a Java emulator, with modern display options and configurable controls.
+
+**Status:** Remastered v1.0.0 is publicly available. Please report any issues on GitHub.
+
+| Original | Launcher | You supply |
+| --- | --- | --- |
+| Nokia N80 build, 352x416, MIDlet 1.0.1 | `CrashMutantIsland.exe` | Your own compatible original `.jar` (that build) |
+
+### Original MIDlet metadata
+
+| Field | Value |
+| --- | --- |
+| MIDlet-Name | Crash Mutant Island |
+| MIDlet-Version | 1.0.1 |
+| MIDlet-Vendor | [ANDREW-LVIV] / Glu Mobile |
+| MicroEdition-Configuration | CLDC-1.0 |
+| MicroEdition-Profile | MIDP-1.0 |
+| MIDlet entry point | Crashmi |
+
+The metadata above is transcribed from the supplied original JAR manifest. Other builds are not confirmed compatible. The original game is not included; its rights remain with the respective owners.
+
+
 ## Features
 
 | Feature | Description |
