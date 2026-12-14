@@ -1,33 +1,75 @@
-# Crash Bandicoot: Mutant Island Remastered
+<p align="center"><img src="assets/banner.png" alt="Crash Bandicoot: Mutant Island Remastered" width="100%"></p>
 
-**Unofficial native Windows port by Ghost Frame.**
+<h1 align="center">Crash Bandicoot: Mutant Island Remastered</h1>
+<p align="center">An unofficial native Windows port by <strong>Ghost Frame</strong></p>
+<p align="center">
+<a href="https://github.com/RickyCage/crash-bandicoot-mutant-island-remastered/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/RickyCage/crash-bandicoot-mutant-island-remastered"></a>
+<img alt="Platform" src="https://img.shields.io/badge/platform-Windows%20x64-blue">
+<img alt="Runtime" src="https://img.shields.io/badge/runtime-Native%20C%2B%2B-orange">
+</p>
+<p align="center"><a href="https://github.com/RickyCage/crash-bandicoot-mutant-island-remastered/releases/download/v1.0.0/Crash-Mutant-Island-Remastered-v1.0.0.zip"><strong>Download for Windows</strong></a> | <a href="https://github.com/RickyCage/crash-bandicoot-mutant-island-remastered/releases">All releases</a> | <a href="#portugues-brasil">Português (Brasil)</a></p>
 
-[Download v1.0.0](https://github.com/RickyCage/crash-bandicoot-mutant-island-remastered/releases/tag/v1.0.0)
+## About
+
+Rediscover the classic J2ME mobile adventure on modern Windows PCs. This independent fan project brings the game to a native desktop runtime with modern display and input options, while aiming to preserve the original gameplay and visual identity.
+
+**The original game JAR is required and is not included in this download.**
 
 ## Features
 
-- Native Windows 64-bit execution, no JVM required
-- Windowed, maximized and fullscreen modes
-- Keyboard and Xbox controller support with customizable mappings
-- Integrated sound, display and controls settings
-- Original, Bilinear, CRT, FSR 1 and CAS filters
-- English and Brazilian Portuguese launcher
+| Feature | Description |
+| --- | --- |
+| Native execution | Windows 64-bit, no JVM required |
+| Display | Windowed, maximized and fullscreen modes |
+| Widescreen | 16:9 display support |
+| Input | Keyboard and Xbox controller support |
+| Controls | Customizable key and button mapping |
+| Settings | Integrated Sound, Display, Keyboard, Gamepad and Controls menus |
+| Graphics | Original, Bilinear, CRT, FSR 1 and CAS filters |
+| Language | English and Brazilian Portuguese launcher with automatic detection |
+| Distribution | Portable ZIP package |
 
-## How to play
+## Download and installation
 
-1. Download and extract the ZIP from Releases.
-2. Run CrashMutantIsland.exe.
+1. Download [version 1.0.0](https://github.com/RickyCage/crash-bandicoot-mutant-island-remastered/releases/tag/v1.0.0) and extract the entire ZIP.
+2. Run **CrashMutantIsland.exe**.
 3. Select your own legitimate compatible original J2ME JAR (Nokia N80, 352x416).
-4. Choose a display mode and press Play.
+4. Choose 1x (windowed), 2x (maximized) or Fullscreen.
+5. Press **Play**.
 
-The original JAR is not included.
+The launcher checks the selected JAR and copies it into the local game folder. No Java installation is necessary.
 
-## Portugues (Brasil)
+## Distribution contents
 
-Port nativo independente para Windows 64 bits. Baixe e extraia o ZIP, execute CrashMutantIsland.exe e selecione sua propria copia legitima e compativel do JAR original (Nokia N80, 352x416).
+- Launcher and native Windows executables
+- Required runtime resources and configuration
+- Readme, provenance notice and third-party license
+- SHA256 integrity information
+
+This repository distributes the compiled port. Source code is not included.
+
+## Português Brasil
+
+Port nativo independente de Crash Bandicoot: Mutant Island para Windows 64 bits, desenvolvido por Ghost Frame, com suporte a controle Xbox, teclado configurável, tela cheia, widescreen e filtros gráficos.
+
+### Como jogar
+
+1. Baixe a versão v1.0.0 e extraia todo o ZIP.
+2. Execute **CrashMutantIsland.exe**.
+3. Selecione sua própria cópia legítima e compatível do JAR original (Nokia N80, 352x416).
+4. Escolha o modo de tela e clique em **Jogar**.
+
+O JAR original não acompanha o download. Não é necessário instalar Java.
 
 ## Credits and legal notice
 
-Independent fan project, not affiliated with or endorsed by the original rights holders. Rights to the original game, characters, reconstructed code and artwork remain with their respective owners. See NOTICE.md and third-party license included in the release.
+- Ghost Frame — independent port and presentation.
+- Original game — its respective developers, publishers and rights holders.
+- j2me-port-kit — underlying porting toolkit.
+- AMD FidelityFX — applicable third-party technology; see included license.
 
-This repository currently hosts release documentation and downloads, not source code.
+This is an unofficial fan project, not affiliated with or endorsed by the original rights holders. Rights to the original game, characters, reconstructed code and artwork remain with their respective owners. See the provenance notice and third-party license included in the release.
+
+## Feedback
+
+Report technical issues using the GitHub Issues tab. Include your Windows version, controller model if applicable, and steps to reproduce the issue. Do not upload original game files.
