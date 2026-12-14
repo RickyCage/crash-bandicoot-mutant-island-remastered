@@ -33,7 +33,7 @@ Rediscover the classic J2ME mobile adventure on modern Windows PCs. This indepen
 
 1. Download [version 1.0.0](https://github.com/RickyCage/crash-bandicoot-mutant-island-remastered/releases/tag/v1.0.0) and extract the entire ZIP.
 2. Run **CrashMutantIsland.exe**.
-3. Select your own legitimate compatible original J2ME JAR (Nokia N80, 352x416).
+3. Select your own legitimate compatible original J2ME JAR (Crash Bandicoot Mutant Island - Nokia N80, 352x416).
 4. Choose 1x (windowed), 2x (maximized) or Fullscreen.
 5. Press **Play**.
 
@@ -56,7 +56,7 @@ Port nativo independente de Crash Bandicoot: Mutant Island para Windows 64 bits,
 
 1. Baixe a versão v1.0.0 e extraia todo o ZIP.
 2. Execute **CrashMutantIsland.exe**.
-3. Selecione sua própria cópia legítima e compatível do JAR original (Nokia N80, 352x416).
+3. Selecione sua própria cópia legítima e compatível do JAR original (Crash Bandicoot Mutant Island - Nokia N80, 352x416).
 4. Escolha o modo de tela e clique em **Jogar**.
 
 O JAR original não acompanha o download. Não é necessário instalar Java.
