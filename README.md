@@ -6,6 +6,7 @@
 <a href="https://github.com/RickyCage/crash-bandicoot-mutant-island-remastered/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/RickyCage/crash-bandicoot-mutant-island-remastered"></a>
 <img alt="Platform" src="https://img.shields.io/badge/platform-Windows%20x64-blue">
 <img alt="Runtime" src="https://img.shields.io/badge/runtime-Native%20C%2B%2B-orange">
+<a href="https://github.com/RickyCage/crash-bandicoot-mutant-island-remastered/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/RickyCage/crash-bandicoot-mutant-island-remastered/total?label=Downloads&amp;color=007ec6"></a>
 </p>
 <p align="center"><a href="https://github.com/RickyCage/crash-bandicoot-mutant-island-remastered/releases/download/v1.0.0/Crash-Mutant-Island-Remastered-v1.0.0.zip"><strong>Download for Windows</strong></a> | <a href="https://github.com/RickyCage/crash-bandicoot-mutant-island-remastered/releases">All releases</a> | <a href="#portugues-brasil">Português (Brasil)</a></p>
 
