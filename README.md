@@ -10,6 +10,14 @@
 </p>
 <p align="center"><a href="https://github.com/RickyCage/crash-bandicoot-mutant-island-remastered/releases/download/v1.0.0/Crash-Mutant-Island-Remastered-v1.0.0.zip"><strong>Download for Windows</strong></a> | <a href="https://github.com/RickyCage/crash-bandicoot-mutant-island-remastered/releases">All releases</a> | <a href="#portugues-brasil">Português (Brasil)</a></p>
 
+## Watch the trailer / Assista ao trailer
+
+<p align="center">
+<a href="https://www.youtube.com/watch?v=FcJ8CF09iUk"><img src="https://img.youtube.com/vi/FcJ8CF09iUk/hqdefault.jpg" alt="Watch the Crash Bandicoot: Mutant Island Remastered trailer on Ghost Frame's YouTube channel" width="640"></a>
+</p>
+<p align="center"><a href="https://www.youtube.com/watch?v=FcJ8CF09iUk">▶ Watch on YouTube / Assistir no YouTube</a></p>
+
+
 ## About
 
 Rediscover the classic J2ME mobile adventure on modern Windows PCs. This independent fan project brings the game to a native desktop runtime with modern display and input options, while aiming to preserve the original gameplay and visual identity.
