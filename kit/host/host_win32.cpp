@@ -13,7 +13,6 @@
 #include "win32_d3d11.h"
 #include "win32_ds4.h"
 #include "win32_ds4_raw.h"
-#include "menu_assets_generator.h"
 
 #include <windows.h>
 #include <objidl.h>
@@ -115,9 +114,6 @@ std::wstring userDir() {
 
 std::wstring g_settingsPath;
 std::wstring g_saveDir;
-std::wstring g_artDir;
-std::wstring g_loadedJarPath;
-std::string g_loadedJarHash;
 std::wstring g_dataDir;                                   // directory with extracted files, or empty
 std::map<std::string, std::vector<std::uint8_t>> g_jar;   // or the JAR's entries in memory
 HWND g_window = nullptr;
@@ -424,8 +420,6 @@ std::string loadJar(const std::wstring& path, bool interactive) {
     }
     g_jar.swap(files);
     g_dataDir.clear();
-    g_loadedJarPath=path;
-    g_loadedJarHash=hash;
     return "";
 }
 
@@ -1163,48 +1157,6 @@ LRESULT CALLBACK windowProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
 
 } // namespace
 
-// The player's own original JAR generates the wooden menu and bitmap font
-// on first launch. The public ZIP contains no copyrighted menu artwork.
-static bool generateMenuArtwork() {
-    if (g_loadedJarPath.empty() || g_loadedJarHash.empty()) return false;
-    if (g_artDir.empty()) g_artDir = g_saveDir + L"\\menu-art";
-    const auto cache=std::filesystem::path(g_artDir);
-    if (menuassets::valid(cache,g_loadedJarHash)) return true;
-    if (!CreateDirectoryW(g_artDir.c_str(),nullptr) && GetLastError()!=ERROR_ALREADY_EXISTS) {
-        g_log.push_back("Menu art: could not create private data directory");
-        return false;
-    }
-    const std::wstring helper=exeDir()+L"\\crash_mutant_island_check.exe";
-    if (!exists(helper)) {
-        g_log.push_back("Menu art: private JAR generator missing, using fallback menu");
-        return false;
-    }
-    const std::wstring quote(1, L'"');
-    std::wstring line=quote+helper+quote+L" --jar "+quote+g_loadedJarPath+
-                      quote+L" --generate-menu-assets "+quote+g_artDir+quote+L" --quiet";
-    std::vector<wchar_t> command(line.begin(),line.end());
-    command.push_back(0);
-    STARTUPINFOW startup{};startup.cb=sizeof(startup);
-    PROCESS_INFORMATION process{};
-    if (!CreateProcessW(helper.c_str(),command.data(),nullptr,nullptr,FALSE,
-                        CREATE_NO_WINDOW,nullptr,exeDir().c_str(),&startup,&process)) {
-        g_log.push_back("Menu art: failed to start local generator");
-        return false;
-    }
-    const DWORD state=WaitForSingleObject(process.hProcess,45000);
-    DWORD code=1;
-    if(state==WAIT_TIMEOUT)TerminateProcess(process.hProcess,1);
-    else if(state==WAIT_OBJECT_0)GetExitCodeProcess(process.hProcess,&code);
-    CloseHandle(process.hThread);
-    CloseHandle(process.hProcess);
-    if(code!=0 || !menuassets::valid(cache,g_loadedJarHash)) {
-        g_log.push_back("Menu art: JAR generation failed, using safe fallback");
-        return false;
-    }
-    g_log.push_back("Menu art: original JAR sprites and glyphs generated in private data");
-    return true;
-}
-
 int WINAPI wWinMain(HINSTANCE instance, HINSTANCE, PWSTR, int show) {
     int argc = 0;
     wchar_t** argv = CommandLineToArgvW(GetCommandLineW(), &argc);
@@ -1227,7 +1179,6 @@ int WINAPI wWinMain(HINSTANCE instance, HINSTANCE, PWSTR, int show) {
         if (a == L"--data") dataArg = value();
         else if (a == L"--jar") jarArg = value();
         else if (a == L"--config") configArg = value();
-        else if (a == L"--art-dir") g_artDir = value();
         else if (a == L"--save-dir") { g_saveDir = value(); CreateDirectoryW(g_saveDir.c_str(), nullptr); }
         else if (a == L"--width") { std::wstring v = value(); cli.width = (v == L"auto") ? 0 : std::clamp(_wtoi(v.c_str()), kBaseW, kBaseW * 4); widthOverride = true; }
         else if (a == L"--fps") { std::wstring v = value(); cli.fps = v == L"display" ? -1 : v == L"unlimited" ? 0 : v == L"native" ? kNativeFps : std::clamp(_wtoi(v.c_str()), 1, 1000); fpsOverride = true; }
@@ -1319,11 +1270,10 @@ int WINAPI wWinMain(HINSTANCE instance, HINSTANCE, PWSTR, int show) {
     g_window = CreateWindowExW(0, wc.lpszClassName, kTitle, WS_OVERLAPPEDWINDOW, CW_USEDEFAULT, CW_USEDEFAULT,
                                rc.right - rc.left, rc.bottom - rc.top, nullptr, nullptr, instance, nullptr);
     if (!g_window) return 1;
-    // Listen for raw Sony DualShock 4 HID reports. Windows sees the user's
-    // 054C:09CC pad as a HID game controller, not an XInput device.
+    // USB DualShock 4 Raw Input, with XInput for Xbox and WinMM fallback.
     RAWINPUTDEVICE ds4Input{};
-    ds4Input.usUsagePage = 0x01; // Generic Desktop Controls
-    ds4Input.usUsage = 0x05;     // Game Pad
+    ds4Input.usUsagePage = 0x01;
+    ds4Input.usUsage = 0x05;
     ds4Input.dwFlags = RIDEV_INPUTSINK | RIDEV_DEVNOTIFY;
     ds4Input.hwndTarget = g_window;
     if (!RegisterRawInputDevices(&ds4Input, 1, sizeof(ds4Input)))
@@ -1400,8 +1350,7 @@ int WINAPI wWinMain(HINSTANCE instance, HINSTANCE, PWSTR, int show) {
     }
     loadXInput();
 #if GAME_CRASH_INTEGRATED_OPTIONS
-    const bool autoMenuArt=generateMenuArtwork();
-    g_crashMenu.loadOriginalArtwork(autoMenuArt ? g_artDir : exeDir());
+    g_crashMenu.loadOriginalArtwork(exeDir()); // original JAR-generated wood
 #endif
     timeBeginPeriod(1);
     if (!hadSettings) helpOverlay();
@@ -1427,9 +1376,7 @@ int WINAPI wWinMain(HINSTANCE instance, HINSTANCE, PWSTR, int show) {
 #endif
         if (g_pcOptions) pcShow(); // persistent menu, even when the pad connects
         j2me::hd3d::setEnabled(d3d::ready() && g_settings.resolution3d != 1);
-        // Keep 3D resolution and anti-aliasing options visible whenever D3D11
-        // is available. Previously they vanished until 3D content was detected.
-        g_hd3dOffered = d3d::ready();
+        g_hd3dOffered = d3d::ready() && j2me::hd3d::used();
         const double t = now();
         double dt = t - last;
         last = t;

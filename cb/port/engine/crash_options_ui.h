@@ -8,13 +8,11 @@
 #include <cstring>
 #include <string>
 #include <vector>
-#include <filesystem>
-#include <fstream>
-// Glyph data may be generated privately from the player's original JAR.
-// Public source builds must not require bundled proprietary game-derived bitmaps.
 #if __has_include("crash_original_font_metrics.h")
 #include "crash_original_font_metrics.h"
 #else
+// Build-time fallback only: private JAR-derived font metrics are NOT public.
+// The original font is loaded when the owner builds with the original header.
 struct CrashGlyphMetric { int x,y,w,h,dy,advance; };
 static const std::string kCrashOriginalAlphabet = "";
 static constexpr CrashGlyphMetric kCrashOriginalGlyphs[] = {{0,0,0,0,0,0}};
@@ -29,8 +27,6 @@ struct CrashOptionsUi {
     bool mainRequested=false;
     std::vector<std::uint32_t> composite;
     HBITMAP wood=nullptr,appleLeft=nullptr,appleRight=nullptr,originalFont=nullptr;
-    std::string glyphAlphabet = kCrashOriginalAlphabet;
-    std::vector<CrashGlyphMetric> glyphMetrics = std::vector<CrashGlyphMetric>(std::begin(kCrashOriginalGlyphs),std::end(kCrashOriginalGlyphs));
 
     ~CrashOptionsUi() {
         if(wood)DeleteObject(wood);
@@ -51,17 +47,6 @@ struct CrashOptionsUi {
         appleLeft=load(folder+L"\\crash_apple_left.bmp");
         appleRight=load(folder+L"\\crash_apple_right.bmp");
         originalFont=load(folder+L"\\crash_original_font.bmp");
-        std::ifstream meta(std::filesystem::path(folder)/L"crash_original_font_metrics.txt",std::ios::binary);
-        std::string version,chars;
-        if(std::getline(meta,version) && version=="jar-menu-assets-v1" && std::getline(meta,chars) && chars.size()==75) {
-            std::vector<CrashGlyphMetric> parsed;
-            for(std::size_t i=0;i<chars.size();++i) {
-                CrashGlyphMetric g{};
-                if(!(meta>>g.x>>g.y>>g.w>>g.h>>g.dy>>g.advance))break;
-                parsed.push_back(g);
-            }
-            if(parsed.size()==chars.size()) {glyphAlphabet=std::move(chars);glyphMetrics=std::move(parsed);}
-        }
     }
     bool visible()const{return view!=Hidden;}
     void openPause() {
@@ -115,7 +100,7 @@ struct CrashOptionsUi {
     // The original Nokia focus-loss screen is preserved; only its outdated
     // "press 5" wording is replaced by the Crash renderer's own pixel font.
     void renderFocusResume(gameapi::Frame& frame) {
-        if(!originalFont||glyphAlphabet.empty()||glyphMetrics.size()!=glyphAlphabet.size()||!frame.pixels||frame.width<180||frame.height<180)return;
+        if(!originalFont||!frame.pixels||frame.width<180||frame.height<180)return;
         const int w=frame.width,h=frame.height;
         BITMAPINFO bmi={};
         bmi.bmiHeader.biSize=sizeof(BITMAPINFOHEADER);
@@ -140,14 +125,14 @@ struct CrashOptionsUi {
         auto line=[&](const std::string& text,int y) {
             int total=0;
             for(char c:text){
-                const std::size_t at=glyphAlphabet.find(c);
-                total+=at==std::string::npos?6:glyphMetrics[at].advance;
+                const std::size_t at=kCrashOriginalAlphabet.find(c);
+                total+=at==std::string::npos?6:kCrashOriginalGlyphs[at].advance;
             }
             int xpos=(w-int(total*f))/2;
             for(char c:text){
-                const std::size_t at=glyphAlphabet.find(c);
+                const std::size_t at=kCrashOriginalAlphabet.find(c);
                 if(at==std::string::npos){xpos+=int(6*f);continue;}
-                const CrashGlyphMetric g=glyphMetrics[at];
+                const CrashGlyphMetric g=kCrashOriginalGlyphs[at];
                 if(g.w>0&&g.h>0){
                     TransparentBlt(dc,xpos,int((y+g.dy)*f),
                                    std::max(1,int(g.w*f)),std::max(1,int(g.h*f)),
@@ -202,13 +187,13 @@ struct CrashOptionsUi {
         // into a bitmap atlas by the J2ME runtime. It is not a Windows font.
         auto str=[&](int x,int y,int size,const std::string& text,bool center=false,
                      COLORREF color=RGB(255,255,255),int limit=0){
-            if(originalFont && !glyphAlphabet.empty() && glyphMetrics.size()==glyphAlphabet.size()) {
+            if(originalFont) {
                 HDC glyphDc=CreateCompatibleDC(dc);
                 HGDIOBJ oldGlyphBmp=SelectObject(glyphDc,originalFont);
                 int textPixels=0;
                 for(char c:text) {
-                    const auto found=glyphAlphabet.find(c);
-                    if(found!=std::string::npos)textPixels+=glyphMetrics[found].advance;
+                    const auto found=kCrashOriginalAlphabet.find(c);
+                    if(found!=std::string::npos)textPixels+=kCrashOriginalGlyphs[found].advance;
                     else textPixels+=6;
                 }
                 POINT pt=scaled(x,y);
@@ -216,9 +201,9 @@ struct CrashOptionsUi {
                 int startX=pt.x-(center?int(textPixels*factor/2):0);
                 int advance=0;
                 for(char c:text) {
-                    auto found=glyphAlphabet.find(c);
+                    auto found=kCrashOriginalAlphabet.find(c);
                     if(found==std::string::npos){advance+=6;continue;}
-                    const CrashGlyphMetric g=glyphMetrics[found];
+                    const CrashGlyphMetric g=kCrashOriginalGlyphs[found];
                     if(limit>0 && advance>=limit)break;
                     if(g.w>0&&g.h>0) {
                         const int gx=startX+int(advance*factor);
