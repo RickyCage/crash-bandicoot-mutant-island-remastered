@@ -25,6 +25,15 @@ Do not commit or redistribute that JAR or generated proprietary content.
 
 Windows x64, Git, Python 3.10+, a supported JDK (Java 17+), Visual Studio C++ build tools and CMake/Ninja. The J2ME port kit also requires MIDP/CLDC/Nokia API stub JARs in its tool cache. Those stubs are not redistributed here; see `kit/j2pk/javatools.py` for required filenames and SHA-256 hashes.
 
+The API stubs are available as MicroEmulator 2.0.4 artifacts on Maven Central. Download and verify all three into a **tool cache outside the repository** (this example stays on drive D:):
+
+```powershell
+$env:J2PK_TOOLS = "D:\\CrashJ2METools"
+.\\tools\\fetch_midp_stubs.ps1 -ToolsCache $env:J2PK_TOOLS
+```
+
+The script checks the exact SHA-256 pins used by `kit/j2pk/javatools.py`. These LGPL-licensed dependency files must not be committed as part of the game or JAR.
+
 After prerequisites are installed, from the repository root:
 
 ```powershell
@@ -35,7 +44,7 @@ python kit/j2pk.py translate
 .\cb\port\build.bat Release
 ```
 
-**Build verification status (29 Dec 2026):** The Windows launcher, native engine and checker **successfully compiled in an isolated short-path workspace** after privately supplying 51 previously generated C++ sources from the owner's original JAR; all **5/5 CTest tests passed**. This verifies the checked-in host/kit integration against that private generation, **not** a clean public-source build from a new JAR. The bootstrap/reference generation path remains unverified because the required MIDP/CLDC/Nokia compilation stub JARs were unavailable in the test environment. The optional original-menu font metadata has a public-source fallback when no metrics header is present; that fallback compiles and passes the same 5 tests, but does not reproduce the original artwork. All three newly compiled EXE hashes differ from the published v1.0.0 binaries. No byte-for-byte or feature-perfect reproducibility is claimed.
+**Build verification status (29 Dec 2026):** The Windows launcher, native engine and checker **successfully compiled in an isolated short-path workspace** after privately supplying 51 previously generated C++ sources from the owner's original JAR; all **5/5 CTest tests passed**. This verifies the checked-in host/kit integration against that private generation, **not** a clean public-source build from a new JAR. The MIDP/CLDC/Nokia stubs have now been fetched from official Maven Central artifacts and their exact SHA-256 pins verified; `j2pk bootstrap` succeeded using a tool cache on drive D:. The subsequent clean JAR-to-source regeneration still needs a successful end-to-end check. The optional original-menu font metadata has a public-source fallback when no metrics header is present; that fallback compiles and passes the same 5 tests, but does not reproduce the original artwork. All three newly compiled EXE hashes differ from the published v1.0.0 binaries. No byte-for-byte or feature-perfect reproducibility is claimed.
 
 ## RecompLauncher
 
