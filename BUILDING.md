@@ -32,10 +32,10 @@ python kit/j2pk.py bootstrap
 python kit/j2pk.py reference --jar "D:\path\to\your\original-game.jar"
 python kit/j2pk.py patches --check
 python kit/j2pk.py translate
-python kit/j2pk.py build Release
+.\cb\port\build.bat Release
 ```
 
-**Build verification status:** these are the native-port kit commands and are not yet a successful end-to-end clean build of v1.0.0 from this public tree. The public snapshot still needs an automated way to recreate game-derived font/menu bitmaps and metrics from the player's JAR; no extracted bitmaps are included. Some original release packaging steps used private local QA artifacts. Until these are addressed and the output is compared with the published v1.0.0 release, do not claim byte-for-byte reproducibility.
+**Build verification status (29 Dec 2026):** The Windows launcher, native engine and checker **successfully compiled in an isolated short-path workspace** after privately supplying 51 previously generated C++ sources from the owner's original JAR; all **5/5 CTest tests passed**. This verifies the checked-in host/kit integration against that private generation, **not** a clean public-source build from a new JAR. The bootstrap/reference generation path remains unverified because the required MIDP/CLDC/Nokia compilation stub JARs were unavailable in the test environment. The optional original-menu font metadata has a public-source fallback when no metrics header is present; that fallback compiles and passes the same 5 tests, but does not reproduce the original artwork. All three newly compiled EXE hashes differ from the published v1.0.0 binaries. No byte-for-byte or feature-perfect reproducibility is claimed.
 
 ## RecompLauncher
 

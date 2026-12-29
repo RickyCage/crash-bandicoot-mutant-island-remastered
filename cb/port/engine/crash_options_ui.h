@@ -8,7 +8,15 @@
 #include <cstring>
 #include <string>
 #include <vector>
+// Glyph data may be generated privately from the player's original JAR.
+// Public source builds must not require bundled proprietary game-derived bitmaps.
+#if __has_include("crash_original_font_metrics.h")
 #include "crash_original_font_metrics.h"
+#else
+struct CrashGlyphMetric { int x,y,w,h,dy,advance; };
+static const std::string kCrashOriginalAlphabet = "";
+static constexpr CrashGlyphMetric kCrashOriginalGlyphs[] = {{0,0,0,0,0,0}};
+#endif
 #pragma comment(lib, "msimg32.lib")
 
 struct CrashOptionsUi {
