@@ -1,0 +1,2182 @@
+[2026-12-11 21:42:51] GAME START REQUESTED | tick=0 state=-1 exception=0x00000000
+JAVA THROW java.lang.NullPointerException tick=0 state=-1 stack: 00007FF7EC88119E 00007FF7EC881257 00007FF7EC8CA53A 00007FF7EC89DD3A 00007FF7EC88E1A8 00007FF7EC87BD26 00007FF7EC8624BE 00007FF7EC9459EA
+[2026-12-11 21:42:52] GAME EXIT - window/host quit | tick=0 state=-1 exception=0x00000000
+[2026-12-11 21:42:58] GAME START REQUESTED | tick=0 state=-1 exception=0x00000000
+JAVA THROW java.lang.NullPointerException tick=0 state=-1 stack: 00007FF7EC88119E 00007FF7EC881257 00007FF7EC8CA53A 00007FF7EC89DD3A 00007FF7EC88E1A8 00007FF7EC87BD26 00007FF7EC8624BE 00007FF7EC9459EA
+[2026-12-11 21:42:58] GAME EXIT - window/host quit | tick=0 state=-1 exception=0x00000000
+DIAG: JAVA THROW #1 java.lang.NullPointerException tick=0 gameState=-1
+[2026-12-11 21:43:04] GAME START REQUESTED | tick=0 state=-1 exception=0x00000000
+JAVA THROW java.lang.NullPointerException tick=0 state=-1 stack: 00007FF7EC88119E 00007FF7EC881257 00007FF7EC8CA53A 00007FF7EC89DD3A 00007FF7EC88E1A8 00007FF7EC87BD26 00007FF7EC8624BE 00007FF7EC9459EA
+[2026-12-11 21:43:04] GAME EXIT - window/host quit | tick=0 state=-1 exception=0x00000000
+DIAG: JAVA THROW #1 java.lang.NullPointerException tick=0 gameState=-1
+[2026-12-13 23:29:28] GAME START REQUESTED | tick=0 state=-1 exception=0x00000000
+JAVA THROW java.lang.NullPointerException tick=0 state=-1 stack: 00007FF7A5FD119E 00007FF7A5FD1257 00007FF7A601A53A 00007FF7A5FEDD3A 00007FF7A5FDE1A8 00007FF7A5FCBD26 00007FF7A5FB24BE 00007FF7A60959EA
+[2026-12-13 23:29:31] HEARTBEAT - game running | tick=0 state=-1 exception=0x00000000
+JAVA THROW java.io.IOException tick=256 state=21 stack: 00007FF7A5FD119E 00007FF7A5FD774D 00007FF7A6024A22 00007FF7A60369B0 00007FF7A5FCB428 00007FF7A5FCD4E9 00007FFEEFB75DFB 00007FFEF23F8304
+[2026-12-13 23:29:36] HEARTBEAT - game running | tick=295 state=7 exception=0x00000000
+[2026-12-13 23:29:41] HEARTBEAT - game running | tick=443 state=7 exception=0x00000000
+[2026-12-13 23:29:46] HEARTBEAT - game running | tick=443 state=7 exception=0x00000000
+[2026-12-13 23:29:51] HEARTBEAT - game running | tick=445 state=7 exception=0x00000000
+[2026-12-13 23:29:56] HEARTBEAT - game running | tick=492 state=7 exception=0x00000000
+[2026-12-13 23:30:01] HEARTBEAT - game running | tick=542 state=7 exception=0x00000000
+[2026-12-13 23:30:06] HEARTBEAT - game running | tick=557 state=7 exception=0x00000000
+[2026-12-13 23:30:11] HEARTBEAT - game running | tick=571 state=7 exception=0x00000000
+[2026-12-13 23:30:16] HEARTBEAT - game running | tick=621 state=7 exception=0x00000000
+[2026-12-13 23:30:21] HEARTBEAT - game running | tick=671 state=7 exception=0x00000000
+[2026-12-13 23:30:23] GAME EXIT - window/host quit | tick=691 state=7 exception=0x00000000
+DIAG: JAVA THROW #1 java.lang.NullPointerException tick=0 gameState=-1
+DIAG: game fiber entered
+DIAG: JAVA THROW #2 java.io.IOException tick=256 gameState=21
+[2026-12-13 23:31:06] GAME START REQUESTED | tick=0 state=-1 exception=0x00000000
+JAVA THROW java.lang.NullPointerException tick=0 state=-1 stack: 00007FF7A5FD119E 00007FF7A5FD1257 00007FF7A601A53A 00007FF7A5FEDD3A 00007FF7A5FDE1A8 00007FF7A5FCBD26 00007FF7A5FB24BE 00007FF7A60959EA
+[2026-12-13 23:31:09] HEARTBEAT - game running | tick=0 state=-1 exception=0x00000000
+JAVA THROW java.io.IOException tick=256 state=21 stack: 00007FF7A5FD119E 00007FF7A5FD774D 00007FF7A6024A22 00007FF7A60369B0 00007FF7A5FCB428 00007FF7A5FCD4E9 00007FFEEFB75DFB 00007FFEF23F8304
+[2026-12-13 23:31:14] HEARTBEAT - game running | tick=295 state=7 exception=0x00000000
+[2026-12-13 23:31:19] HEARTBEAT - game running | tick=594 state=7 exception=0x00000000
+[2026-12-13 23:31:24] HEARTBEAT - game running | tick=897 state=7 exception=0x00000000
+[2026-12-13 23:31:29] HEARTBEAT - game running | tick=1201 state=7 exception=0x00000000
+[2026-12-13 23:31:34] HEARTBEAT - game running | tick=1505 state=7 exception=0x00000000
+[2026-12-13 23:31:39] HEARTBEAT - game running | tick=1585 state=7 exception=0x00000000
+[2026-12-13 23:31:44] HEARTBEAT - game running | tick=1619 state=7 exception=0x00000000
+[2026-12-13 23:31:49] HEARTBEAT - game running | tick=1922 state=7 exception=0x00000000
+[2026-12-13 23:31:54] HEARTBEAT - game running | tick=2221 state=9 exception=0x00000000
+[2026-12-13 23:31:59] HEARTBEAT - game running | tick=2503 state=1 exception=0x00000000
+[2026-12-13 23:32:04] HEARTBEAT - game running | tick=2733 state=1 exception=0x00000000
+[2026-12-13 23:32:09] HEARTBEAT - game running | tick=2927 state=7 exception=0x00000000
+[2026-12-13 23:32:14] HEARTBEAT - game running | tick=3227 state=1 exception=0x00000000
+[2026-12-13 23:32:19] HEARTBEAT - game running | tick=3473 state=1 exception=0x00000000
+[2026-12-13 23:32:24] HEARTBEAT - game running | tick=3731 state=1 exception=0x00000000
+[2026-12-13 23:32:29] HEARTBEAT - game running | tick=3974 state=1 exception=0x00000000
+[2026-12-13 23:32:34] HEARTBEAT - game running | tick=4079 state=1 exception=0x00000000
+[2026-12-13 23:32:39] HEARTBEAT - game running | tick=4269 state=7 exception=0x00000000
+[2026-12-13 23:32:44] HEARTBEAT - game running | tick=4573 state=7 exception=0x00000000
+[2026-12-13 23:32:49] HEARTBEAT - game running | tick=4701 state=18 exception=0x00000000
+[2026-12-13 23:32:54] HEARTBEAT - game running | tick=4754 state=1 exception=0x00000000
+[2026-12-13 23:32:59] HEARTBEAT - game running | tick=5015 state=1 exception=0x00000000
+[2026-12-13 23:33:04] HEARTBEAT - game running | tick=5317 state=1 exception=0x00000000
+[2026-12-13 23:33:09] HEARTBEAT - game running | tick=5621 state=1 exception=0x00000000
+[2026-12-13 23:33:14] HEARTBEAT - game running | tick=5925 state=1 exception=0x00000000
+[2026-12-13 23:33:19] HEARTBEAT - game running | tick=6230 state=1 exception=0x00000000
+[2026-12-13 23:33:24] HEARTBEAT - game running | tick=6536 state=1 exception=0x00000000
+[2026-12-13 23:33:29] HEARTBEAT - game running | tick=6840 state=1 exception=0x00000000
+[2026-12-13 23:33:34] HEARTBEAT - game running | tick=7143 state=1 exception=0x00000000
+[2026-12-13 23:33:39] HEARTBEAT - game running | tick=7447 state=1 exception=0x00000000
+[2026-12-13 23:33:44] HEARTBEAT - game running | tick=7756 state=1 exception=0x00000000
+[2026-12-13 23:33:49] HEARTBEAT - game running | tick=8058 state=1 exception=0x00000000
+[2026-12-13 23:33:54] HEARTBEAT - game running | tick=8362 state=1 exception=0x00000000
+[2026-12-13 23:33:59] HEARTBEAT - game running | tick=8666 state=1 exception=0x00000000
+[2026-12-13 23:34:04] HEARTBEAT - game running | tick=8968 state=1 exception=0x00000000
+[2026-12-13 23:34:09] HEARTBEAT - game running | tick=9272 state=1 exception=0x00000000
+[2026-12-13 23:34:14] HEARTBEAT - game running | tick=9575 state=16 exception=0x00000000
+[2026-12-13 23:34:19] HEARTBEAT - game running | tick=9874 state=1 exception=0x00000000
+[2026-12-13 23:34:24] HEARTBEAT - game running | tick=10178 state=1 exception=0x00000000
+[2026-12-13 23:34:29] HEARTBEAT - game running | tick=10480 state=1 exception=0x00000000
+[2026-12-13 23:34:34] HEARTBEAT - game running | tick=10784 state=1 exception=0x00000000
+[2026-12-13 23:34:39] HEARTBEAT - game running | tick=11088 state=1 exception=0x00000000
+[2026-12-13 23:34:44] HEARTBEAT - game running | tick=11390 state=1 exception=0x00000000
+[2026-12-13 23:34:49] HEARTBEAT - game running | tick=11695 state=1 exception=0x00000000
+[2026-12-13 23:34:54] HEARTBEAT - game running | tick=11999 state=1 exception=0x00000000
+[2026-12-13 23:34:59] HEARTBEAT - game running | tick=12301 state=1 exception=0x00000000
+[2026-12-13 23:35:04] HEARTBEAT - game running | tick=12606 state=1 exception=0x00000000
+[2026-12-13 23:35:09] HEARTBEAT - game running | tick=12911 state=1 exception=0x00000000
+[2026-12-13 23:35:14] HEARTBEAT - game running | tick=13214 state=1 exception=0x00000000
+[2026-12-13 23:35:19] HEARTBEAT - game running | tick=13519 state=1 exception=0x00000000
+[2026-12-13 23:35:24] HEARTBEAT - game running | tick=13827 state=1 exception=0x00000000
+[2026-12-13 23:35:29] HEARTBEAT - game running | tick=14130 state=1 exception=0x00000000
+[2026-12-13 23:35:34] HEARTBEAT - game running | tick=14434 state=1 exception=0x00000000
+[2026-12-13 23:35:39] HEARTBEAT - game running | tick=14738 state=1 exception=0x00000000
+[2026-12-13 23:35:44] HEARTBEAT - game running | tick=15040 state=1 exception=0x00000000
+[2026-12-13 23:35:49] HEARTBEAT - game running | tick=15344 state=1 exception=0x00000000
+[2026-12-13 23:35:54] HEARTBEAT - game running | tick=15648 state=1 exception=0x00000000
+[2026-12-13 23:35:59] HEARTBEAT - game running | tick=15773 state=1 exception=0x00000000
+[2026-12-13 23:36:04] HEARTBEAT - game running | tick=15773 state=1 exception=0x00000000
+[2026-12-13 23:36:09] HEARTBEAT - game running | tick=15773 state=1 exception=0x00000000
+[2026-12-13 23:36:14] HEARTBEAT - game running | tick=15773 state=1 exception=0x00000000
+[2026-12-13 23:36:19] HEARTBEAT - game running | tick=15773 state=1 exception=0x00000000
+[2026-12-13 23:36:24] HEARTBEAT - game running | tick=15773 state=1 exception=0x00000000
+[2026-12-13 23:36:29] HEARTBEAT - game running | tick=15773 state=1 exception=0x00000000
+[2026-12-13 23:36:34] HEARTBEAT - game running | tick=15773 state=1 exception=0x00000000
+[2026-12-13 23:36:39] HEARTBEAT - game running | tick=15773 state=1 exception=0x00000000
+[2026-12-13 23:36:44] HEARTBEAT - game running | tick=15773 state=1 exception=0x00000000
+[2026-12-13 23:36:49] HEARTBEAT - game running | tick=15773 state=1 exception=0x00000000
+[2026-12-13 23:36:54] HEARTBEAT - game running | tick=15773 state=1 exception=0x00000000
+[2026-12-13 23:36:59] HEARTBEAT - game running | tick=15773 state=1 exception=0x00000000
+[2026-12-13 23:37:04] HEARTBEAT - game running | tick=15773 state=1 exception=0x00000000
+[2026-12-13 23:37:09] HEARTBEAT - game running | tick=15773 state=1 exception=0x00000000
+[2026-12-13 23:37:14] HEARTBEAT - game running | tick=15773 state=1 exception=0x00000000
+[2026-12-13 23:37:19] HEARTBEAT - game running | tick=15773 state=1 exception=0x00000000
+[2026-12-13 23:37:24] HEARTBEAT - game running | tick=15773 state=1 exception=0x00000000
+[2026-12-13 23:37:30] HEARTBEAT - game running | tick=15773 state=1 exception=0x00000000
+[2026-12-13 23:37:35] HEARTBEAT - game running | tick=15773 state=1 exception=0x00000000
+[2026-12-13 23:37:40] HEARTBEAT - game running | tick=15773 state=1 exception=0x00000000
+[2026-12-13 23:37:45] HEARTBEAT - game running | tick=15773 state=1 exception=0x00000000
+[2026-12-13 23:37:50] HEARTBEAT - game running | tick=15773 state=1 exception=0x00000000
+[2026-12-13 23:37:55] HEARTBEAT - game running | tick=15773 state=1 exception=0x00000000
+[2026-12-13 23:38:00] HEARTBEAT - game running | tick=15773 state=1 exception=0x00000000
+[2026-12-13 23:38:05] HEARTBEAT - game running | tick=15773 state=1 exception=0x00000000
+[2026-12-13 23:38:10] HEARTBEAT - game running | tick=15773 state=1 exception=0x00000000
+[2026-12-13 23:38:15] HEARTBEAT - game running | tick=15773 state=1 exception=0x00000000
+[2026-12-13 23:38:20] HEARTBEAT - game running | tick=15773 state=1 exception=0x00000000
+[2026-12-13 23:38:25] HEARTBEAT - game running | tick=15773 state=1 exception=0x00000000
+[2026-12-13 23:38:30] HEARTBEAT - game running | tick=15773 state=1 exception=0x00000000
+[2026-12-13 23:38:35] HEARTBEAT - game running | tick=15773 state=1 exception=0x00000000
+[2026-12-13 23:38:40] HEARTBEAT - game running | tick=15875 state=1 exception=0x00000000
+[2026-12-13 23:38:45] HEARTBEAT - game running | tick=16051 state=1 exception=0x00000000
+[2026-12-13 23:38:50] HEARTBEAT - game running | tick=16051 state=1 exception=0x00000000
+[2026-12-13 23:38:55] HEARTBEAT - game running | tick=16071 state=1 exception=0x00000000
+[2026-12-13 23:39:00] HEARTBEAT - game running | tick=16321 state=1 exception=0x00000000
+[2026-12-13 23:39:05] HEARTBEAT - game running | tick=16619 state=9 exception=0x00000000
+[2026-12-13 23:39:10] HEARTBEAT - game running | tick=16922 state=6 exception=0x00000000
+[2026-12-13 23:39:13] GAME EXIT - engine finished | tick=17138 state=2 exception=0x00000000
+DIAG: JAVA THROW #1 java.lang.NullPointerException tick=0 gameState=-1
+DIAG: game fiber entered
+DIAG: JAVA THROW #2 java.io.IOException tick=256 gameState=21
+DIAG: INPUT + -1 clock=1005396 state=7
+DIAG: INPUT - -1 clock=1005492 state=7
+DIAG: INPUT + -2 clock=1005812 state=7
+DIAG: INPUT - -2 clock=1005908 state=7
+DIAG: INPUT + -5 clock=1006068 state=7
+DIAG: INPUT - -5 clock=1006312 state=7
+DIAG: INPUT + -1 clock=1007112 state=7
+DIAG: INPUT - -1 clock=1007208 state=7
+DIAG: INPUT + -5 clock=1020872 state=7
+DIAG: INPUT - -5 clock=1021032 state=7
+DIAG: INPUT + 53 clock=1028744 state=7
+DIAG: INPUT - 53 clock=1028744 state=7
+DIAG: INPUT + -5 clock=1033800 state=7
+DIAG: INPUT - -5 clock=1033960 state=7
+DIAG: INPUT + -3 clock=1035324 state=9
+DIAG: INPUT - -3 clock=1035452 state=9
+DIAG: INPUT + -4 clock=1036092 state=9
+DIAG: INPUT - -4 clock=1036252 state=9
+DIAG: INPUT + -4 clock=1036444 state=9
+DIAG: INPUT - -4 clock=1036572 state=9
+DIAG: INPUT + -4 clock=1036892 state=9
+DIAG: INPUT - -4 clock=1037052 state=9
+DIAG: INPUT + -4 clock=1037788 state=9
+DIAG: INPUT - -4 clock=1037948 state=9
+DIAG: INPUT + -5 clock=1038684 state=9
+DIAG: INPUT - -5 clock=1038844 state=9
+DIAG: INPUT + -5 clock=1043904 state=7
+DIAG: INPUT - -5 clock=1044096 state=7
+DIAG: INPUT + -2 clock=1047492 state=7
+DIAG: INPUT - -2 clock=1047620 state=7
+DIAG: INPUT + -5 clock=1047812 state=7
+DIAG: INPUT - -5 clock=1047972 state=7
+DIAG: INPUT + 35 clock=1048324 state=7
+DIAG: INPUT - 35 clock=1048516 state=7
+DIAG: INPUT + -6 clock=1048964 state=7
+DIAG: INPUT - -6 clock=1049124 state=7
+DIAG: INPUT + -6 clock=1049540 state=7
+DIAG: INPUT - -6 clock=1049636 state=7
+DIAG: INPUT + -6 clock=1050244 state=7
+DIAG: INPUT - -6 clock=1050372 state=7
+DIAG: INPUT + -6 clock=1050724 state=7
+DIAG: INPUT - -6 clock=1050884 state=7
+DIAG: INPUT + 50 clock=1054888 state=1
+DIAG: INPUT - 50 clock=1055080 state=1
+DIAG: INPUT + -7 clock=1057096 state=1
+DIAG: INPUT - -7 clock=1057224 state=1
+DIAG: INPUT + 50 clock=1058088 state=1
+DIAG: INPUT - 50 clock=1058216 state=1
+DIAG: INPUT + -5 clock=1059400 state=1
+DIAG: INPUT - -5 clock=1059560 state=1
+DIAG: INPUT + -4 clock=1060552 state=1
+DIAG: INPUT - -4 clock=1062728 state=1
+DIAG: INPUT + 53 clock=1068896 state=1
+DIAG: INPUT - 53 clock=1068896 state=1
+DIAG: INPUT + -2 clock=1071872 state=7
+DIAG: INPUT - -2 clock=1071968 state=7
+DIAG: INPUT + -5 clock=1072128 state=7
+DIAG: INPUT - -5 clock=1072320 state=7
+DIAG: INPUT + -5 clock=1073216 state=7
+DIAG: INPUT - -5 clock=1073344 state=7
+DIAG: INPUT + -5 clock=1073728 state=7
+DIAG: INPUT - -5 clock=1073824 state=7
+DIAG: INPUT + -5 clock=1075552 state=7
+DIAG: INPUT - -5 clock=1075712 state=7
+DIAG: INPUT + -5 clock=1078112 state=7
+DIAG: INPUT - -5 clock=1078240 state=7
+DIAG: INPUT + 53 clock=1083692 state=18
+DIAG: INPUT - 53 clock=1083692 state=18
+DIAG: INPUT + 50 clock=1086284 state=1
+DIAG: INPUT - 50 clock=1086444 state=1
+DIAG: INPUT + -5 clock=1087564 state=1
+DIAG: INPUT - -5 clock=1087724 state=1
+DIAG: INPUT + -4 clock=1088588 state=1
+DIAG: INPUT + 50 clock=1090284 state=1
+DIAG: INPUT - 50 clock=1090540 state=1
+DIAG: INPUT - -4 clock=1091020 state=1
+DIAG: INPUT + 50 clock=1091532 state=1
+DIAG: INPUT - 50 clock=1091692 state=1
+DIAG: INPUT + -5 clock=1091948 state=1
+DIAG: INPUT - -5 clock=1092108 state=1
+DIAG: INPUT + -3 clock=1092492 state=1
+DIAG: INPUT - -3 clock=1092652 state=1
+DIAG: INPUT + -4 clock=1092780 state=1
+DIAG: INPUT - -4 clock=1093068 state=1
+DIAG: INPUT + -3 clock=1093100 state=1
+DIAG: INPUT - -3 clock=1093260 state=1
+DIAG: INPUT + -4 clock=1093452 state=1
+DIAG: INPUT + -2 clock=1093708 state=1
+DIAG: INPUT - -4 clock=1093708 state=1
+DIAG: INPUT - -2 clock=1093740 state=1
+DIAG: INPUT + -3 clock=1095020 state=1
+DIAG: INPUT + -5 clock=1096620 state=1
+DIAG: INPUT - -3 clock=1096652 state=1
+DIAG: INPUT - -5 clock=1096812 state=1
+DIAG: INPUT + -3 clock=1097100 state=1
+DIAG: INPUT - -3 clock=1097836 state=1
+DIAG: INPUT + -3 clock=1097964 state=1
+DIAG: INPUT - -3 clock=1098092 state=1
+DIAG: INPUT + 50 clock=1098348 state=1
+DIAG: INPUT - 50 clock=1098540 state=1
+DIAG: INPUT + -3 clock=1098700 state=1
+DIAG: INPUT - -3 clock=1098860 state=1
+DIAG: INPUT + -5 clock=1098892 state=1
+DIAG: INPUT - -5 clock=1099052 state=1
+DIAG: INPUT + -3 clock=1099148 state=1
+DIAG: INPUT - -3 clock=1099628 state=1
+DIAG: INPUT + -3 clock=1099692 state=1
+DIAG: INPUT - -3 clock=1100268 state=1
+DIAG: INPUT + -4 clock=1101452 state=1
+DIAG: INPUT - -4 clock=1101548 state=1
+DIAG: INPUT + -4 clock=1101612 state=1
+DIAG: INPUT - -4 clock=1105324 state=1
+DIAG: INPUT + -5 clock=1106092 state=1
+DIAG: INPUT - -5 clock=1106252 state=1
+DIAG: INPUT + -1 clock=1108844 state=1
+DIAG: INPUT + -3 clock=1109484 state=1
+DIAG: INPUT - -1 clock=1109548 state=1
+DIAG: INPUT - -3 clock=1109900 state=1
+DIAG: INPUT + -3 clock=1110028 state=1
+DIAG: INPUT - -3 clock=1110508 state=1
+DIAG: INPUT + -4 clock=1111468 state=1
+DIAG: INPUT - -4 clock=1111756 state=1
+DIAG: INPUT + -3 clock=1112588 state=1
+DIAG: INPUT - -3 clock=1112716 state=1
+DIAG: INPUT + -4 clock=1112972 state=1
+DIAG: INPUT - -4 clock=1113228 state=1
+DIAG: INPUT + -4 clock=1114316 state=1
+DIAG: INPUT + -5 clock=1114412 state=1
+DIAG: INPUT - -4 clock=1114604 state=1
+DIAG: INPUT - -5 clock=1114604 state=1
+DIAG: INPUT + -4 clock=1114956 state=1
+DIAG: INPUT - -4 clock=1115916 state=1
+DIAG: INPUT + -5 clock=1116460 state=1
+DIAG: INPUT - -5 clock=1116652 state=1
+DIAG: INPUT + -4 clock=1117484 state=1
+DIAG: INPUT - -4 clock=1117644 state=1
+DIAG: INPUT + -5 clock=1117676 state=1
+DIAG: INPUT - -5 clock=1117868 state=1
+DIAG: INPUT + -5 clock=1118060 state=1
+DIAG: INPUT - -5 clock=1118188 state=1
+DIAG: INPUT + -5 clock=1118284 state=1
+DIAG: INPUT - -5 clock=1118444 state=1
+DIAG: INPUT + -5 clock=1118508 state=1
+DIAG: INPUT - -5 clock=1118636 state=1
+DIAG: INPUT + -5 clock=1118732 state=1
+DIAG: INPUT - -5 clock=1118860 state=1
+DIAG: INPUT + -5 clock=1118956 state=1
+DIAG: INPUT - -5 clock=1119084 state=1
+DIAG: INPUT + -5 clock=1119180 state=1
+DIAG: INPUT - -5 clock=1119308 state=1
+DIAG: INPUT + -5 clock=1119372 state=1
+DIAG: INPUT - -5 clock=1119532 state=1
+DIAG: INPUT + -5 clock=1119596 state=1
+DIAG: INPUT - -5 clock=1119756 state=1
+DIAG: INPUT + -5 clock=1119820 state=1
+DIAG: INPUT - -5 clock=1119948 state=1
+DIAG: INPUT + -5 clock=1120044 state=1
+DIAG: INPUT - -5 clock=1120172 state=1
+DIAG: INPUT + -5 clock=1120236 state=1
+DIAG: INPUT - -5 clock=1120364 state=1
+DIAG: INPUT + -5 clock=1120460 state=1
+DIAG: INPUT - -5 clock=1120620 state=1
+DIAG: INPUT + -4 clock=1121228 state=1
+DIAG: INPUT - -4 clock=1121708 state=1
+DIAG: INPUT + -4 clock=1122572 state=1
+DIAG: INPUT + 50 clock=1124236 state=1
+DIAG: INPUT + -1 clock=1124524 state=1
+DIAG: INPUT - -4 clock=1124556 state=1
+DIAG: INPUT - 50 clock=1124588 state=1
+DIAG: INPUT + -4 clock=1125260 state=1
+DIAG: INPUT - -1 clock=1125260 state=1
+DIAG: INPUT - -4 clock=1125292 state=1
+DIAG: INPUT + -1 clock=1125420 state=1
+DIAG: INPUT + -3 clock=1127020 state=1
+DIAG: INPUT - -1 clock=1127660 state=1
+DIAG: INPUT + -1 clock=1128460 state=1
+DIAG: INPUT - -1 clock=1128588 state=1
+DIAG: INPUT - -3 clock=1128588 state=1
+DIAG: INPUT + -4 clock=1128908 state=1
+DIAG: INPUT - -4 clock=1129100 state=1
+DIAG: INPUT + -4 clock=1129420 state=1
+DIAG: INPUT - -4 clock=1130156 state=1
+DIAG: INPUT + 50 clock=1130636 state=1
+DIAG: INPUT - 50 clock=1131020 state=1
+DIAG: INPUT + 50 clock=1131244 state=1
+DIAG: INPUT + -3 clock=1131564 state=1
+DIAG: INPUT - 50 clock=1131756 state=1
+DIAG: INPUT + -1 clock=1132332 state=1
+DIAG: INPUT - -3 clock=1132332 state=1
+DIAG: INPUT - -1 clock=1132364 state=1
+DIAG: INPUT + -1 clock=1132396 state=1
+DIAG: INPUT + -3 clock=1132556 state=1
+DIAG: INPUT - -1 clock=1132620 state=1
+DIAG: INPUT - -3 clock=1132876 state=1
+DIAG: INPUT + -3 clock=1133068 state=1
+DIAG: INPUT - -3 clock=1136748 state=1
+DIAG: INPUT + -5 clock=1137868 state=1
+DIAG: INPUT - -5 clock=1138060 state=1
+DIAG: INPUT + 42 clock=1139436 state=1
+DIAG: INPUT - 42 clock=1139628 state=1
+DIAG: INPUT + -3 clock=1141228 state=1
+DIAG: INPUT + 50 clock=1141996 state=1
+DIAG: INPUT - 50 clock=1142348 state=1
+DIAG: INPUT + 50 clock=1142700 state=1
+DIAG: INPUT - -3 clock=1144204 state=1
+DIAG: INPUT - 50 clock=1144204 state=1
+DIAG: INPUT + -5 clock=1144972 state=1
+DIAG: INPUT - -5 clock=1145196 state=1
+DIAG: INPUT + 50 clock=1146508 state=1
+DIAG: INPUT - 50 clock=1146636 state=1
+DIAG: INPUT + -4 clock=1147212 state=1
+DIAG: INPUT - -4 clock=1147628 state=1
+DIAG: INPUT + 50 clock=1147660 state=1
+DIAG: INPUT - 50 clock=1147788 state=1
+DIAG: INPUT + -5 clock=1148012 state=1
+DIAG: INPUT - -5 clock=1148172 state=1
+DIAG: INPUT + 50 clock=1148428 state=1
+DIAG: INPUT - 50 clock=1148588 state=1
+DIAG: INPUT + 50 clock=1148748 state=1
+DIAG: INPUT - 50 clock=1148876 state=1
+DIAG: INPUT + -4 clock=1149324 state=1
+DIAG: INPUT + 50 clock=1149420 state=1
+DIAG: INPUT - 50 clock=1149580 state=1
+DIAG: INPUT - -4 clock=1149580 state=1
+DIAG: INPUT + 50 clock=1149900 state=1
+DIAG: INPUT - 50 clock=1150092 state=1
+DIAG: INPUT + 50 clock=1150540 state=1
+DIAG: INPUT - 50 clock=1150668 state=1
+DIAG: INPUT + -4 clock=1151372 state=1
+DIAG: INPUT + 50 clock=1151468 state=1
+DIAG: INPUT - 50 clock=1151564 state=1
+DIAG: INPUT + 50 clock=1151852 state=1
+DIAG: INPUT - 50 clock=1152012 state=1
+DIAG: INPUT - -4 clock=1152364 state=1
+DIAG: INPUT + -4 clock=1152492 state=1
+DIAG: INPUT - -4 clock=1152908 state=1
+DIAG: INPUT + -3 clock=1153420 state=1
+DIAG: INPUT - -3 clock=1153548 state=1
+DIAG: INPUT + -3 clock=1153900 state=1
+DIAG: INPUT + -2 clock=1153900 state=1
+DIAG: INPUT - -3 clock=1154028 state=1
+DIAG: INPUT - -2 clock=1154092 state=1
+DIAG: INPUT + -5 clock=1157100 state=1
+DIAG: INPUT - -5 clock=1157228 state=1
+DIAG: INPUT + 50 clock=1176432 state=1
+DIAG: INPUT - 50 clock=1176624 state=1
+DIAG: INPUT + -5 clock=1179792 state=1
+DIAG: INPUT - -5 clock=1179984 state=1
+DIAG: INPUT + -5 clock=1181712 state=1
+DIAG: INPUT - -5 clock=1181872 state=1
+DIAG: INPUT + -5 clock=1182064 state=1
+DIAG: INPUT - -5 clock=1182192 state=1
+DIAG: INPUT + -5 clock=1182512 state=1
+DIAG: INPUT - -5 clock=1182672 state=1
+DIAG: INPUT + -5 clock=1182864 state=1
+DIAG: INPUT - -5 clock=1183024 state=1
+DIAG: INPUT + -3 clock=1183312 state=1
+DIAG: INPUT + 50 clock=1183568 state=1
+DIAG: INPUT - -3 clock=1183632 state=1
+DIAG: INPUT + -4 clock=1183664 state=1
+DIAG: INPUT - 50 clock=1184112 state=1
+DIAG: INPUT - -4 clock=1184400 state=1
+DIAG: INPUT + -3 clock=1184432 state=1
+DIAG: INPUT - -3 clock=1184848 state=1
+DIAG: INPUT + -4 clock=1184880 state=1
+DIAG: INPUT - -4 clock=1185136 state=1
+DIAG: INPUT + -3 clock=1185168 state=1
+DIAG: INPUT - -3 clock=1185392 state=1
+DIAG: INPUT + -4 clock=1185392 state=1
+DIAG: INPUT - -4 clock=1185584 state=1
+DIAG: INPUT + -3 clock=1185584 state=1
+DIAG: INPUT + 50 clock=1185776 state=1
+DIAG: INPUT - 50 clock=1185968 state=1
+DIAG: INPUT - -3 clock=1186128 state=1
+DIAG: INPUT + -4 clock=1186192 state=1
+DIAG: INPUT - -4 clock=1186608 state=1
+DIAG: INPUT + -3 clock=1186640 state=1
+DIAG: INPUT - -3 clock=1186896 state=1
+DIAG: INPUT + -4 clock=1186928 state=1
+DIAG: INPUT - -4 clock=1187408 state=1
+DIAG: INPUT + -3 clock=1187472 state=1
+DIAG: INPUT - -3 clock=1187600 state=1
+DIAG: INPUT + -3 clock=1188720 state=1
+DIAG: INPUT - -3 clock=1189232 state=1
+DIAG: INPUT + -4 clock=1189264 state=1
+DIAG: INPUT - -4 clock=1189584 state=1
+DIAG: INPUT + -4 clock=1190064 state=1
+DIAG: INPUT - -4 clock=1190256 state=1
+DIAG: INPUT + -4 clock=1190640 state=1
+DIAG: INPUT - -4 clock=1190864 state=1
+DIAG: INPUT + -3 clock=1191152 state=1
+DIAG: INPUT - -3 clock=1191344 state=1
+DIAG: INPUT + -3 clock=1191696 state=1
+DIAG: INPUT - -3 clock=1191824 state=1
+DIAG: INPUT + 50 clock=1191920 state=1
+DIAG: INPUT + -3 clock=1192272 state=1
+DIAG: INPUT - 50 clock=1192560 state=1
+DIAG: INPUT - -3 clock=1193072 state=1
+DIAG: INPUT + -4 clock=1193104 state=1
+DIAG: INPUT - -4 clock=1193648 state=1
+DIAG: INPUT + -3 clock=1193680 state=1
+DIAG: INPUT - -3 clock=1193840 state=1
+DIAG: INPUT + -4 clock=1193872 state=1
+DIAG: INPUT - -4 clock=1194000 state=1
+DIAG: INPUT + -3 clock=1194096 state=1
+DIAG: INPUT - -3 clock=1194160 state=1
+DIAG: INPUT + -4 clock=1194224 state=1
+DIAG: INPUT - -4 clock=1194384 state=1
+DIAG: INPUT + -3 clock=1194416 state=1
+DIAG: INPUT - -3 clock=1194640 state=1
+DIAG: INPUT + -4 clock=1194832 state=1
+DIAG: INPUT - -4 clock=1194992 state=1
+DIAG: INPUT + -3 clock=1195056 state=1
+DIAG: INPUT - -3 clock=1195280 state=1
+DIAG: INPUT + -4 clock=1195312 state=1
+DIAG: INPUT - -4 clock=1195600 state=1
+DIAG: INPUT + -4 clock=1195824 state=1
+DIAG: INPUT - -4 clock=1196208 state=1
+DIAG: INPUT + -3 clock=1196240 state=1
+DIAG: INPUT - -3 clock=1196336 state=1
+DIAG: INPUT + -4 clock=1196368 state=1
+DIAG: INPUT - -4 clock=1197392 state=1
+DIAG: INPUT + -3 clock=1197456 state=1
+DIAG: INPUT + 50 clock=1197520 state=1
+DIAG: INPUT - 50 clock=1197776 state=1
+DIAG: INPUT - -3 clock=1199280 state=1
+DIAG: INPUT + -4 clock=1199312 state=1
+DIAG: INPUT - -4 clock=1199440 state=1
+DIAG: INPUT + -3 clock=1199472 state=1
+DIAG: INPUT - -3 clock=1199632 state=1
+DIAG: INPUT + -4 clock=1199664 state=1
+DIAG: INPUT - -4 clock=1200144 state=1
+DIAG: INPUT + -3 clock=1200208 state=1
+DIAG: INPUT - -3 clock=1200400 state=1
+DIAG: INPUT + -4 clock=1200816 state=1
+DIAG: INPUT - -4 clock=1200976 state=1
+DIAG: INPUT + -3 clock=1201072 state=1
+DIAG: INPUT - -3 clock=1201200 state=1
+DIAG: INPUT + -4 clock=1201456 state=1
+DIAG: INPUT - -4 clock=1201584 state=1
+DIAG: INPUT + -4 clock=1201616 state=1
+DIAG: INPUT + 50 clock=1202416 state=1
+DIAG: INPUT - -4 clock=1202704 state=1
+DIAG: INPUT - 50 clock=1202800 state=1
+DIAG: INPUT + -3 clock=1202832 state=1
+DIAG: INPUT + 50 clock=1202992 state=1
+DIAG: INPUT + -1 clock=1203024 state=1
+DIAG: INPUT + -5 clock=1203472 state=1
+DIAG: INPUT - -3 clock=1203472 state=1
+DIAG: INPUT + -4 clock=1203504 state=1
+DIAG: INPUT - -1 clock=1203568 state=1
+DIAG: INPUT - -5 clock=1204208 state=1
+DIAG: INPUT - 50 clock=1204272 state=1
+DIAG: INPUT - -4 clock=1204656 state=1
+DIAG: INPUT + -3 clock=1204688 state=1
+DIAG: INPUT + 50 clock=1204688 state=1
+DIAG: INPUT - 50 clock=1205104 state=1
+DIAG: INPUT - -3 clock=1206448 state=1
+DIAG: INPUT + -4 clock=1206480 state=1
+DIAG: INPUT + 50 clock=1206512 state=1
+DIAG: INPUT - 50 clock=1206736 state=1
+DIAG: INPUT + -1 clock=1206800 state=1
+DIAG: INPUT - -4 clock=1206800 state=1
+DIAG: INPUT - -1 clock=1206832 state=1
+DIAG: INPUT + -3 clock=1206864 state=1
+DIAG: INPUT - -3 clock=1207056 state=1
+DIAG: INPUT + -4 clock=1207088 state=1
+DIAG: INPUT - -4 clock=1207760 state=1
+DIAG: INPUT + -3 clock=1207824 state=1
+DIAG: INPUT - -3 clock=1207920 state=1
+DIAG: INPUT + -4 clock=1207952 state=1
+DIAG: INPUT - -4 clock=1208432 state=1
+DIAG: INPUT + -3 clock=1208496 state=1
+DIAG: INPUT - -3 clock=1208592 state=1
+DIAG: INPUT + -5 clock=1208720 state=1
+DIAG: INPUT - -5 clock=1208944 state=1
+DIAG: INPUT + -3 clock=1209456 state=1
+DIAG: INPUT - -3 clock=1209616 state=1
+DIAG: INPUT + 50 clock=1210320 state=1
+DIAG: INPUT + -4 clock=1210480 state=1
+DIAG: INPUT - 50 clock=1210800 state=1
+DIAG: INPUT - -4 clock=1211664 state=1
+DIAG: INPUT + -3 clock=1214000 state=1
+DIAG: INPUT - -3 clock=1214192 state=1
+DIAG: INPUT + -3 clock=1214416 state=1
+DIAG: INPUT - -3 clock=1214608 state=1
+DIAG: INPUT + -3 clock=1215024 state=1
+DIAG: INPUT + 50 clock=1215824 state=1
+DIAG: INPUT - 50 clock=1216112 state=1
+DIAG: INPUT - -3 clock=1216688 state=1
+DIAG: INPUT + -4 clock=1216752 state=1
+DIAG: INPUT - -4 clock=1216976 state=1
+DIAG: INPUT + -3 clock=1217040 state=1
+DIAG: INPUT - -3 clock=1217232 state=1
+DIAG: INPUT + -4 clock=1217264 state=1
+DIAG: INPUT - -4 clock=1217488 state=1
+DIAG: INPUT + -3 clock=1217520 state=1
+DIAG: INPUT - -3 clock=1217648 state=1
+DIAG: INPUT + -4 clock=1217680 state=1
+DIAG: INPUT + 50 clock=1217872 state=1
+DIAG: INPUT + -1 clock=1218064 state=1
+DIAG: INPUT - -4 clock=1218064 state=1
+DIAG: INPUT + -3 clock=1218096 state=1
+DIAG: INPUT - -1 clock=1218192 state=1
+DIAG: INPUT - -3 clock=1218192 state=1
+DIAG: INPUT + -4 clock=1218192 state=1
+DIAG: INPUT - 50 clock=1218224 state=1
+DIAG: INPUT + 50 clock=1218448 state=1
+DIAG: INPUT - 50 clock=1218928 state=1
+DIAG: INPUT + -1 clock=1219376 state=1
+DIAG: INPUT - -4 clock=1219408 state=1
+DIAG: INPUT + -3 clock=1219440 state=1
+DIAG: INPUT - -1 clock=1219472 state=1
+DIAG: INPUT - -3 clock=1219600 state=1
+DIAG: INPUT + -4 clock=1219664 state=1
+DIAG: INPUT - -4 clock=1219728 state=1
+DIAG: INPUT + -3 clock=1219760 state=1
+DIAG: INPUT - -3 clock=1219888 state=1
+DIAG: INPUT + -3 clock=1219920 state=1
+DIAG: INPUT + 50 clock=1220464 state=1
+DIAG: INPUT - 50 clock=1220944 state=1
+DIAG: INPUT + -2 clock=1221008 state=1
+DIAG: INPUT - -3 clock=1221008 state=1
+DIAG: INPUT + -4 clock=1221040 state=1
+DIAG: INPUT - -2 clock=1221040 state=1
+DIAG: INPUT - -4 clock=1221488 state=1
+DIAG: INPUT + -4 clock=1221616 state=1
+DIAG: INPUT - -4 clock=1221744 state=1
+DIAG: INPUT + -4 clock=1221808 state=1
+DIAG: INPUT - -4 clock=1222256 state=1
+DIAG: INPUT + -3 clock=1222288 state=1
+DIAG: INPUT + 50 clock=1222288 state=1
+DIAG: INPUT - -3 clock=1222544 state=1
+DIAG: INPUT + -4 clock=1222576 state=1
+DIAG: INPUT - 50 clock=1222640 state=1
+DIAG: INPUT - -4 clock=1222960 state=1
+DIAG: INPUT + -3 clock=1223024 state=1
+DIAG: INPUT - -3 clock=1223152 state=1
+DIAG: INPUT + -4 clock=1223216 state=1
+DIAG: INPUT - -4 clock=1223440 state=1
+DIAG: INPUT + -3 clock=1223472 state=1
+DIAG: INPUT - -3 clock=1223952 state=1
+DIAG: INPUT + -4 clock=1223984 state=1
+DIAG: INPUT - -4 clock=1224240 state=1
+DIAG: INPUT + -3 clock=1224304 state=1
+DIAG: INPUT - -3 clock=1224592 state=1
+DIAG: INPUT + -4 clock=1224592 state=1
+DIAG: INPUT - -4 clock=1224784 state=1
+DIAG: INPUT + -3 clock=1224816 state=1
+DIAG: INPUT - -3 clock=1224944 state=1
+DIAG: INPUT + -3 clock=1225168 state=1
+DIAG: INPUT + 50 clock=1226064 state=1
+DIAG: INPUT - -3 clock=1226128 state=1
+DIAG: INPUT + -4 clock=1226160 state=1
+DIAG: INPUT - 50 clock=1226352 state=1
+DIAG: INPUT - -4 clock=1227632 state=1
+DIAG: INPUT + -3 clock=1227664 state=1
+DIAG: INPUT - -3 clock=1227760 state=1
+DIAG: INPUT + -1 clock=1228880 state=1
+DIAG: INPUT + -3 clock=1228880 state=1
+DIAG: INPUT + 50 clock=1229072 state=1
+DIAG: INPUT - 50 clock=1229520 state=1
+DIAG: INPUT - -1 clock=1229648 state=1
+DIAG: INPUT - -3 clock=1229648 state=1
+DIAG: INPUT + -5 clock=1230128 state=1
+DIAG: INPUT - -5 clock=1230320 state=1
+DIAG: INPUT + -5 clock=1235248 state=1
+DIAG: INPUT - -5 clock=1235440 state=1
+DIAG: INPUT + -5 clock=1237040 state=1
+DIAG: INPUT - -5 clock=1237232 state=1
+DIAG: INPUT + -5 clock=1239088 state=1
+DIAG: INPUT - -5 clock=1239312 state=1
+DIAG: INPUT + -5 clock=1240848 state=1
+DIAG: INPUT - -5 clock=1241072 state=1
+DIAG: INPUT + -5 clock=1242320 state=1
+DIAG: INPUT - -5 clock=1242512 state=1
+DIAG: INPUT + -5 clock=1243824 state=1
+DIAG: INPUT - -5 clock=1244048 state=1
+DIAG: INPUT + -5 clock=1245456 state=1
+DIAG: INPUT - -5 clock=1245648 state=1
+DIAG: INPUT + -5 clock=1246480 state=1
+DIAG: INPUT - -5 clock=1246672 state=1
+DIAG: INPUT + 53 clock=1263484 state=1
+DIAG: INPUT - 53 clock=1263484 state=1
+DIAG: INPUT + -7 clock=1265404 state=1
+DIAG: INPUT - -7 clock=1265532 state=1
+DIAG: INPUT + 50 clock=1266780 state=1
+DIAG: INPUT - 50 clock=1266940 state=1
+DIAG: INPUT + -7 clock=1268764 state=1
+DIAG: INPUT - -7 clock=1268956 state=1
+DIAG: INPUT + -5 clock=1271484 state=1
+DIAG: INPUT - -5 clock=1271644 state=1
+DIAG: INPUT + 50 clock=1272860 state=1
+DIAG: INPUT - 50 clock=1272988 state=1
+DIAG: INPUT + 50 clock=1273180 state=1
+DIAG: INPUT - 50 clock=1273276 state=1
+DIAG: INPUT + 50 clock=1273404 state=1
+DIAG: INPUT - 50 clock=1273532 state=1
+DIAG: INPUT + 50 clock=1273628 state=1
+DIAG: INPUT - 50 clock=1273724 state=1
+DIAG: INPUT + 50 clock=1273820 state=1
+DIAG: INPUT - 50 clock=1273948 state=1
+DIAG: INPUT + -5 clock=1274012 state=24
+DIAG: INPUT - -5 clock=1274140 state=24
+DIAG: INPUT + -5 clock=1274236 state=24
+DIAG: INPUT - -5 clock=1274332 state=24
+DIAG: INPUT + -5 clock=1274428 state=24
+DIAG: INPUT - -5 clock=1274524 state=24
+DIAG: INPUT + -5 clock=1274652 state=20
+DIAG: INPUT - -5 clock=1274780 state=20
+DIAG: INPUT + -5 clock=1274844 state=20
+DIAG: INPUT - -5 clock=1274972 state=20
+DIAG: INPUT + -5 clock=1275100 state=20
+DIAG: INPUT - -5 clock=1275196 state=20
+DIAG: INPUT + -5 clock=1275292 state=20
+DIAG: INPUT - -5 clock=1275388 state=20
+DIAG: INPUT + -5 clock=1275516 state=20
+DIAG: INPUT - -5 clock=1275612 state=20
+DIAG: INPUT + -5 clock=1276144 state=9
+DIAG: INPUT - -5 clock=1276272 state=9
+DIAG: INPUT + -5 clock=1276368 state=9
+DIAG: INPUT - -5 clock=1276464 state=9
+DIAG: INPUT + -7 clock=1279024 state=9
+DIAG: INPUT - -7 clock=1279184 state=9
+DIAG: INPUT + -6 clock=1279600 state=9
+DIAG: INPUT - -6 clock=1279728 state=9
+DIAG: INPUT + -2 clock=1280688 state=6
+DIAG: INPUT - -2 clock=1280784 state=6
+DIAG: INPUT + -2 clock=1280848 state=6
+DIAG: INPUT - -2 clock=1280976 state=6
+DIAG: INPUT + -2 clock=1281040 state=6
+DIAG: INPUT + -5 clock=1281136 state=6
+DIAG: INPUT - -2 clock=1281168 state=6
+DIAG: INPUT - -5 clock=1281296 state=6
+DIAG: INPUT + -2 clock=1282608 state=6
+DIAG: INPUT - -2 clock=1282768 state=6
+DIAG: INPUT + -5 clock=1282768 state=6
+DIAG: INPUT - -5 clock=1282928 state=7
+DIAG: INPUT + -7 clock=1284400 state=7
+DIAG: INPUT - -7 clock=1284528 state=7
+DIAG: INPUT + -5 clock=1284816 state=7
+DIAG: game requested exit via hostQuit
+DIAG: GAME THREAD RETURNED NORMALLY
+DIAG: scheduler stopped at gameState=2
+[2026-12-13 23:44:57] GAME START REQUESTED | tick=0 state=-1 exception=0x00000000
+JAVA THROW java.lang.NullPointerException tick=0 state=-1 stack: 00007FF7A5FD119E 00007FF7A5FD1257 00007FF7A601A53A 00007FF7A5FEDD3A 00007FF7A5FDE1A8 00007FF7A5FCBD26 00007FF7A5FB24BE 00007FF7A60959EA
+[2026-12-13 23:45:00] HEARTBEAT - game running | tick=0 state=-1 exception=0x00000000
+JAVA THROW java.io.IOException tick=256 state=21 stack: 00007FF7A5FD119E 00007FF7A5FD774D 00007FF7A6024A22 00007FF7A60369B0 00007FF7A5FCB428 00007FF7A5FCD4E9 00007FFEEFB75DFB 00007FFEF23F8304
+[2026-12-13 23:45:05] HEARTBEAT - game running | tick=295 state=7 exception=0x00000000
+[2026-12-13 23:45:10] HEARTBEAT - game running | tick=589 state=9 exception=0x00000000
+[2026-12-13 23:45:15] HEARTBEAT - game running | tick=888 state=1 exception=0x00000000
+[2026-12-13 23:45:20] HEARTBEAT - game running | tick=961 state=1 exception=0x00000000
+[2026-12-13 23:45:25] HEARTBEAT - game running | tick=1004 state=1 exception=0x00000000
+[2026-12-13 23:45:30] HEARTBEAT - game running | tick=1160 state=1 exception=0x00000000
+[2026-12-13 23:45:35] HEARTBEAT - game running | tick=1160 state=1 exception=0x00000000
+[2026-12-13 23:45:40] HEARTBEAT - game running | tick=1160 state=1 exception=0x00000000
+[2026-12-13 23:45:45] HEARTBEAT - game running | tick=1160 state=1 exception=0x00000000
+[2026-12-13 23:45:50] HEARTBEAT - game running | tick=1160 state=1 exception=0x00000000
+[2026-12-13 23:45:55] HEARTBEAT - game running | tick=1160 state=1 exception=0x00000000
+[2026-12-13 23:46:00] HEARTBEAT - game running | tick=1222 state=1 exception=0x00000000
+[2026-12-13 23:46:05] HEARTBEAT - game running | tick=1312 state=1 exception=0x00000000
+[2026-12-13 23:46:10] HEARTBEAT - game running | tick=1312 state=1 exception=0x00000000
+[2026-12-13 23:46:15] HEARTBEAT - game running | tick=1312 state=1 exception=0x00000000
+[2026-12-13 23:46:20] HEARTBEAT - game running | tick=1312 state=1 exception=0x00000000
+[2026-12-13 23:46:25] HEARTBEAT - game running | tick=1312 state=1 exception=0x00000000
+[2026-12-13 23:46:30] HEARTBEAT - game running | tick=1312 state=1 exception=0x00000000
+[2026-12-13 23:46:35] HEARTBEAT - game running | tick=1312 state=1 exception=0x00000000
+[2026-12-13 23:46:40] HEARTBEAT - game running | tick=1312 state=1 exception=0x00000000
+[2026-12-13 23:46:45] HEARTBEAT - game running | tick=1312 state=1 exception=0x00000000
+[2026-12-13 23:46:50] HEARTBEAT - game running | tick=1312 state=1 exception=0x00000000
+[2026-12-13 23:46:55] HEARTBEAT - game running | tick=1312 state=1 exception=0x00000000
+[2026-12-13 23:47:00] HEARTBEAT - game running | tick=1338 state=1 exception=0x00000000
+[2026-12-13 23:47:05] HEARTBEAT - game running | tick=1524 state=1 exception=0x00000000
+[2026-12-13 23:47:07] GAME EXIT - window/host quit | tick=1592 state=1 exception=0x00000000
+DIAG: JAVA THROW #1 java.lang.NullPointerException tick=0 gameState=-1
+DIAG: game fiber entered
+DIAG: INPUT + -6 clock=1003008 state=21
+DIAG: INPUT - -6 clock=1003136 state=21
+DIAG: JAVA THROW #2 java.io.IOException tick=256 gameState=21
+DIAG: INPUT + -5 clock=1005460 state=7
+DIAG: INPUT - -5 clock=1005608 state=7
+DIAG: INPUT + -5 clock=1006984 state=7
+DIAG: INPUT - -5 clock=1007144 state=7
+DIAG: INPUT + -5 clock=1007880 state=7
+DIAG: INPUT - -5 clock=1008008 state=7
+DIAG: INPUT + -5 clock=1008136 state=7
+DIAG: INPUT - -5 clock=1008264 state=7
+DIAG: INPUT + -5 clock=1009660 state=9
+DIAG: INPUT - -5 clock=1009820 state=9
+DIAG: INPUT + 50 clock=1012512 state=1
+DIAG: INPUT - 50 clock=1012704 state=1
+DIAG: INPUT + 53 clock=1017812 state=1
+DIAG: INPUT - 53 clock=1017812 state=1
+DIAG: INPUT + 53 clock=1028060 state=1
+DIAG: INPUT - 53 clock=1028060 state=1
+[2026-12-13 23:49:44] GAME START REQUESTED | tick=0 state=-1 exception=0x00000000
+JAVA THROW java.lang.NullPointerException tick=0 state=-1 stack: 00007FF7A5FD119E 00007FF7A5FD1257 00007FF7A601A53A 00007FF7A5FEDD3A 00007FF7A5FDE1A8 00007FF7A5FCBD26 00007FF7A5FB24BE 00007FF7A60959EA
+[2026-12-13 23:49:47] HEARTBEAT - game running | tick=0 state=-1 exception=0x00000000
+[2026-12-13 23:49:52] HEARTBEAT - game running | tick=117 state=21 exception=0x00000000
+[2026-12-13 23:49:57] HEARTBEAT - game running | tick=117 state=21 exception=0x00000000
+[2026-12-13 23:50:02] HEARTBEAT - game running | tick=203 state=21 exception=0x00000000
+JAVA THROW java.io.IOException tick=256 state=21 stack: 00007FF7A5FD119E 00007FF7A5FD774D 00007FF7A6024A22 00007FF7A60369B0 00007FF7A5FCB428 00007FF7A5FCD4E9 00007FFEEFB75DFB 00007FFEF23F8304
+[2026-12-13 23:50:04] GAME EXIT - window/host quit | tick=351 state=7 exception=0x00000000
+DIAG: JAVA THROW #1 java.lang.NullPointerException tick=0 gameState=-1
+DIAG: game fiber entered
+DIAG: JAVA THROW #2 java.io.IOException tick=256 gameState=21
+[2026-12-13 23:51:03] GAME START REQUESTED | tick=0 state=-1 exception=0x00000000
+JAVA THROW java.lang.NullPointerException tick=0 state=-1 stack: 00007FF7A5FD119E 00007FF7A5FD1257 00007FF7A601A53A 00007FF7A5FEDD3A 00007FF7A5FDE1A8 00007FF7A5FCBD26 00007FF7A5FB24BE 00007FF7A60959EA
+[2026-12-13 23:51:05] HEARTBEAT - game running | tick=0 state=-1 exception=0x00000000
+JAVA THROW java.io.IOException tick=256 state=21 stack: 00007FF7A5FD119E 00007FF7A5FD774D 00007FF7A6024A22 00007FF7A60369B0 00007FF7A5FCB428 00007FF7A5FCD4E9 00007FFEEFB75DFB 00007FFEF23F8304
+[2026-12-13 23:51:10] HEARTBEAT - game running | tick=295 state=7 exception=0x00000000
+[2026-12-13 23:51:15] HEARTBEAT - game running | tick=593 state=7 exception=0x00000000
+[2026-12-13 23:51:20] HEARTBEAT - game running | tick=897 state=7 exception=0x00000000
+[2026-12-13 23:51:25] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:51:30] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:51:35] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:51:41] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:51:46] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:51:51] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:51:56] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:52:01] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:52:06] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:52:11] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:52:16] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:52:21] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:52:26] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:52:31] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:52:36] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:52:41] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:52:46] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:52:51] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:52:56] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:53:01] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:53:06] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:53:11] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:53:16] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:53:21] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:53:26] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:53:31] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:53:36] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:53:41] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:53:46] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:53:51] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:53:56] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:54:01] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:54:06] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:54:11] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:54:16] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:54:21] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:54:26] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:54:31] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:54:36] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:54:41] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:54:46] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:54:51] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:54:56] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:55:01] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:55:06] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:55:11] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:55:16] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:55:21] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:55:26] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:55:31] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:55:36] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:55:41] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:55:46] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:55:51] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:55:56] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:56:01] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:56:06] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:56:11] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:56:17] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:56:22] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:56:27] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:56:32] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:56:37] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:56:42] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:56:47] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:56:52] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:56:57] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:57:02] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:57:07] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:57:12] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:57:17] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:57:22] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:57:27] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:57:32] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:57:37] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:57:42] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:57:47] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:57:52] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:57:57] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:58:02] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:58:07] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:58:12] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:58:17] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:58:22] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:58:27] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:58:32] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:58:37] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:58:42] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:58:47] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:58:52] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:58:57] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:59:02] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:59:07] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:59:12] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:59:17] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:59:22] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:59:27] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:59:32] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:59:37] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:59:42] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:59:47] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:59:52] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-13 23:59:57] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-14 00:00:02] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-14 00:00:07] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-14 00:00:12] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-14 00:00:17] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-14 00:00:22] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-14 00:00:27] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-14 00:00:32] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-14 00:00:38] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-14 00:00:43] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-14 00:00:48] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-14 00:00:53] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-14 00:00:58] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-14 00:01:03] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-14 00:01:08] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-14 00:01:13] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-14 00:01:18] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-14 00:01:23] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-14 00:01:28] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-14 00:01:33] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-14 00:01:38] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-14 00:01:43] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-14 00:01:48] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-14 00:01:53] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-14 00:01:58] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-14 00:02:03] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-14 00:02:08] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-14 00:02:13] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-14 00:02:18] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-14 00:02:23] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-14 00:02:28] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-14 00:02:33] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-14 00:02:38] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-14 00:02:43] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-14 00:02:48] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-14 00:02:53] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-14 00:02:58] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-14 00:03:03] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-14 00:03:08] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-14 00:03:13] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-14 00:03:18] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-14 00:03:23] HEARTBEAT - game running | tick=979 state=7 exception=0x00000000
+[2026-12-14 00:03:26] GAME EXIT - window/host quit | tick=979 state=7 exception=0x00000000
+DIAG: JAVA THROW #1 java.lang.NullPointerException tick=0 gameState=-1
+DIAG: game fiber entered
+DIAG: JAVA THROW #2 java.io.IOException tick=256 gameState=21
+DIAG: INPUT + -5 clock=1006580 state=7
+DIAG: INPUT - -5 clock=1006728 state=7
+DIAG: INPUT + -5 clock=1007528 state=7
+DIAG: INPUT - -5 clock=1007688 state=7
+[2026-12-15 22:56:27] GAME START REQUESTED | tick=0 state=-1 exception=0x00000000
+JAVA THROW java.lang.NullPointerException tick=0 state=-1 stack: 00007FF72974119E 00007FF729741257 00007FF72978A53A 00007FF72975DD3A 00007FF72974E1A8 00007FF72973BD26 00007FF7297224BE 00007FF7298059EA
+[2026-12-15 22:56:30] HEARTBEAT - game running | tick=0 state=-1 exception=0x00000000
+JAVA THROW java.io.IOException tick=256 state=21 stack: 00007FF72974119E 00007FF72974774D 00007FF729794A22 00007FF7297A69B0 00007FF72973B428 00007FF72973D4E9 00007FFEEFB75DFB 00007FFEF23F8304
+[2026-12-15 22:56:35] HEARTBEAT - game running | tick=295 state=7 exception=0x00000000
+[2026-12-15 22:56:40] HEARTBEAT - game running | tick=593 state=7 exception=0x00000000
+[2026-12-15 22:56:45] HEARTBEAT - game running | tick=893 state=1 exception=0x00000000
+[2026-12-15 22:56:50] HEARTBEAT - game running | tick=1196 state=1 exception=0x00000000
+[2026-12-15 22:56:55] HEARTBEAT - game running | tick=1499 state=1 exception=0x00000000
+[2026-12-15 22:57:00] HEARTBEAT - game running | tick=1803 state=1 exception=0x00000000
+[2026-12-15 22:57:05] HEARTBEAT - game running | tick=2106 state=1 exception=0x00000000
+[2026-12-15 22:57:10] HEARTBEAT - game running | tick=2411 state=1 exception=0x00000000
+[2026-12-15 22:57:15] HEARTBEAT - game running | tick=2718 state=1 exception=0x00000000
+[2026-12-15 22:57:20] HEARTBEAT - game running | tick=3022 state=1 exception=0x00000000
+[2026-12-15 22:57:25] HEARTBEAT - game running | tick=3325 state=1 exception=0x00000000
+[2026-12-15 22:57:30] HEARTBEAT - game running | tick=3630 state=1 exception=0x00000000
+[2026-12-15 22:57:35] HEARTBEAT - game running | tick=3934 state=1 exception=0x00000000
+[2026-12-15 22:57:40] HEARTBEAT - game running | tick=4240 state=1 exception=0x00000000
+[2026-12-15 22:57:45] HEARTBEAT - game running | tick=4545 state=1 exception=0x00000000
+[2026-12-15 22:57:50] HEARTBEAT - game running | tick=4847 state=1 exception=0x00000000
+[2026-12-15 22:57:55] HEARTBEAT - game running | tick=5151 state=1 exception=0x00000000
+[2026-12-15 22:58:00] HEARTBEAT - game running | tick=5455 state=1 exception=0x00000000
+[2026-12-15 22:58:05] HEARTBEAT - game running | tick=5758 state=1 exception=0x00000000
+[2026-12-15 22:58:10] HEARTBEAT - game running | tick=6061 state=1 exception=0x00000000
+[2026-12-15 22:58:15] HEARTBEAT - game running | tick=6361 state=1 exception=0x00000000
+[2026-12-15 22:58:20] HEARTBEAT - game running | tick=6663 state=1 exception=0x00000000
+[2026-12-15 22:58:25] HEARTBEAT - game running | tick=6967 state=1 exception=0x00000000
+[2026-12-15 22:58:30] HEARTBEAT - game running | tick=7270 state=1 exception=0x00000000
+[2026-12-15 22:58:35] HEARTBEAT - game running | tick=7573 state=1 exception=0x00000000
+[2026-12-15 22:58:40] HEARTBEAT - game running | tick=7878 state=1 exception=0x00000000
+[2026-12-15 22:58:45] HEARTBEAT - game running | tick=8182 state=1 exception=0x00000000
+[2026-12-15 22:58:50] HEARTBEAT - game running | tick=8485 state=1 exception=0x00000000
+[2026-12-15 22:58:55] HEARTBEAT - game running | tick=8789 state=1 exception=0x00000000
+[2026-12-15 22:59:00] HEARTBEAT - game running | tick=9091 state=1 exception=0x00000000
+[2026-12-15 22:59:05] HEARTBEAT - game running | tick=9396 state=1 exception=0x00000000
+[2026-12-15 22:59:10] HEARTBEAT - game running | tick=9701 state=1 exception=0x00000000
+[2026-12-15 22:59:15] HEARTBEAT - game running | tick=10005 state=1 exception=0x00000000
+[2026-12-15 22:59:20] HEARTBEAT - game running | tick=10310 state=1 exception=0x00000000
+[2026-12-15 22:59:25] HEARTBEAT - game running | tick=10618 state=1 exception=0x00000000
+[2026-12-15 22:59:30] HEARTBEAT - game running | tick=10921 state=1 exception=0x00000000
+[2026-12-15 22:59:35] HEARTBEAT - game running | tick=11225 state=1 exception=0x00000000
+[2026-12-15 22:59:40] HEARTBEAT - game running | tick=11528 state=1 exception=0x00000000
+[2026-12-15 22:59:45] HEARTBEAT - game running | tick=11831 state=1 exception=0x00000000
+[2026-12-15 22:59:50] HEARTBEAT - game running | tick=12135 state=1 exception=0x00000000
+[2026-12-15 22:59:55] HEARTBEAT - game running | tick=12438 state=1 exception=0x00000000
+[2026-12-15 23:00:00] HEARTBEAT - game running | tick=12741 state=20 exception=0x00000000
+[2026-12-15 23:00:05] HEARTBEAT - game running | tick=13039 state=9 exception=0x00000000
+[2026-12-15 23:00:10] HEARTBEAT - game running | tick=13339 state=18 exception=0x00000000
+[2026-12-15 23:00:15] HEARTBEAT - game running | tick=13591 state=1 exception=0x00000000
+[2026-12-15 23:00:20] HEARTBEAT - game running | tick=13591 state=1 exception=0x00000000
+[2026-12-15 23:00:25] HEARTBEAT - game running | tick=13591 state=1 exception=0x00000000
+[2026-12-15 23:00:30] HEARTBEAT - game running | tick=13591 state=1 exception=0x00000000
+[2026-12-15 23:00:35] HEARTBEAT - game running | tick=13747 state=1 exception=0x00000000
+[2026-12-15 23:00:40] HEARTBEAT - game running | tick=14051 state=1 exception=0x00000000
+[2026-12-15 23:00:45] HEARTBEAT - game running | tick=14355 state=1 exception=0x00000000
+[2026-12-15 23:00:50] HEARTBEAT - game running | tick=14659 state=1 exception=0x00000000
+[2026-12-15 23:00:55] HEARTBEAT - game running | tick=14963 state=1 exception=0x00000000
+[2026-12-15 23:01:00] HEARTBEAT - game running | tick=15077 state=1 exception=0x00000000
+[2026-12-15 23:01:05] HEARTBEAT - game running | tick=15149 state=1 exception=0x00000000
+[2026-12-15 23:01:10] HEARTBEAT - game running | tick=15452 state=1 exception=0x00000000
+[2026-12-15 23:01:15] HEARTBEAT - game running | tick=15584 state=1 exception=0x00000000
+[2026-12-15 23:01:20] HEARTBEAT - game running | tick=15584 state=1 exception=0x00000000
+[2026-12-15 23:01:25] HEARTBEAT - game running | tick=15700 state=1 exception=0x00000000
+[2026-12-15 23:01:30] HEARTBEAT - game running | tick=15918 state=1 exception=0x00000000
+[2026-12-15 23:01:35] HEARTBEAT - game running | tick=16222 state=1 exception=0x00000000
+[2026-12-15 23:01:40] HEARTBEAT - game running | tick=16526 state=1 exception=0x00000000
+[2026-12-15 23:01:45] HEARTBEAT - game running | tick=16828 state=1 exception=0x00000000
+[2026-12-15 23:01:50] HEARTBEAT - game running | tick=17132 state=1 exception=0x00000000
+[2026-12-15 23:01:55] HEARTBEAT - game running | tick=17434 state=1 exception=0x00000000
+[2026-12-15 23:02:00] HEARTBEAT - game running | tick=17738 state=1 exception=0x00000000
+[2026-12-15 23:02:05] HEARTBEAT - game running | tick=18041 state=1 exception=0x00000000
+[2026-12-15 23:02:10] HEARTBEAT - game running | tick=18345 state=1 exception=0x00000000
+[2026-12-15 23:02:15] HEARTBEAT - game running | tick=18647 state=1 exception=0x00000000
+[2026-12-15 23:02:20] HEARTBEAT - game running | tick=18951 state=1 exception=0x00000000
+[2026-12-15 23:02:25] HEARTBEAT - game running | tick=19255 state=1 exception=0x00000000
+[2026-12-15 23:02:30] HEARTBEAT - game running | tick=19557 state=1 exception=0x00000000
+[2026-12-15 23:02:35] HEARTBEAT - game running | tick=19861 state=1 exception=0x00000000
+[2026-12-15 23:02:40] HEARTBEAT - game running | tick=20163 state=1 exception=0x00000000
+[2026-12-15 23:02:45] HEARTBEAT - game running | tick=20468 state=1 exception=0x00000000
+[2026-12-15 23:02:50] HEARTBEAT - game running | tick=20772 state=1 exception=0x00000000
+[2026-12-15 23:02:55] HEARTBEAT - game running | tick=21074 state=1 exception=0x00000000
+[2026-12-15 23:03:00] HEARTBEAT - game running | tick=21380 state=1 exception=0x00000000
+[2026-12-15 23:03:05] HEARTBEAT - game running | tick=21682 state=1 exception=0x00000000
+[2026-12-15 23:03:10] HEARTBEAT - game running | tick=21986 state=1 exception=0x00000000
+[2026-12-15 23:03:15] HEARTBEAT - game running | tick=22289 state=1 exception=0x00000000
+[2026-12-15 23:03:20] HEARTBEAT - game running | tick=22592 state=1 exception=0x00000000
+[2026-12-15 23:03:25] HEARTBEAT - game running | tick=22896 state=1 exception=0x00000000
+[2026-12-15 23:03:30] HEARTBEAT - game running | tick=23198 state=1 exception=0x00000000
+[2026-12-15 23:03:35] HEARTBEAT - game running | tick=23502 state=1 exception=0x00000000
+[2026-12-15 23:03:40] HEARTBEAT - game running | tick=23804 state=1 exception=0x00000000
+[2026-12-15 23:03:45] HEARTBEAT - game running | tick=24108 state=1 exception=0x00000000
+[2026-12-15 23:03:50] HEARTBEAT - game running | tick=24413 state=1 exception=0x00000000
+[2026-12-15 23:03:55] HEARTBEAT - game running | tick=24715 state=1 exception=0x00000000
+[2026-12-15 23:04:00] HEARTBEAT - game running | tick=25019 state=1 exception=0x00000000
+[2026-12-15 23:04:05] HEARTBEAT - game running | tick=25321 state=1 exception=0x00000000
+[2026-12-15 23:04:10] HEARTBEAT - game running | tick=25625 state=1 exception=0x00000000
+[2026-12-15 23:04:15] HEARTBEAT - game running | tick=25929 state=1 exception=0x00000000
+[2026-12-15 23:04:20] HEARTBEAT - game running | tick=26231 state=1 exception=0x00000000
+[2026-12-15 23:04:25] HEARTBEAT - game running | tick=26537 state=1 exception=0x00000000
+[2026-12-15 23:04:30] HEARTBEAT - game running | tick=26840 state=1 exception=0x00000000
+[2026-12-15 23:04:35] HEARTBEAT - game running | tick=27144 state=1 exception=0x00000000
+[2026-12-15 23:04:40] HEARTBEAT - game running | tick=27448 state=1 exception=0x00000000
+[2026-12-15 23:04:45] HEARTBEAT - game running | tick=27750 state=1 exception=0x00000000
+[2026-12-15 23:04:50] HEARTBEAT - game running | tick=28057 state=1 exception=0x00000000
+[2026-12-15 23:04:55] HEARTBEAT - game running | tick=28360 state=1 exception=0x00000000
+[2026-12-15 23:05:00] HEARTBEAT - game running | tick=28664 state=1 exception=0x00000000
+[2026-12-15 23:05:05] HEARTBEAT - game running | tick=28968 state=1 exception=0x00000000
+[2026-12-15 23:05:10] HEARTBEAT - game running | tick=29270 state=1 exception=0x00000000
+[2026-12-15 23:05:15] HEARTBEAT - game running | tick=29568 state=9 exception=0x00000000
+[2026-12-15 23:05:20] HEARTBEAT - game running | tick=29872 state=7 exception=0x00000000
+[2026-12-15 23:05:21] GAME EXIT - engine finished | tick=29909 state=2 exception=0x00000000
+DIAG: JAVA THROW #1 java.lang.NullPointerException tick=0 gameState=-1
+DIAG: game fiber entered
+DIAG: JAVA THROW #2 java.io.IOException tick=256 gameState=21
+DIAG: INPUT + -1 clock=1005876 state=7
+DIAG: INPUT + -3 clock=1005876 state=7
+DIAG: INPUT - -1 clock=1006036 state=7
+DIAG: INPUT - -3 clock=1006036 state=7
+DIAG: INPUT + -2 clock=1006804 state=7
+DIAG: INPUT - -2 clock=1006900 state=7
+DIAG: INPUT + -5 clock=1007700 state=7
+DIAG: INPUT - -5 clock=1007816 state=7
+DIAG: INPUT + -5 clock=1008872 state=7
+DIAG: INPUT - -5 clock=1009064 state=7
+DIAG: INPUT + -2 clock=1010376 state=7
+DIAG: INPUT - -2 clock=1010504 state=7
+DIAG: INPUT + -5 clock=1010856 state=7
+DIAG: INPUT - -5 clock=1011016 state=7
+DIAG: INPUT + -5 clock=1011176 state=7
+DIAG: INPUT - -5 clock=1011368 state=7
+DIAG: INPUT + -5 clock=1011496 state=7
+DIAG: INPUT - -5 clock=1011688 state=7
+DIAG: INPUT + -5 clock=1011848 state=7
+DIAG: INPUT - -5 clock=1012008 state=7
+DIAG: INPUT + -5 clock=1012168 state=7
+DIAG: INPUT - -5 clock=1012328 state=7
+DIAG: INPUT + -5 clock=1012488 state=7
+DIAG: INPUT - -5 clock=1012648 state=7
+DIAG: INPUT + 50 clock=1015340 state=1
+DIAG: INPUT - 50 clock=1015564 state=1
+DIAG: INPUT + 50 clock=1015788 state=1
+DIAG: INPUT - 50 clock=1015948 state=1
+DIAG: INPUT + -5 clock=1016332 state=1
+DIAG: INPUT - -5 clock=1016556 state=1
+DIAG: INPUT + -4 clock=1016844 state=1
+DIAG: INPUT - -4 clock=1017260 state=1
+DIAG: INPUT + -4 clock=1017388 state=1
+DIAG: INPUT + 50 clock=1019052 state=1
+DIAG: INPUT - -4 clock=1019084 state=1
+DIAG: INPUT - 50 clock=1019244 state=1
+DIAG: INPUT + -4 clock=1019404 state=1
+DIAG: INPUT - -4 clock=1019820 state=1
+DIAG: INPUT + -5 clock=1020332 state=1
+DIAG: INPUT - -5 clock=1020524 state=1
+DIAG: INPUT + -3 clock=1020908 state=1
+DIAG: INPUT - -3 clock=1021036 state=1
+DIAG: INPUT + -4 clock=1021324 state=1
+DIAG: INPUT - -4 clock=1021516 state=1
+DIAG: INPUT + -3 clock=1023180 state=1
+DIAG: INPUT - -3 clock=1023308 state=1
+DIAG: INPUT + -3 clock=1023372 state=1
+DIAG: INPUT + -5 clock=1024300 state=1
+DIAG: INPUT - -3 clock=1024332 state=1
+DIAG: INPUT - -5 clock=1024460 state=1
+DIAG: INPUT + -5 clock=1024876 state=1
+DIAG: INPUT - -5 clock=1025068 state=1
+DIAG: INPUT + -5 clock=1025260 state=1
+DIAG: INPUT - -5 clock=1025452 state=1
+DIAG: INPUT + -3 clock=1025964 state=1
+DIAG: INPUT - -3 clock=1026092 state=1
+DIAG: INPUT + -3 clock=1026124 state=1
+DIAG: INPUT - -3 clock=1026572 state=1
+DIAG: INPUT + 50 clock=1026668 state=1
+DIAG: INPUT - 50 clock=1026828 state=1
+DIAG: INPUT + 50 clock=1027116 state=1
+DIAG: INPUT - 50 clock=1027212 state=1
+DIAG: INPUT + 50 clock=1027756 state=1
+DIAG: INPUT - 50 clock=1027884 state=1
+DIAG: INPUT + 50 clock=1027980 state=1
+DIAG: INPUT - 50 clock=1028108 state=1
+DIAG: INPUT + 50 clock=1028172 state=1
+DIAG: INPUT - 50 clock=1028300 state=1
+DIAG: INPUT + 35 clock=1028428 state=1
+DIAG: INPUT - 35 clock=1028556 state=1
+DIAG: INPUT + 50 clock=1028780 state=1
+DIAG: INPUT - 50 clock=1028908 state=1
+DIAG: INPUT + 50 clock=1029004 state=1
+DIAG: INPUT - 50 clock=1029132 state=1
+DIAG: INPUT + 42 clock=1029292 state=1
+DIAG: INPUT - 42 clock=1029452 state=1
+DIAG: INPUT + 35 clock=1029548 state=1
+DIAG: INPUT - 35 clock=1029676 state=1
+DIAG: INPUT + -5 clock=1029836 state=1
+DIAG: INPUT - -5 clock=1029964 state=1
+DIAG: INPUT + -3 clock=1030604 state=1
+DIAG: INPUT - -3 clock=1030732 state=1
+DIAG: INPUT + -3 clock=1030764 state=1
+DIAG: INPUT - -3 clock=1031084 state=1
+DIAG: INPUT + -4 clock=1032140 state=1
+DIAG: INPUT - -4 clock=1032268 state=1
+DIAG: INPUT + -4 clock=1032332 state=1
+DIAG: INPUT - -4 clock=1036492 state=1
+DIAG: INPUT + 50 clock=1036812 state=1
+DIAG: INPUT - 50 clock=1036908 state=1
+DIAG: INPUT + -5 clock=1037228 state=1
+DIAG: INPUT - -5 clock=1037420 state=1
+DIAG: INPUT + -5 clock=1039660 state=1
+DIAG: INPUT - -5 clock=1039852 state=1
+DIAG: INPUT + -1 clock=1042508 state=1
+DIAG: INPUT + -3 clock=1043052 state=1
+DIAG: INPUT - -1 clock=1043116 state=1
+DIAG: INPUT + -2 clock=1043532 state=1
+DIAG: INPUT - -3 clock=1043564 state=1
+DIAG: INPUT - -2 clock=1043564 state=1
+DIAG: INPUT + -3 clock=1043628 state=1
+DIAG: INPUT - -3 clock=1044140 state=1
+DIAG: INPUT + -4 clock=1045100 state=1
+DIAG: INPUT - -4 clock=1045516 state=1
+DIAG: INPUT + -3 clock=1046124 state=1
+DIAG: INPUT - -3 clock=1046284 state=1
+DIAG: INPUT + -4 clock=1046380 state=1
+DIAG: INPUT + 50 clock=1047084 state=1
+DIAG: INPUT - 50 clock=1047212 state=1
+DIAG: INPUT - -4 clock=1048332 state=1
+DIAG: INPUT + 50 clock=1048908 state=1
+DIAG: INPUT + -4 clock=1049100 state=1
+DIAG: INPUT - 50 clock=1049132 state=1
+DIAG: INPUT + -5 clock=1050092 state=1
+DIAG: INPUT - -5 clock=1050284 state=1
+DIAG: INPUT + 50 clock=1050668 state=1
+DIAG: INPUT - 50 clock=1051276 state=1
+DIAG: INPUT - -4 clock=1051404 state=1
+DIAG: INPUT + -5 clock=1051436 state=1
+DIAG: INPUT + -4 clock=1051500 state=1
+DIAG: INPUT - -5 clock=1051884 state=1
+DIAG: INPUT - -4 clock=1052044 state=1
+DIAG: INPUT + -4 clock=1052268 state=1
+DIAG: INPUT + 50 clock=1052268 state=1
+DIAG: INPUT - 50 clock=1052684 state=1
+DIAG: INPUT + 50 clock=1053132 state=1
+DIAG: INPUT - 50 clock=1053964 state=1
+DIAG: INPUT - -4 clock=1054188 state=1
+DIAG: INPUT + -4 clock=1055500 state=1
+DIAG: INPUT + 50 clock=1056716 state=1
+DIAG: INPUT - -4 clock=1057548 state=1
+DIAG: INPUT - 50 clock=1057612 state=1
+DIAG: INPUT + -1 clock=1057644 state=1
+DIAG: INPUT + 50 clock=1059084 state=1
+DIAG: INPUT - -1 clock=1059212 state=1
+DIAG: INPUT - 50 clock=1059532 state=1
+DIAG: INPUT + 50 clock=1059628 state=1
+DIAG: INPUT + -1 clock=1060044 state=1
+DIAG: INPUT - 50 clock=1060076 state=1
+DIAG: INPUT + 50 clock=1060716 state=1
+DIAG: INPUT - 50 clock=1061068 state=1
+DIAG: INPUT + -4 clock=1061164 state=1
+DIAG: INPUT - -4 clock=1061356 state=1
+DIAG: INPUT + -3 clock=1061900 state=1
+DIAG: INPUT - -1 clock=1061996 state=1
+DIAG: INPUT - -3 clock=1061996 state=1
+DIAG: INPUT + -1 clock=1062188 state=1
+DIAG: INPUT + -3 clock=1063788 state=1
+DIAG: INPUT - -1 clock=1064108 state=1
+DIAG: INPUT + 50 clock=1064268 state=1
+DIAG: INPUT - 50 clock=1064460 state=1
+DIAG: INPUT - -3 clock=1065004 state=1
+DIAG: INPUT + -4 clock=1065068 state=1
+DIAG: INPUT - -4 clock=1065132 state=1
+DIAG: INPUT + -4 clock=1065420 state=1
+DIAG: INPUT - -4 clock=1065932 state=1
+DIAG: INPUT + -3 clock=1065964 state=1
+DIAG: INPUT + 50 clock=1065996 state=1
+DIAG: INPUT - -3 clock=1066156 state=1
+DIAG: INPUT - 50 clock=1066412 state=1
+DIAG: INPUT + -3 clock=1066572 state=1
+DIAG: INPUT - -3 clock=1066732 state=1
+DIAG: INPUT + -4 clock=1067020 state=1
+DIAG: INPUT + 50 clock=1068460 state=1
+DIAG: INPUT - -4 clock=1068492 state=1
+DIAG: INPUT - 50 clock=1069356 state=1
+DIAG: INPUT + 50 clock=1070764 state=1
+DIAG: INPUT + -3 clock=1070764 state=1
+DIAG: INPUT - 50 clock=1070924 state=1
+DIAG: INPUT - -3 clock=1071116 state=1
+DIAG: INPUT + -4 clock=1071788 state=1
+DIAG: INPUT - -4 clock=1072108 state=1
+DIAG: INPUT + -3 clock=1072140 state=1
+DIAG: INPUT + -2 clock=1075692 state=1
+DIAG: INPUT - -3 clock=1075724 state=1
+DIAG: INPUT + 50 clock=1075724 state=1
+DIAG: INPUT - -2 clock=1075724 state=1
+DIAG: INPUT + -4 clock=1075756 state=1
+DIAG: INPUT - 50 clock=1076108 state=1
+DIAG: INPUT - -4 clock=1076268 state=1
+DIAG: INPUT + -5 clock=1076524 state=1
+DIAG: INPUT - -5 clock=1076748 state=1
+DIAG: INPUT + -4 clock=1077004 state=1
+DIAG: INPUT - -4 clock=1077260 state=1
+DIAG: INPUT + -4 clock=1078092 state=1
+DIAG: INPUT - -4 clock=1078220 state=1
+DIAG: INPUT + -4 clock=1078252 state=1
+DIAG: INPUT - -4 clock=1078988 state=1
+DIAG: INPUT + -3 clock=1079020 state=1
+DIAG: INPUT + 50 clock=1079180 state=1
+DIAG: INPUT - 50 clock=1079340 state=1
+DIAG: INPUT - -3 clock=1079660 state=1
+DIAG: INPUT + -3 clock=1079916 state=1
+DIAG: INPUT - -3 clock=1080236 state=1
+DIAG: INPUT + -3 clock=1080588 state=1
+DIAG: INPUT - -3 clock=1080716 state=1
+DIAG: INPUT + -3 clock=1080780 state=1
+DIAG: INPUT + 50 clock=1081100 state=1
+DIAG: INPUT - 50 clock=1081548 state=1
+DIAG: INPUT + 50 clock=1081644 state=1
+DIAG: INPUT - 50 clock=1082028 state=1
+DIAG: INPUT + 50 clock=1083180 state=1
+DIAG: INPUT - 50 clock=1083308 state=1
+DIAG: INPUT - -3 clock=1083788 state=1
+DIAG: INPUT + -4 clock=1084524 state=1
+DIAG: INPUT + 50 clock=1084556 state=1
+DIAG: INPUT - 50 clock=1084684 state=1
+DIAG: INPUT - -4 clock=1084812 state=1
+DIAG: INPUT + -5 clock=1084908 state=1
+DIAG: INPUT - -5 clock=1085100 state=1
+DIAG: INPUT + -5 clock=1085548 state=1
+DIAG: INPUT + 50 clock=1085676 state=1
+DIAG: INPUT - -5 clock=1085708 state=1
+DIAG: INPUT - 50 clock=1085836 state=1
+DIAG: INPUT + -4 clock=1085932 state=1
+DIAG: INPUT + 50 clock=1086060 state=1
+DIAG: INPUT - -4 clock=1086188 state=1
+DIAG: INPUT - 50 clock=1086220 state=1
+DIAG: INPUT + 50 clock=1086540 state=1
+DIAG: INPUT + -4 clock=1086572 state=1
+DIAG: INPUT - 50 clock=1086732 state=1
+DIAG: INPUT - -4 clock=1086828 state=1
+DIAG: INPUT + -5 clock=1087020 state=1
+DIAG: INPUT + 50 clock=1087180 state=1
+DIAG: INPUT - -5 clock=1087212 state=1
+DIAG: INPUT + -4 clock=1087276 state=1
+DIAG: INPUT - 50 clock=1087308 state=1
+DIAG: INPUT - -4 clock=1087564 state=1
+DIAG: INPUT + -5 clock=1088908 state=1
+DIAG: INPUT - -5 clock=1089068 state=1
+DIAG: INPUT + 50 clock=1089260 state=1
+DIAG: INPUT - 50 clock=1089388 state=1
+DIAG: INPUT + 50 clock=1089644 state=1
+DIAG: INPUT + -4 clock=1089740 state=1
+DIAG: INPUT - 50 clock=1089804 state=1
+DIAG: INPUT + 50 clock=1089932 state=1
+DIAG: INPUT - 50 clock=1090124 state=1
+DIAG: INPUT - -4 clock=1090252 state=1
+DIAG: INPUT + 50 clock=1090252 state=1
+DIAG: INPUT - 50 clock=1090476 state=1
+DIAG: INPUT + -4 clock=1090572 state=1
+DIAG: INPUT + 50 clock=1090668 state=1
+DIAG: INPUT - -4 clock=1090892 state=1
+DIAG: INPUT - 50 clock=1090924 state=1
+DIAG: INPUT + 50 clock=1091596 state=1
+DIAG: INPUT + -4 clock=1091660 state=1
+DIAG: INPUT - 50 clock=1091756 state=1
+DIAG: INPUT - -4 clock=1091884 state=1
+DIAG: INPUT + 50 clock=1092076 state=1
+DIAG: INPUT + -4 clock=1092108 state=1
+DIAG: INPUT - 50 clock=1092204 state=1
+DIAG: INPUT - -4 clock=1092364 state=1
+DIAG: INPUT + -3 clock=1092908 state=1
+DIAG: INPUT - -3 clock=1093036 state=1
+DIAG: INPUT + -4 clock=1093228 state=1
+DIAG: INPUT - -4 clock=1093388 state=1
+DIAG: INPUT + 50 clock=1093900 state=1
+DIAG: INPUT + -3 clock=1093900 state=1
+DIAG: INPUT - 50 clock=1094156 state=1
+DIAG: INPUT + 50 clock=1094188 state=1
+DIAG: INPUT - 50 clock=1094476 state=1
+DIAG: INPUT - -3 clock=1094764 state=1
+DIAG: INPUT + -5 clock=1096524 state=1
+DIAG: INPUT - -5 clock=1096716 state=1
+DIAG: INPUT + -5 clock=1097228 state=1
+DIAG: INPUT - -5 clock=1097420 state=1
+DIAG: INPUT + -5 clock=1097772 state=1
+DIAG: INPUT - -5 clock=1097964 state=1
+DIAG: INPUT + -5 clock=1098156 state=1
+DIAG: INPUT - -5 clock=1098380 state=1
+DIAG: INPUT + -5 clock=1098668 state=1
+DIAG: INPUT + 50 clock=1099468 state=1
+DIAG: INPUT - -5 clock=1099660 state=1
+DIAG: INPUT - 50 clock=1099692 state=1
+DIAG: INPUT + -5 clock=1102320 state=1
+DIAG: INPUT - -5 clock=1102544 state=1
+DIAG: INPUT + 50 clock=1102832 state=1
+DIAG: INPUT - 50 clock=1103056 state=1
+DIAG: INPUT + -5 clock=1103216 state=1
+DIAG: INPUT + 50 clock=1103504 state=1
+DIAG: INPUT - -5 clock=1103536 state=1
+DIAG: INPUT - 50 clock=1103664 state=1
+DIAG: INPUT + -5 clock=1103952 state=1
+DIAG: INPUT + 50 clock=1104080 state=1
+DIAG: INPUT - -5 clock=1104176 state=1
+DIAG: INPUT - 50 clock=1104304 state=1
+DIAG: INPUT + -5 clock=1104464 state=1
+DIAG: INPUT + 50 clock=1104560 state=1
+DIAG: INPUT - -5 clock=1104624 state=1
+DIAG: INPUT - 50 clock=1104752 state=1
+DIAG: INPUT + -5 clock=1104912 state=1
+DIAG: INPUT + 50 clock=1104944 state=1
+DIAG: INPUT - -5 clock=1105008 state=1
+DIAG: INPUT - 50 clock=1105136 state=1
+DIAG: INPUT + -5 clock=1105328 state=1
+DIAG: INPUT + 50 clock=1105424 state=1
+DIAG: INPUT - -5 clock=1105520 state=1
+DIAG: INPUT - 50 clock=1105648 state=1
+DIAG: INPUT + -5 clock=1121936 state=1
+DIAG: INPUT - -5 clock=1122224 state=1
+DIAG: INPUT + -5 clock=1122448 state=1
+DIAG: INPUT - -5 clock=1122704 state=1
+DIAG: INPUT + 50 clock=1124144 state=1
+DIAG: INPUT + -3 clock=1124560 state=1
+DIAG: INPUT - 50 clock=1124688 state=1
+DIAG: INPUT - -3 clock=1125232 state=1
+DIAG: INPUT + 50 clock=1126064 state=1
+DIAG: INPUT + -4 clock=1126064 state=1
+DIAG: INPUT - 50 clock=1126384 state=1
+DIAG: INPUT - -4 clock=1127024 state=1
+DIAG: INPUT + -3 clock=1127792 state=1
+DIAG: INPUT - -3 clock=1127888 state=1
+DIAG: INPUT + -3 clock=1127952 state=1
+DIAG: INPUT + 50 clock=1129968 state=1
+DIAG: INPUT - 50 clock=1130224 state=1
+DIAG: INPUT + 50 clock=1130480 state=1
+DIAG: INPUT - 50 clock=1130960 state=1
+DIAG: INPUT - -3 clock=1131792 state=1
+DIAG: INPUT + 50 clock=1132112 state=1
+DIAG: INPUT + -4 clock=1132176 state=1
+DIAG: INPUT - 50 clock=1132336 state=1
+DIAG: INPUT - -4 clock=1135312 state=1
+DIAG: INPUT + -3 clock=1135344 state=1
+DIAG: INPUT - -3 clock=1135632 state=1
+DIAG: INPUT + -4 clock=1135792 state=1
+DIAG: INPUT + 50 clock=1136272 state=1
+DIAG: INPUT + -1 clock=1136496 state=1
+DIAG: INPUT - -4 clock=1136528 state=1
+DIAG: INPUT - -1 clock=1136528 state=1
+DIAG: INPUT - 50 clock=1136560 state=1
+DIAG: INPUT + -3 clock=1136784 state=1
+DIAG: INPUT + 50 clock=1136848 state=1
+DIAG: INPUT - 50 clock=1137456 state=1
+DIAG: INPUT + -5 clock=1137584 state=1
+DIAG: INPUT - -5 clock=1137744 state=1
+DIAG: INPUT - -3 clock=1138576 state=1
+DIAG: INPUT + -3 clock=1141744 state=1
+DIAG: INPUT - -3 clock=1141872 state=1
+DIAG: INPUT + -3 clock=1141936 state=1
+DIAG: INPUT - -3 clock=1143024 state=1
+DIAG: INPUT + -4 clock=1144784 state=1
+DIAG: INPUT - -4 clock=1144912 state=1
+DIAG: INPUT + 50 clock=1145040 state=1
+DIAG: INPUT + -4 clock=1145168 state=1
+DIAG: INPUT - 50 clock=1145392 state=1
+DIAG: INPUT - -4 clock=1146896 state=1
+DIAG: INPUT + -4 clock=1147856 state=1
+DIAG: INPUT - -4 clock=1148016 state=1
+DIAG: INPUT + -4 clock=1149104 state=1
+DIAG: INPUT - -4 clock=1149552 state=1
+DIAG: INPUT + -3 clock=1150448 state=1
+DIAG: INPUT - -3 clock=1150608 state=1
+DIAG: INPUT + -3 clock=1150960 state=1
+DIAG: INPUT - -3 clock=1151184 state=1
+DIAG: INPUT + -3 clock=1152016 state=1
+DIAG: INPUT - -3 clock=1152592 state=1
+DIAG: INPUT + -3 clock=1152848 state=1
+DIAG: INPUT - -3 clock=1153072 state=1
+DIAG: INPUT + -3 clock=1153264 state=1
+DIAG: INPUT - -3 clock=1153520 state=1
+DIAG: INPUT + -3 clock=1154224 state=1
+DIAG: INPUT - -3 clock=1154832 state=1
+DIAG: INPUT + -4 clock=1156896 state=1
+DIAG: INPUT - -4 clock=1157024 state=1
+DIAG: INPUT + -4 clock=1157088 state=1
+DIAG: INPUT - -4 clock=1159488 state=1
+DIAG: INPUT + -3 clock=1163136 state=1
+DIAG: INPUT - -3 clock=1163328 state=1
+DIAG: INPUT + -4 clock=1164000 state=1
+DIAG: INPUT - -4 clock=1164608 state=1
+DIAG: INPUT + -4 clock=1167712 state=1
+DIAG: INPUT - -4 clock=1168352 state=1
+DIAG: INPUT + -3 clock=1169248 state=1
+DIAG: INPUT - -3 clock=1169888 state=1
+DIAG: INPUT + -5 clock=1170272 state=1
+DIAG: INPUT - -5 clock=1170496 state=1
+DIAG: INPUT + -3 clock=1171136 state=1
+DIAG: INPUT - -3 clock=1173696 state=1
+DIAG: INPUT + -5 clock=1176192 state=1
+DIAG: INPUT - -5 clock=1176384 state=1
+DIAG: INPUT + -5 clock=1178080 state=1
+DIAG: INPUT - -5 clock=1178240 state=1
+DIAG: INPUT + -5 clock=1180064 state=1
+DIAG: INPUT - -5 clock=1180256 state=1
+DIAG: INPUT + -5 clock=1181952 state=1
+DIAG: INPUT - -5 clock=1182112 state=1
+DIAG: INPUT + -5 clock=1183520 state=1
+DIAG: INPUT - -5 clock=1183680 state=1
+DIAG: INPUT + -5 clock=1185152 state=1
+DIAG: INPUT - -5 clock=1185344 state=1
+DIAG: INPUT + -5 clock=1186944 state=1
+DIAG: INPUT - -5 clock=1187136 state=1
+DIAG: INPUT + -5 clock=1188224 state=1
+DIAG: INPUT - -5 clock=1188352 state=1
+DIAG: INPUT + -5 clock=1200064 state=1
+DIAG: INPUT - -5 clock=1200192 state=1
+DIAG: INPUT + -5 clock=1204960 state=20
+DIAG: INPUT - -5 clock=1205088 state=20
+DIAG: INPUT + -5 clock=1205376 state=20
+DIAG: INPUT - -5 clock=1205472 state=20
+DIAG: INPUT + -5 clock=1205600 state=20
+DIAG: INPUT - -5 clock=1205664 state=20
+DIAG: INPUT + -5 clock=1205760 state=20
+DIAG: INPUT - -5 clock=1205856 state=20
+DIAG: INPUT + -5 clock=1211508 state=9
+DIAG: INPUT - -5 clock=1211700 state=9
+DIAG: INPUT + -4 clock=1214104 state=1
+DIAG: INPUT - -4 clock=1215128 state=1
+DIAG: INPUT + -5 clock=1215288 state=1
+DIAG: INPUT - -5 clock=1215480 state=1
+DIAG: INPUT + -4 clock=1216152 state=1
+DIAG: INPUT - -4 clock=1216440 state=1
+DIAG: INPUT + -3 clock=1216664 state=1
+DIAG: INPUT - -3 clock=1217304 state=1
+DIAG: INPUT + -4 clock=1217336 state=1
+DIAG: INPUT - -4 clock=1217464 state=1
+DIAG: INPUT + -3 clock=1218808 state=1
+DIAG: INPUT - -3 clock=1219032 state=1
+DIAG: INPUT + -4 clock=1219128 state=1
+DIAG: INPUT + 50 clock=1219544 state=1
+DIAG: INPUT - 50 clock=1219864 state=1
+DIAG: INPUT - -4 clock=1219992 state=1
+DIAG: INPUT + 50 clock=1220536 state=1
+DIAG: INPUT - 50 clock=1220728 state=1
+DIAG: INPUT + 50 clock=1221016 state=1
+DIAG: INPUT - 50 clock=1221208 state=1
+DIAG: INPUT + -5 clock=1221368 state=1
+DIAG: INPUT - -5 clock=1221560 state=1
+DIAG: INPUT + -4 clock=1221880 state=1
+DIAG: INPUT - -4 clock=1222328 state=1
+DIAG: INPUT + -4 clock=1222456 state=1
+DIAG: INPUT + 50 clock=1223096 state=1
+DIAG: INPUT - 50 clock=1223704 state=1
+DIAG: INPUT + 50 clock=1224856 state=1
+DIAG: INPUT - 50 clock=1225112 state=1
+DIAG: INPUT - -4 clock=1225976 state=1
+DIAG: INPUT + -4 clock=1226360 state=1
+DIAG: INPUT - -4 clock=1226808 state=1
+DIAG: INPUT + 42 clock=1226808 state=1
+DIAG: INPUT - 42 clock=1227160 state=1
+DIAG: INPUT + 42 clock=1227288 state=1
+DIAG: INPUT - 42 clock=1227448 state=1
+DIAG: INPUT + 42 clock=1227512 state=1
+DIAG: INPUT - 42 clock=1227640 state=1
+DIAG: INPUT + 42 clock=1227736 state=1
+DIAG: INPUT - 42 clock=1227832 state=1
+DIAG: INPUT + 42 clock=1227896 state=1
+DIAG: INPUT - 42 clock=1228024 state=1
+DIAG: INPUT + 50 clock=1228856 state=1
+DIAG: INPUT + -4 clock=1228920 state=1
+DIAG: INPUT - 50 clock=1229080 state=1
+DIAG: INPUT - -4 clock=1229144 state=1
+DIAG: INPUT + -3 clock=1229176 state=1
+DIAG: INPUT + 50 clock=1229592 state=1
+DIAG: INPUT + -1 clock=1229944 state=1
+DIAG: INPUT - 50 clock=1230168 state=1
+DIAG: INPUT - -1 clock=1230552 state=1
+DIAG: INPUT - -3 clock=1230776 state=1
+DIAG: INPUT + -3 clock=1233080 state=1
+DIAG: INPUT + 50 clock=1233176 state=1
+DIAG: INPUT - 50 clock=1233944 state=1
+DIAG: INPUT + -1 clock=1234104 state=1
+DIAG: INPUT - -3 clock=1234168 state=1
+DIAG: INPUT + -3 clock=1234328 state=1
+DIAG: INPUT - -1 clock=1234424 state=1
+DIAG: INPUT + 50 clock=1234584 state=1
+DIAG: INPUT - 50 clock=1234808 state=1
+DIAG: INPUT + 50 clock=1234968 state=1
+DIAG: INPUT - 50 clock=1235128 state=1
+DIAG: INPUT - -3 clock=1235544 state=1
+DIAG: INPUT + -3 clock=1235800 state=1
+DIAG: INPUT - -3 clock=1237048 state=1
+DIAG: INPUT + 50 clock=1242296 state=1
+DIAG: INPUT + -3 clock=1242328 state=1
+DIAG: INPUT - 50 clock=1242424 state=1
+DIAG: INPUT - -3 clock=1242648 state=1
+DIAG: INPUT + -3 clock=1242776 state=1
+DIAG: INPUT - -3 clock=1242936 state=1
+DIAG: INPUT + -5 clock=1244120 state=1
+DIAG: INPUT - -5 clock=1244280 state=1
+DIAG: INPUT + -5 clock=1245240 state=1
+DIAG: INPUT - -5 clock=1245432 state=1
+DIAG: INPUT + 35 clock=1249656 state=1
+DIAG: INPUT - 35 clock=1249752 state=1
+DIAG: INPUT + -3 clock=1251864 state=1
+DIAG: INPUT + 50 clock=1252216 state=1
+DIAG: INPUT - 50 clock=1252824 state=1
+DIAG: INPUT + 50 clock=1253144 state=1
+DIAG: INPUT + -5 clock=1254232 state=1
+DIAG: INPUT - -5 clock=1254744 state=1
+DIAG: INPUT - 50 clock=1254776 state=1
+DIAG: INPUT + 50 clock=1254808 state=1
+DIAG: INPUT + -5 clock=1254840 state=1
+DIAG: INPUT - -5 clock=1255096 state=1
+DIAG: INPUT - 50 clock=1255096 state=1
+DIAG: INPUT - -3 clock=1255416 state=1
+DIAG: INPUT + -3 clock=1255576 state=1
+DIAG: INPUT + 50 clock=1256088 state=1
+DIAG: INPUT - 50 clock=1256504 state=1
+DIAG: INPUT + -1 clock=1257048 state=1
+DIAG: INPUT - -3 clock=1257048 state=1
+DIAG: INPUT + -4 clock=1257080 state=1
+DIAG: INPUT + 50 clock=1257112 state=1
+DIAG: INPUT - 50 clock=1257560 state=1
+DIAG: INPUT + 50 clock=1258040 state=1
+DIAG: INPUT - 50 clock=1258488 state=1
+DIAG: INPUT - -1 clock=1258488 state=1
+DIAG: INPUT + 50 clock=1258968 state=1
+DIAG: INPUT - 50 clock=1259320 state=1
+DIAG: INPUT + 50 clock=1259864 state=1
+DIAG: INPUT - 50 clock=1260344 state=1
+DIAG: INPUT + 50 clock=1260760 state=1
+DIAG: INPUT - 50 clock=1261240 state=1
+DIAG: INPUT + 50 clock=1261720 state=1
+DIAG: INPUT - 50 clock=1262232 state=1
+DIAG: INPUT + 50 clock=1262584 state=1
+DIAG: INPUT - 50 clock=1263128 state=1
+DIAG: INPUT + 50 clock=1263416 state=1
+DIAG: INPUT - 50 clock=1263864 state=1
+DIAG: INPUT + 50 clock=1264216 state=1
+DIAG: INPUT - 50 clock=1264568 state=1
+DIAG: INPUT + -1 clock=1265048 state=1
+DIAG: INPUT - -4 clock=1265048 state=1
+DIAG: INPUT - -1 clock=1265080 state=1
+DIAG: INPUT + -3 clock=1265112 state=1
+DIAG: INPUT + 50 clock=1265176 state=1
+DIAG: INPUT - -3 clock=1265336 state=1
+DIAG: INPUT + -4 clock=1265464 state=1
+DIAG: INPUT - 50 clock=1265464 state=1
+DIAG: INPUT + 50 clock=1265592 state=1
+DIAG: INPUT - 50 clock=1265944 state=1
+DIAG: INPUT + -5 clock=1265976 state=1
+DIAG: INPUT - -4 clock=1266200 state=1
+DIAG: INPUT - -5 clock=1266264 state=1
+DIAG: INPUT + 50 clock=1266552 state=1
+DIAG: INPUT + -4 clock=1266936 state=1
+DIAG: INPUT - 50 clock=1267032 state=1
+DIAG: INPUT - -4 clock=1267576 state=1
+DIAG: INPUT + -4 clock=1267672 state=1
+DIAG: INPUT + 50 clock=1268088 state=1
+DIAG: INPUT - -4 clock=1268440 state=1
+DIAG: INPUT - 50 clock=1268504 state=1
+DIAG: INPUT + 50 clock=1268632 state=1
+DIAG: INPUT + -3 clock=1268824 state=1
+DIAG: INPUT - 50 clock=1269272 state=1
+DIAG: INPUT + -1 clock=1269272 state=1
+DIAG: INPUT - -1 clock=1269336 state=1
+DIAG: INPUT - -3 clock=1269336 state=1
+DIAG: INPUT + -1 clock=1269368 state=1
+DIAG: INPUT - -1 clock=1269528 state=1
+DIAG: INPUT + -3 clock=1269688 state=1
+DIAG: INPUT - -3 clock=1269912 state=1
+DIAG: INPUT + -3 clock=1270104 state=1
+DIAG: INPUT - -3 clock=1270776 state=1
+DIAG: INPUT + -4 clock=1271192 state=1
+DIAG: INPUT - -4 clock=1271320 state=1
+DIAG: INPUT + -4 clock=1271448 state=1
+DIAG: INPUT + 50 clock=1271896 state=1
+DIAG: INPUT - 50 clock=1272536 state=1
+DIAG: INPUT + 50 clock=1273304 state=1
+DIAG: INPUT + -5 clock=1274200 state=1
+DIAG: INPUT - -5 clock=1276408 state=1
+DIAG: INPUT - 50 clock=1276408 state=1
+DIAG: INPUT - -4 clock=1276568 state=1
+DIAG: INPUT + 50 clock=1277880 state=1
+DIAG: INPUT - 50 clock=1278296 state=1
+DIAG: INPUT + 50 clock=1278488 state=1
+DIAG: INPUT + -4 clock=1278680 state=1
+DIAG: INPUT - 50 clock=1279736 state=1
+DIAG: INPUT - -4 clock=1279864 state=1
+DIAG: INPUT + -5 clock=1280216 state=1
+DIAG: INPUT - -5 clock=1280408 state=1
+DIAG: INPUT + -4 clock=1280472 state=1
+DIAG: INPUT - -4 clock=1280856 state=1
+DIAG: INPUT + -1 clock=1281016 state=1
+DIAG: INPUT + -4 clock=1281144 state=1
+DIAG: INPUT - -1 clock=1281144 state=1
+DIAG: INPUT - -4 clock=1281176 state=1
+DIAG: INPUT + 50 clock=1281656 state=1
+DIAG: INPUT - 50 clock=1281880 state=1
+DIAG: INPUT + -4 clock=1282104 state=1
+DIAG: INPUT - -4 clock=1282232 state=1
+DIAG: INPUT + -3 clock=1282648 state=1
+DIAG: INPUT - -3 clock=1282744 state=1
+DIAG: INPUT + -5 clock=1283896 state=1
+DIAG: INPUT - -5 clock=1284088 state=1
+DIAG: INPUT + -5 clock=1285080 state=1
+DIAG: INPUT - -5 clock=1285176 state=1
+DIAG: INPUT + -3 clock=1285592 state=1
+DIAG: INPUT + 50 clock=1285592 state=1
+DIAG: INPUT - 50 clock=1285752 state=1
+DIAG: INPUT - -3 clock=1285816 state=1
+DIAG: INPUT + -5 clock=1285944 state=1
+DIAG: INPUT - -5 clock=1286104 state=1
+DIAG: INPUT + -3 clock=1286136 state=1
+DIAG: INPUT + 50 clock=1286360 state=1
+DIAG: INPUT - 50 clock=1286520 state=1
+DIAG: INPUT + -1 clock=1286616 state=1
+DIAG: INPUT - -3 clock=1286648 state=1
+DIAG: INPUT - -1 clock=1286648 state=1
+DIAG: INPUT + 50 clock=1286776 state=1
+DIAG: INPUT + -3 clock=1286808 state=1
+DIAG: INPUT - 50 clock=1286968 state=1
+DIAG: INPUT - -3 clock=1287096 state=1
+DIAG: INPUT + 50 clock=1287224 state=1
+DIAG: INPUT - 50 clock=1287384 state=1
+DIAG: INPUT + -5 clock=1287480 state=1
+DIAG: INPUT - -5 clock=1287640 state=1
+DIAG: INPUT + -3 clock=1287672 state=1
+DIAG: INPUT - -3 clock=1287896 state=1
+DIAG: INPUT + 50 clock=1288216 state=1
+DIAG: INPUT - 50 clock=1288376 state=1
+DIAG: INPUT + -3 clock=1288632 state=1
+DIAG: INPUT + 50 clock=1288664 state=1
+DIAG: INPUT - 50 clock=1288824 state=1
+DIAG: INPUT - -3 clock=1288952 state=1
+DIAG: INPUT + -5 clock=1289016 state=1
+DIAG: INPUT - -5 clock=1289144 state=1
+DIAG: INPUT + -5 clock=1289464 state=1
+DIAG: INPUT - -5 clock=1289624 state=1
+DIAG: INPUT + -3 clock=1289752 state=1
+DIAG: INPUT + 50 clock=1289816 state=1
+DIAG: INPUT - 50 clock=1290008 state=1
+DIAG: INPUT - -3 clock=1290008 state=1
+DIAG: INPUT + 50 clock=1290168 state=1
+DIAG: INPUT + -3 clock=1290200 state=1
+DIAG: INPUT - 50 clock=1290360 state=1
+DIAG: INPUT + 50 clock=1290552 state=1
+DIAG: INPUT - -3 clock=1290552 state=1
+DIAG: INPUT - 50 clock=1290680 state=1
+DIAG: INPUT + -3 clock=1290744 state=1
+DIAG: INPUT - -3 clock=1290968 state=1
+DIAG: INPUT + -3 clock=1291064 state=1
+DIAG: INPUT - -3 clock=1291192 state=1
+DIAG: INPUT + -4 clock=1291928 state=1
+DIAG: INPUT - -4 clock=1292696 state=1
+DIAG: INPUT + -4 clock=1292888 state=1
+DIAG: INPUT - -4 clock=1292984 state=1
+DIAG: INPUT + -4 clock=1293112 state=1
+DIAG: INPUT + -5 clock=1293464 state=1
+DIAG: INPUT - -4 clock=1293464 state=1
+DIAG: INPUT - -5 clock=1293624 state=1
+DIAG: INPUT + -4 clock=1294008 state=1
+DIAG: INPUT - -4 clock=1294168 state=1
+DIAG: INPUT + -5 clock=1294200 state=1
+DIAG: INPUT - -5 clock=1294360 state=1
+DIAG: INPUT + -4 clock=1294872 state=1
+DIAG: INPUT + -5 clock=1295000 state=1
+DIAG: INPUT - -4 clock=1295032 state=1
+DIAG: INPUT - -5 clock=1295192 state=1
+DIAG: INPUT + -4 clock=1295544 state=1
+DIAG: INPUT - -4 clock=1295992 state=1
+DIAG: INPUT + 50 clock=1296696 state=1
+DIAG: INPUT - 50 clock=1297432 state=1
+DIAG: INPUT + 50 clock=1298200 state=1
+DIAG: INPUT + -4 clock=1299160 state=1
+DIAG: INPUT - 50 clock=1299864 state=1
+DIAG: INPUT - -4 clock=1299928 state=1
+DIAG: INPUT + 50 clock=1300408 state=1
+DIAG: INPUT + -4 clock=1300600 state=1
+DIAG: INPUT - 50 clock=1300632 state=1
+DIAG: INPUT - -4 clock=1300856 state=1
+DIAG: INPUT + -5 clock=1300952 state=1
+DIAG: INPUT - -5 clock=1301336 state=1
+DIAG: INPUT + -5 clock=1301432 state=1
+DIAG: INPUT - -5 clock=1301592 state=1
+DIAG: INPUT + -5 clock=1301688 state=1
+DIAG: INPUT - -5 clock=1301816 state=1
+DIAG: INPUT + -5 clock=1301912 state=1
+DIAG: INPUT - -5 clock=1302072 state=1
+DIAG: INPUT + -5 clock=1302136 state=1
+DIAG: INPUT - -5 clock=1302264 state=1
+DIAG: INPUT + -5 clock=1302392 state=1
+DIAG: INPUT - -5 clock=1302488 state=1
+DIAG: INPUT + -4 clock=1302776 state=1
+DIAG: INPUT - -4 clock=1302872 state=1
+DIAG: INPUT + -3 clock=1302872 state=1
+DIAG: INPUT - -3 clock=1302904 state=1
+DIAG: INPUT + -4 clock=1303000 state=1
+DIAG: INPUT - -4 clock=1303736 state=1
+DIAG: INPUT + -4 clock=1303864 state=1
+DIAG: INPUT - -4 clock=1303992 state=1
+DIAG: INPUT + -4 clock=1304088 state=1
+DIAG: INPUT - -4 clock=1304632 state=1
+DIAG: INPUT + -4 clock=1304920 state=1
+DIAG: INPUT + 50 clock=1305624 state=1
+DIAG: INPUT - 50 clock=1305784 state=1
+DIAG: INPUT - -4 clock=1305912 state=1
+DIAG: INPUT + -5 clock=1306232 state=1
+DIAG: INPUT - -5 clock=1307160 state=1
+DIAG: INPUT + -5 clock=1307224 state=1
+DIAG: INPUT - -5 clock=1307352 state=1
+DIAG: INPUT + -5 clock=1307448 state=1
+DIAG: INPUT - -5 clock=1307576 state=1
+DIAG: INPUT + -5 clock=1307672 state=1
+DIAG: INPUT - -5 clock=1307800 state=1
+DIAG: INPUT + -4 clock=1307832 state=1
+DIAG: INPUT - -4 clock=1308536 state=1
+DIAG: INPUT + -3 clock=1308952 state=1
+DIAG: INPUT + -5 clock=1309592 state=1
+DIAG: INPUT - -3 clock=1309624 state=1
+DIAG: INPUT - -5 clock=1309784 state=1
+DIAG: INPUT + -3 clock=1310296 state=1
+DIAG: INPUT - -3 clock=1311256 state=1
+DIAG: INPUT + -3 clock=1311480 state=1
+DIAG: INPUT - -3 clock=1312248 state=1
+DIAG: INPUT + -4 clock=1312312 state=1
+DIAG: INPUT - -4 clock=1312600 state=1
+DIAG: INPUT + -3 clock=1312632 state=1
+DIAG: INPUT - -3 clock=1312728 state=1
+DIAG: INPUT + -3 clock=1312856 state=1
+DIAG: INPUT - -3 clock=1312984 state=1
+DIAG: INPUT + -4 clock=1313048 state=1
+DIAG: INPUT - -4 clock=1313144 state=1
+DIAG: INPUT + -4 clock=1313560 state=1
+DIAG: INPUT - -4 clock=1315096 state=1
+DIAG: INPUT + -3 clock=1315128 state=1
+DIAG: INPUT + 50 clock=1315192 state=1
+DIAG: INPUT - 50 clock=1315448 state=1
+DIAG: INPUT + 50 clock=1315672 state=1
+DIAG: INPUT - 50 clock=1316280 state=1
+DIAG: INPUT + -5 clock=1316376 state=1
+DIAG: INPUT - -5 clock=1316952 state=1
+DIAG: INPUT - -3 clock=1317560 state=1
+DIAG: INPUT + -4 clock=1323256 state=1
+DIAG: INPUT - -4 clock=1324184 state=1
+DIAG: INPUT + -4 clock=1324696 state=1
+DIAG: INPUT - -4 clock=1324824 state=1
+DIAG: INPUT + -4 clock=1325976 state=1
+DIAG: INPUT + -1 clock=1326104 state=1
+DIAG: INPUT - -4 clock=1326168 state=1
+DIAG: INPUT - -1 clock=1326296 state=1
+DIAG: INPUT + -4 clock=1326712 state=1
+DIAG: INPUT - -4 clock=1326936 state=1
+DIAG: INPUT + -4 clock=1327384 state=1
+DIAG: INPUT - -4 clock=1327512 state=1
+DIAG: INPUT + -4 clock=1327576 state=1
+DIAG: INPUT + 50 clock=1328248 state=1
+DIAG: INPUT - 50 clock=1328600 state=1
+DIAG: INPUT - -4 clock=1328664 state=1
+DIAG: INPUT + -3 clock=1328792 state=1
+DIAG: INPUT + 50 clock=1328824 state=1
+DIAG: INPUT + -1 clock=1329208 state=1
+DIAG: INPUT - -3 clock=1329208 state=1
+DIAG: INPUT - 50 clock=1329240 state=1
+DIAG: INPUT - -1 clock=1329240 state=1
+DIAG: INPUT + -4 clock=1329752 state=1
+DIAG: INPUT - -4 clock=1329912 state=1
+DIAG: INPUT + 50 clock=1330200 state=1
+DIAG: INPUT - 50 clock=1330584 state=1
+DIAG: INPUT + 50 clock=1330936 state=1
+DIAG: INPUT - 50 clock=1331256 state=1
+DIAG: INPUT + -3 clock=1331992 state=1
+DIAG: INPUT + 50 clock=1332248 state=1
+DIAG: INPUT - 50 clock=1332536 state=1
+DIAG: INPUT - -3 clock=1333144 state=1
+DIAG: INPUT + -4 clock=1333720 state=1
+DIAG: INPUT + 50 clock=1333944 state=1
+DIAG: INPUT - 50 clock=1334296 state=1
+DIAG: INPUT - -4 clock=1336312 state=1
+DIAG: INPUT + -4 clock=1336472 state=1
+DIAG: INPUT + 50 clock=1336568 state=1
+DIAG: INPUT - 50 clock=1337144 state=1
+DIAG: INPUT + 50 clock=1337912 state=1
+DIAG: INPUT - 50 clock=1338328 state=1
+DIAG: INPUT + -1 clock=1339064 state=1
+DIAG: INPUT - -4 clock=1339192 state=1
+DIAG: INPUT + -4 clock=1339320 state=1
+DIAG: INPUT - -1 clock=1339320 state=1
+DIAG: INPUT - -4 clock=1339352 state=1
+DIAG: INPUT + -4 clock=1339832 state=1
+DIAG: INPUT - -4 clock=1340408 state=1
+DIAG: INPUT + -3 clock=1340536 state=1
+DIAG: INPUT + 50 clock=1340984 state=1
+DIAG: INPUT - 50 clock=1341272 state=1
+DIAG: INPUT + 50 clock=1342072 state=1
+DIAG: INPUT - 50 clock=1342360 state=1
+DIAG: INPUT - -3 clock=1343320 state=1
+DIAG: INPUT + -4 clock=1344216 state=1
+DIAG: INPUT - -4 clock=1344376 state=1
+DIAG: INPUT + 50 clock=1344792 state=1
+DIAG: INPUT - 50 clock=1345560 state=1
+DIAG: INPUT + 50 clock=1345656 state=1
+DIAG: INPUT + -4 clock=1345912 state=1
+DIAG: INPUT - 50 clock=1346264 state=1
+DIAG: INPUT - -4 clock=1346552 state=1
+DIAG: INPUT + -4 clock=1347192 state=1
+DIAG: INPUT - -4 clock=1347352 state=1
+DIAG: INPUT + -3 clock=1347416 state=1
+DIAG: INPUT - -3 clock=1347672 state=1
+DIAG: INPUT + 50 clock=1347704 state=1
+DIAG: INPUT - 50 clock=1348024 state=1
+DIAG: INPUT + 50 clock=1348152 state=1
+DIAG: INPUT - 50 clock=1348792 state=1
+DIAG: INPUT + 50 clock=1349720 state=1
+DIAG: INPUT - 50 clock=1350072 state=1
+DIAG: INPUT + 50 clock=1350392 state=1
+DIAG: INPUT + -4 clock=1350680 state=1
+DIAG: INPUT - 50 clock=1351096 state=1
+DIAG: INPUT + 50 clock=1351288 state=1
+DIAG: INPUT - 50 clock=1351704 state=1
+DIAG: INPUT - -4 clock=1351768 state=1
+DIAG: INPUT + -3 clock=1351864 state=1
+DIAG: INPUT + 50 clock=1351928 state=1
+DIAG: INPUT - 50 clock=1352600 state=1
+DIAG: INPUT - -3 clock=1352856 state=1
+DIAG: INPUT + -4 clock=1352984 state=1
+DIAG: INPUT + 50 clock=1353112 state=1
+DIAG: INPUT - 50 clock=1353560 state=1
+DIAG: INPUT - -4 clock=1354136 state=1
+DIAG: INPUT + -5 clock=1354456 state=1
+DIAG: INPUT - -5 clock=1354712 state=1
+DIAG: INPUT + -5 clock=1354776 state=1
+DIAG: INPUT - -5 clock=1354968 state=1
+DIAG: INPUT + -5 clock=1355000 state=1
+DIAG: INPUT - -5 clock=1355192 state=1
+DIAG: INPUT + -5 clock=1355256 state=1
+DIAG: INPUT - -5 clock=1355416 state=1
+DIAG: INPUT + -5 clock=1355480 state=1
+DIAG: INPUT - -5 clock=1355640 state=1
+DIAG: INPUT + -5 clock=1355736 state=1
+DIAG: INPUT - -5 clock=1355864 state=1
+DIAG: INPUT + -4 clock=1356056 state=1
+DIAG: INPUT - -4 clock=1356312 state=1
+DIAG: INPUT + -4 clock=1356536 state=1
+DIAG: INPUT - -4 clock=1356664 state=1
+DIAG: INPUT + -4 clock=1356728 state=1
+DIAG: INPUT + 50 clock=1357304 state=1
+DIAG: INPUT - 50 clock=1357816 state=1
+DIAG: INPUT + 50 clock=1358168 state=1
+DIAG: INPUT - 50 clock=1359160 state=1
+DIAG: INPUT - -4 clock=1359416 state=1
+DIAG: INPUT + -3 clock=1360152 state=1
+DIAG: INPUT - -3 clock=1360408 state=1
+DIAG: INPUT + -3 clock=1360856 state=1
+DIAG: INPUT + 50 clock=1361496 state=1
+DIAG: INPUT - 50 clock=1361816 state=1
+DIAG: INPUT - -3 clock=1362296 state=1
+DIAG: INPUT + -4 clock=1362328 state=1
+DIAG: INPUT + -5 clock=1363352 state=1
+DIAG: INPUT - -5 clock=1363512 state=1
+DIAG: INPUT - -4 clock=1363960 state=1
+DIAG: INPUT + -4 clock=1364184 state=1
+DIAG: INPUT - -4 clock=1364344 state=1
+DIAG: INPUT + -4 clock=1364408 state=1
+DIAG: INPUT - -4 clock=1364984 state=1
+DIAG: INPUT + -4 clock=1365176 state=1
+DIAG: INPUT - -4 clock=1365336 state=1
+DIAG: INPUT + -4 clock=1365368 state=1
+DIAG: INPUT - -4 clock=1366200 state=1
+DIAG: INPUT + -4 clock=1366680 state=1
+DIAG: INPUT - -4 clock=1366808 state=1
+DIAG: INPUT + -4 clock=1366936 state=1
+DIAG: INPUT + 50 clock=1367736 state=1
+DIAG: INPUT - -4 clock=1367768 state=1
+DIAG: INPUT + -3 clock=1367800 state=1
+DIAG: INPUT - 50 clock=1368216 state=1
+DIAG: INPUT + 50 clock=1368664 state=1
+DIAG: INPUT - 50 clock=1368824 state=1
+DIAG: INPUT - -3 clock=1369048 state=1
+DIAG: INPUT + -3 clock=1370392 state=1
+DIAG: INPUT + -1 clock=1370936 state=1
+DIAG: INPUT - -3 clock=1370936 state=1
+DIAG: INPUT + -4 clock=1370936 state=1
+DIAG: INPUT - -1 clock=1370968 state=1
+DIAG: INPUT - -4 clock=1371608 state=1
+DIAG: INPUT + -4 clock=1372664 state=1
+DIAG: INPUT + 50 clock=1375288 state=1
+DIAG: INPUT - 50 clock=1375672 state=1
+DIAG: INPUT + 50 clock=1376536 state=1
+DIAG: INPUT - 50 clock=1377144 state=1
+DIAG: INPUT - -4 clock=1377208 state=1
+DIAG: INPUT + -4 clock=1378488 state=1
+DIAG: INPUT - -4 clock=1378840 state=1
+DIAG: INPUT + -3 clock=1380504 state=1
+DIAG: INPUT - -3 clock=1380632 state=1
+DIAG: INPUT + -4 clock=1380696 state=1
+DIAG: INPUT - -4 clock=1380888 state=1
+DIAG: INPUT + 50 clock=1383160 state=1
+DIAG: INPUT + -3 clock=1383288 state=1
+DIAG: INPUT - 50 clock=1383288 state=1
+DIAG: INPUT - -3 clock=1383832 state=1
+DIAG: INPUT + -3 clock=1383992 state=1
+DIAG: INPUT - -3 clock=1384120 state=1
+DIAG: INPUT + -4 clock=1384600 state=1
+DIAG: INPUT - -4 clock=1384824 state=1
+DIAG: INPUT + -4 clock=1388600 state=1
+DIAG: INPUT - -4 clock=1388824 state=1
+DIAG: INPUT + -5 clock=1389048 state=1
+DIAG: INPUT - -5 clock=1389240 state=1
+DIAG: INPUT + -4 clock=1390104 state=1
+DIAG: INPUT - -4 clock=1390328 state=1
+DIAG: INPUT + -4 clock=1390424 state=1
+DIAG: INPUT - -4 clock=1390552 state=1
+DIAG: INPUT + -4 clock=1390712 state=1
+DIAG: INPUT - -4 clock=1390808 state=1
+DIAG: INPUT + -4 clock=1390904 state=1
+DIAG: INPUT - -4 clock=1391000 state=1
+DIAG: INPUT + -4 clock=1391096 state=1
+DIAG: INPUT - -4 clock=1391256 state=1
+DIAG: INPUT + -5 clock=1391416 state=1
+DIAG: INPUT - -5 clock=1391608 state=1
+DIAG: INPUT + -4 clock=1392056 state=1
+DIAG: INPUT - -4 clock=1392248 state=1
+DIAG: INPUT + -4 clock=1392344 state=1
+DIAG: INPUT - -4 clock=1392472 state=1
+DIAG: INPUT + -4 clock=1392600 state=1
+DIAG: INPUT + 50 clock=1393880 state=1
+DIAG: INPUT - 50 clock=1394104 state=1
+DIAG: INPUT + -5 clock=1394232 state=1
+DIAG: INPUT - -5 clock=1394392 state=1
+DIAG: INPUT + -5 clock=1394488 state=1
+DIAG: INPUT - -4 clock=1394520 state=1
+DIAG: INPUT - -5 clock=1394648 state=1
+DIAG: INPUT + -5 clock=1394680 state=1
+DIAG: INPUT - -5 clock=1394872 state=1
+DIAG: INPUT + -5 clock=1394936 state=1
+DIAG: INPUT + -3 clock=1395096 state=1
+DIAG: INPUT - -5 clock=1395128 state=1
+DIAG: INPUT - -3 clock=1396408 state=1
+DIAG: INPUT + -4 clock=1396440 state=1
+DIAG: INPUT - -4 clock=1396984 state=1
+DIAG: INPUT + 42 clock=1396984 state=1
+DIAG: INPUT - 42 clock=1397240 state=1
+DIAG: INPUT + 42 clock=1397496 state=1
+DIAG: INPUT - 42 clock=1397688 state=1
+DIAG: INPUT + -4 clock=1397784 state=1
+DIAG: INPUT - -4 clock=1397912 state=1
+DIAG: INPUT + -4 clock=1399672 state=1
+DIAG: INPUT - -4 clock=1399800 state=1
+DIAG: INPUT + -4 clock=1399896 state=1
+DIAG: INPUT - -4 clock=1400536 state=1
+DIAG: INPUT + -5 clock=1400600 state=1
+DIAG: INPUT - -5 clock=1400792 state=1
+DIAG: INPUT + -4 clock=1401304 state=1
+DIAG: INPUT + 50 clock=1401720 state=1
+DIAG: INPUT - 50 clock=1401880 state=1
+DIAG: INPUT - -4 clock=1402040 state=1
+DIAG: INPUT + -5 clock=1402040 state=1
+DIAG: INPUT - -5 clock=1402200 state=1
+DIAG: INPUT + -5 clock=1402328 state=1
+DIAG: INPUT - -5 clock=1402456 state=1
+DIAG: INPUT + -5 clock=1402552 state=1
+DIAG: INPUT - -5 clock=1402680 state=1
+DIAG: INPUT + -5 clock=1402776 state=1
+DIAG: INPUT - -5 clock=1402936 state=1
+DIAG: INPUT + -5 clock=1403000 state=1
+DIAG: INPUT - -5 clock=1403160 state=1
+DIAG: INPUT + -5 clock=1403256 state=1
+DIAG: INPUT - -5 clock=1403416 state=1
+DIAG: INPUT + -5 clock=1403480 state=1
+DIAG: INPUT - -5 clock=1403640 state=1
+DIAG: INPUT + -5 clock=1403704 state=1
+DIAG: INPUT - -5 clock=1403896 state=1
+DIAG: INPUT + -4 clock=1404056 state=1
+DIAG: INPUT + 50 clock=1407128 state=1
+DIAG: INPUT - -4 clock=1407576 state=1
+DIAG: INPUT - 50 clock=1407576 state=1
+DIAG: INPUT + 50 clock=1407800 state=1
+DIAG: INPUT - 50 clock=1407960 state=1
+DIAG: INPUT + -3 clock=1408088 state=1
+DIAG: INPUT - -3 clock=1408664 state=1
+DIAG: INPUT + -4 clock=1409176 state=1
+DIAG: INPUT + 50 clock=1409880 state=1
+DIAG: INPUT - 50 clock=1410360 state=1
+DIAG: INPUT + 50 clock=1410712 state=1
+DIAG: INPUT - 50 clock=1411320 state=1
+DIAG: INPUT - -4 clock=1411448 state=1
+DIAG: INPUT + -3 clock=1412856 state=1
+DIAG: INPUT - -3 clock=1413464 state=1
+DIAG: INPUT + -4 clock=1413464 state=1
+DIAG: INPUT - -4 clock=1413688 state=1
+DIAG: INPUT + -3 clock=1413752 state=1
+DIAG: INPUT + 50 clock=1415672 state=1
+DIAG: INPUT - -3 clock=1416152 state=1
+DIAG: INPUT - 50 clock=1416152 state=1
+DIAG: INPUT + -4 clock=1416216 state=1
+DIAG: INPUT + 50 clock=1416248 state=1
+DIAG: INPUT - -4 clock=1416408 state=1
+DIAG: INPUT - 50 clock=1416440 state=1
+DIAG: INPUT + -3 clock=1416440 state=1
+DIAG: INPUT - -3 clock=1417080 state=1
+DIAG: INPUT + 50 clock=1418072 state=1
+DIAG: INPUT + -3 clock=1418136 state=1
+DIAG: INPUT - -3 clock=1418296 state=1
+DIAG: INPUT - 50 clock=1418392 state=1
+DIAG: INPUT + 50 clock=1419224 state=1
+DIAG: INPUT - 50 clock=1419544 state=1
+DIAG: INPUT + 50 clock=1421880 state=1
+DIAG: INPUT - 50 clock=1422264 state=1
+DIAG: INPUT + 50 clock=1422552 state=1
+DIAG: INPUT - 50 clock=1422936 state=1
+DIAG: INPUT + -3 clock=1423224 state=1
+DIAG: INPUT + 50 clock=1423352 state=1
+DIAG: INPUT - -3 clock=1423416 state=1
+DIAG: INPUT + -3 clock=1423704 state=1
+DIAG: INPUT - 50 clock=1423736 state=1
+DIAG: INPUT + 50 clock=1423832 state=1
+DIAG: INPUT - 50 clock=1424024 state=1
+DIAG: INPUT - -3 clock=1424216 state=1
+DIAG: INPUT + -3 clock=1424600 state=1
+DIAG: INPUT - -3 clock=1424920 state=1
+DIAG: INPUT + -4 clock=1424984 state=1
+DIAG: INPUT + 50 clock=1425368 state=1
+DIAG: INPUT - 50 clock=1425464 state=1
+DIAG: INPUT + 50 clock=1426744 state=1
+DIAG: INPUT - 50 clock=1427096 state=1
+DIAG: INPUT - -4 clock=1428056 state=1
+DIAG: INPUT + -4 clock=1428312 state=1
+DIAG: INPUT - -4 clock=1428632 state=1
+DIAG: INPUT + -3 clock=1428728 state=1
+DIAG: INPUT - -3 clock=1429240 state=1
+DIAG: INPUT + -3 clock=1429848 state=1
+DIAG: INPUT - -3 clock=1429944 state=1
+DIAG: INPUT + -4 clock=1430104 state=1
+DIAG: INPUT - -4 clock=1430424 state=1
+DIAG: INPUT + -2 clock=1430872 state=1
+DIAG: INPUT + -4 clock=1430872 state=1
+DIAG: INPUT - -4 clock=1431000 state=1
+DIAG: INPUT - -2 clock=1431032 state=1
+DIAG: INPUT + -3 clock=1431576 state=1
+DIAG: INPUT - -3 clock=1431928 state=1
+DIAG: INPUT + -2 clock=1432792 state=1
+DIAG: INPUT - -2 clock=1432920 state=1
+DIAG: INPUT + -3 clock=1433176 state=1
+DIAG: INPUT - -3 clock=1434104 state=1
+DIAG: INPUT + -3 clock=1434168 state=1
+DIAG: INPUT + 50 clock=1434168 state=1
+DIAG: INPUT - 50 clock=1434520 state=1
+DIAG: INPUT + 50 clock=1435672 state=1
+DIAG: INPUT - 50 clock=1436120 state=1
+DIAG: INPUT - -3 clock=1436760 state=1
+DIAG: INPUT + -3 clock=1437304 state=1
+DIAG: INPUT + 50 clock=1437304 state=1
+DIAG: INPUT - 50 clock=1437560 state=1
+DIAG: INPUT - -3 clock=1437592 state=1
+DIAG: INPUT + -3 clock=1439736 state=1
+DIAG: INPUT - -3 clock=1440600 state=1
+DIAG: INPUT + -5 clock=1441016 state=1
+DIAG: INPUT - -5 clock=1441176 state=1
+DIAG: INPUT + -3 clock=1441336 state=1
+DIAG: INPUT - -3 clock=1441752 state=1
+DIAG: INPUT + 50 clock=1442264 state=1
+DIAG: INPUT + -3 clock=1442264 state=1
+DIAG: INPUT - 50 clock=1442328 state=1
+DIAG: INPUT + -5 clock=1442584 state=1
+DIAG: INPUT - -5 clock=1442744 state=1
+DIAG: INPUT - -3 clock=1442872 state=1
+DIAG: INPUT + -3 clock=1442968 state=1
+DIAG: INPUT - -3 clock=1443128 state=1
+DIAG: INPUT + -3 clock=1443192 state=1
+DIAG: INPUT - -3 clock=1443352 state=1
+DIAG: INPUT + -3 clock=1443864 state=1
+DIAG: INPUT - -3 clock=1444024 state=1
+DIAG: INPUT + -3 clock=1444600 state=1
+DIAG: INPUT + -2 clock=1444792 state=1
+DIAG: INPUT - -3 clock=1444824 state=1
+DIAG: INPUT - -2 clock=1444824 state=1
+DIAG: INPUT + -3 clock=1445176 state=1
+DIAG: INPUT + 50 clock=1445304 state=1
+DIAG: INPUT - 50 clock=1445624 state=1
+DIAG: INPUT - -3 clock=1445784 state=1
+DIAG: INPUT + -4 clock=1446008 state=1
+DIAG: INPUT + -5 clock=1446040 state=1
+DIAG: INPUT - -5 clock=1446360 state=1
+DIAG: INPUT - -4 clock=1446360 state=1
+DIAG: INPUT + -5 clock=1446456 state=1
+DIAG: INPUT - -5 clock=1446616 state=1
+DIAG: INPUT + -5 clock=1446680 state=1
+DIAG: INPUT - -5 clock=1446808 state=1
+DIAG: INPUT + -5 clock=1446904 state=1
+DIAG: INPUT - -5 clock=1447032 state=1
+DIAG: INPUT + -4 clock=1447064 state=1
+DIAG: INPUT + -5 clock=1447192 state=1
+DIAG: INPUT - -4 clock=1447304 state=1
+DIAG: INPUT - -5 clock=1447352 state=1
+DIAG: INPUT + -5 clock=1447416 state=1
+DIAG: INPUT - -5 clock=1447576 state=1
+DIAG: INPUT + -5 clock=1447672 state=1
+DIAG: INPUT - -5 clock=1447800 state=1
+DIAG: INPUT + -5 clock=1447896 state=1
+DIAG: INPUT - -5 clock=1448024 state=1
+DIAG: INPUT + -5 clock=1448088 state=1
+DIAG: INPUT - -5 clock=1448248 state=1
+DIAG: INPUT + -5 clock=1448344 state=1
+DIAG: INPUT - -5 clock=1448472 state=1
+DIAG: INPUT + -5 clock=1448568 state=1
+DIAG: INPUT - -5 clock=1448696 state=1
+DIAG: INPUT + -5 clock=1448792 state=1
+DIAG: INPUT - -5 clock=1448920 state=1
+DIAG: INPUT + -5 clock=1449016 state=1
+DIAG: INPUT - -5 clock=1449144 state=1
+DIAG: INPUT + -5 clock=1449240 state=1
+DIAG: INPUT - -5 clock=1449368 state=1
+DIAG: INPUT + -5 clock=1449464 state=1
+DIAG: INPUT - -5 clock=1449624 state=1
+DIAG: INPUT + -5 clock=1449720 state=1
+DIAG: INPUT - -5 clock=1449848 state=1
+DIAG: INPUT + -5 clock=1449912 state=1
+DIAG: INPUT - -5 clock=1450040 state=1
+DIAG: INPUT + -5 clock=1450104 state=1
+DIAG: INPUT - -5 clock=1450232 state=1
+DIAG: INPUT + -5 clock=1450296 state=1
+DIAG: INPUT - -5 clock=1450456 state=1
+DIAG: INPUT + -5 clock=1450520 state=1
+DIAG: INPUT - -5 clock=1450648 state=1
+DIAG: INPUT + -5 clock=1450712 state=1
+DIAG: INPUT - -5 clock=1450840 state=1
+DIAG: INPUT + -5 clock=1450936 state=1
+DIAG: INPUT - -5 clock=1451064 state=1
+DIAG: INPUT + -5 clock=1451128 state=1
+DIAG: INPUT - -5 clock=1451256 state=1
+DIAG: INPUT + -5 clock=1451352 state=1
+DIAG: INPUT - -5 clock=1451480 state=1
+DIAG: INPUT + -5 clock=1451544 state=1
+DIAG: INPUT - -5 clock=1451672 state=1
+DIAG: INPUT + -3 clock=1451864 state=1
+DIAG: INPUT + 50 clock=1451992 state=1
+DIAG: INPUT - 50 clock=1452216 state=1
+DIAG: INPUT + 50 clock=1452472 state=1
+DIAG: INPUT - 50 clock=1452696 state=1
+DIAG: INPUT + 50 clock=1452984 state=1
+DIAG: INPUT - 50 clock=1453112 state=1
+DIAG: INPUT + 50 clock=1453304 state=1
+DIAG: INPUT - 50 clock=1453432 state=1
+DIAG: INPUT + 50 clock=1453560 state=1
+DIAG: INPUT - 50 clock=1453688 state=1
+DIAG: INPUT - -3 clock=1454232 state=1
+DIAG: INPUT + -4 clock=1456856 state=1
+DIAG: INPUT + 50 clock=1457080 state=1
+DIAG: INPUT - 50 clock=1457240 state=1
+DIAG: INPUT + 50 clock=1458296 state=1
+DIAG: INPUT - 50 clock=1459128 state=1
+DIAG: INPUT + -5 clock=1459256 state=1
+DIAG: INPUT - -5 clock=1460696 state=1
+DIAG: INPUT - -4 clock=1460792 state=1
+DIAG: INPUT + -5 clock=1467672 state=1
+DIAG: INPUT - -5 clock=1467864 state=1
+DIAG: INPUT + -4 clock=1471084 state=9
+DIAG: INPUT - -4 clock=1471276 state=9
+DIAG: INPUT + -4 clock=1472492 state=9
+DIAG: INPUT - -4 clock=1472684 state=9
+DIAG: INPUT + -6 clock=1473676 state=9
+DIAG: INPUT - -6 clock=1473836 state=9
+DIAG: INPUT + -2 clock=1474924 state=6
+DIAG: INPUT - -2 clock=1475052 state=6
+DIAG: INPUT + -2 clock=1475148 state=6
+DIAG: INPUT - -2 clock=1475244 state=6
+DIAG: INPUT + -2 clock=1475340 state=6
+DIAG: INPUT - -2 clock=1475436 state=6
+DIAG: INPUT + -5 clock=1475500 state=6
+DIAG: INPUT - -5 clock=1475660 state=6
+DIAG: INPUT + -2 clock=1475756 state=6
+DIAG: INPUT - -2 clock=1475916 state=6
+DIAG: INPUT + -5 clock=1476172 state=6
+DIAG: INPUT - -5 clock=1476332 state=7
+DIAG: INPUT + -2 clock=1476364 state=7
+DIAG: INPUT - -2 clock=1476524 state=7
+DIAG: INPUT + -2 clock=1476652 state=7
+DIAG: INPUT - -2 clock=1476716 state=7
+DIAG: INPUT + -2 clock=1476812 state=7
+DIAG: INPUT - -2 clock=1476908 state=7
+DIAG: INPUT + -7 clock=1477580 state=7
+DIAG: INPUT - -7 clock=1477740 state=7
+DIAG: INPUT + -4 clock=1478028 state=7
+DIAG: INPUT - -4 clock=1478156 state=7
+DIAG: INPUT + -5 clock=1478412 state=7
+DIAG: game requested exit via hostQuit
+DIAG: GAME THREAD RETURNED NORMALLY
+DIAG: scheduler stopped at gameState=2
