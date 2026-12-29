@@ -1,0 +1,39 @@
+{
+  "$schema": "https://recomplauncher.com/schema/recomplauncher.json",
+  "format": 1,
+  "repo": "RickyCage/crash-bandicoot-mutant-island-remastered",
+  "name": "Crash Bandicoot: Mutant Island Remastered",
+  "inputs": [
+    {
+      "id": "game",
+      "role": "game",
+      "label": "Sua copia original de Crash Bandicoot: Mutant Island (J2ME 1.0.1, 352x416) em .jar",
+      "help": "Forneca um JAR obtido legalmente. O projeto nao distribui os arquivos do jogo.",
+      "formats": [
+        {
+          "type": "file",
+          "extensions": [
+            "jar"
+          ]
+        }
+      ]
+    }
+  ],
+  "start": {
+    "program": [
+      "bin/crash_mutant_island.exe"
+    ],
+    "args": [
+      "--jar",
+      "{input:game}",
+      "--save-dir",
+      "{data}/saves",
+      "--config",
+      "{data}/settings.ini"
+    ],
+    "opens": "game"
+  },
+  "saves": [
+    "{data}/saves"
+  ]
+}

@@ -79,7 +79,13 @@ The launcher checks the selected JAR and copies it into the local game folder. N
 - Readme, provenance notice and third-party license
 - SHA256 integrity information
 
-This repository distributes the compiled port. Source code is not included.
+The **v1.0.0 download** contains the compiled port; the game JAR is not included.
+
+### Source code / Código-fonte
+
+The native Windows port source and build tools, including the **DualShock 4 (PS4) development update**, are available in the [source branch](https://github.com/RickyCage/crash-bandicoot-mutant-island-remastered/tree/main). See [building instructions](BUILDING.md) and [PS4 controls](CONTROLS-PS4.md) in that branch.
+
+The existing **v1.0.0 release remains unchanged**. Original game assets and generated game code are not distributed in this repository; compiling requires your own compatible JAR.
 
 ## Português Brasil
 

@@ -1,0 +1,18 @@
+name: Public source and original menu integrity
+
+on:
+  pull_request:
+  push:
+    branches:
+      - final-ps4-source-from-approved-build
+      - main
+
+jobs:
+  verify-sanitized-sources:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify original menu and absence of JAR-derived assets
+        run: python3 tools/verify_public_source.py
