@@ -79,7 +79,7 @@ The launcher checks the selected JAR and copies it into the local game folder. N
 - Readme, provenance notice and third-party license
 - SHA256 integrity information
 
-This repository distributes the compiled port. Source code is not included.
+This repository contains the native port tooling and source code alongside the published Windows release. **The original game JAR and recovered game sources are not included.** See [BUILDING.md](BUILDING.md) for build instructions, prerequisites and the current clean-build limitations.
 
 ## Português Brasil
 
