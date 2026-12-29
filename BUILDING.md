@@ -48,7 +48,7 @@ python kit/j2pk.py translate
 
 ## PlayStation 4 controller (experimental)
 
-The native Win32 host now includes a DirectInput-compatible **WinMM joystick fallback** for recognized DualShock 4 devices. This adds button, D-pad and left analog support without requiring DS4Windows on compatible USB/Bluetooth drivers. **A physical DualShock 4 has not been tested**; vibration is not implemented in this fallback. See [CONTROLS-PS4.md](CONTROLS-PS4.md). The six automated tests, including synthetic DS4 input conversion, passed in the isolated build.
+The native Win32 host now includes a DirectInput-compatible **WinMM joystick fallback** for recognized DualShock 4 devices. This adds button, D-pad and left analog support without requiring DS4Windows on compatible USB/Bluetooth drivers. **The first WinMM-only test failed on the owner's USB controller**, so the host now reads the Sony HID controller directly through Windows Raw Input (USB report 0x01 or Bluetooth extended report 0x11), with WinMM as a fallback. A local device probe confirmed the physical Sony 054C:09CC controller delivers USB input reports; **gameplay and Bluetooth remain unverified**. The seven automated tests, including synthetic Raw Input report decoding, passed in the isolated build. The host also keeps 3D resolution settings visible whenever D3D11 is available, rather than hiding them until 3D content has appeared. Vibration remains unimplemented. See [CONTROLS-PS4.md](CONTROLS-PS4.md).
 
 ## RecompLauncher
 

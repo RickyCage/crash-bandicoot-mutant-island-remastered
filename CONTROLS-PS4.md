@@ -1,6 +1,6 @@
 # PlayStation 4 controller (DualShock 4) — experimental native input
 
-The Windows port now has a **WinMM joystick fallback** for a DualShock 4 reported to Windows as `Wireless Controller` or `DUALSHOCK 4`. It works alongside the existing XInput path, **without requiring DS4Windows** on supported Windows drivers. When an XInput device is present, it takes priority so virtual Xbox devices are not doubled.
+The Windows port now has a **native Windows Raw Input HID path** for Sony DualShock 4 controllers (VID 054C, PID 05C4/09CC/0BA0), with a secondary WinMM joystick fallback. It works alongside the existing XInput path, **without requiring DS4Windows** on supported Windows drivers. When an XInput device is present, it takes priority so virtual Xbox devices are not doubled. This Raw Input path replaces the original experimental WinMM-only attempt, which failed to recognize the owner's physical USB controller.
 
 ## Button mapping
 
@@ -18,14 +18,15 @@ The Windows port now has a **WinMM joystick fallback** for a DualShock 4 reporte
 | D-pad | Directional buttons |
 | Left analog stick | Movement |
 
-**Current limitation:** no native vibration, right-stick action, touchpad or motion input is implemented. Bluetooth and USB depend on how the controller/driver exposes the WinMM joystick. Some drivers may only expose DS4 via HID, in which case a HID/SDL backend is still needed.
+**Current limitation:** no native vibration, right-stick action, touchpad or motion input is implemented. USB uses the Windows HID Raw Input device when available; extended Bluetooth report 0x11 has a decoder but has not been tested on actual Bluetooth hardware. WinMM is only a secondary fallback.
 
 ## Validation
 
 - Native x64 C++ build succeeded with the private, previously generated game source.
-- All **6/6 automated tests passed**, including synthetic DualShock 4 button, D-pad diagonals, stick center, and full travel.
-- A **real physical DualShock 4 via USB and Bluetooth has not yet been tested**. Do not advertise full plug-and-play compatibility as confirmed.
-- The public Release v1.0.0 is unchanged and therefore does not contain this experimental functionality.
+- All **7/7 automated tests passed**, including synthetic DualShock 4 HID USB/Bluetooth report decoding, WinMM mappings, D-pad diagonals, stick center and full travel.
+- The owner's actual USB DualShock 4 (Sony VID 054C, PID 09CC, HID usage 0x05) was enumerated, and a separate Windows Raw Input probe captured **873 genuine 64-byte USB reports** in about 3.5 seconds. This verifies OS-level report access; **in-game controls and Bluetooth still require a human gameplay test**.
+- The previous WinMM-only test failed to recognize the same controller. The next test package uses Raw Input; do not advertise full plug-and-play compatibility until it is confirmed.
+- The public Release v1.0.0 and original FINAL build remain unchanged. This experimental functionality is only in a separate local test package and development branch.
 
 ## Physical acceptance test
 

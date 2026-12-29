@@ -12,6 +12,7 @@
 #include "hd3d.h"
 #include "win32_d3d11.h"
 #include "win32_ds4.h"
+#include "win32_ds4_raw.h"
 
 #include <windows.h>
 #include <objidl.h>
@@ -495,6 +496,40 @@ double g_padRetry = 0;
 UINT g_ds4Device = UINT_MAX;
 JOYCAPSW g_ds4Caps = {};
 double g_ds4Retry = 0;
+PadState g_rawDs4Pad{};
+HANDLE g_rawDs4Handle = nullptr;
+double g_rawDs4At = 0;
+
+void processDualShock4Raw(LPARAM lParam) {
+    const HRAWINPUT handle = reinterpret_cast<HRAWINPUT>(lParam);
+    UINT size = 0;
+    if (GetRawInputData(handle, RID_INPUT, nullptr, &size, sizeof(RAWINPUTHEADER)) != 0 ||
+        size < sizeof(RAWINPUTHEADER)) return;
+    std::vector<std::uint8_t> buffer(size);
+    if (GetRawInputData(handle, RID_INPUT, buffer.data(), &size, sizeof(RAWINPUTHEADER)) != size) return;
+    const RAWINPUT* input = reinterpret_cast<const RAWINPUT*>(buffer.data());
+    if (input->header.dwType != RIM_TYPEHID) return;
+    RID_DEVICE_INFO info{};
+    info.cbSize = sizeof(info);
+    UINT infoSize = sizeof(info);
+    if (GetRawInputDeviceInfoW(input->header.hDevice, RIDI_DEVICEINFO, &info, &infoSize) == UINT(-1) ||
+        info.dwType != RIM_TYPEHID ||
+        !isSonyDualShock4(info.hid.dwVendorId, info.hid.dwProductId)) return;
+    const UINT reportLength = input->data.hid.dwSizeHid;
+    const UINT count = input->data.hid.dwCount;
+    const std::size_t headerSize = offsetof(RAWINPUT, data.hid.bRawData);
+    if (!reportLength || headerSize > size ||
+        std::size_t(reportLength) * count > size - headerSize) return;
+    for (UINT i = 0; i < count; ++i) {
+        PadState parsed{};
+        if (decodeDualShock4Raw(input->data.hid.bRawData + std::size_t(i) * reportLength,
+                                reportLength, parsed)) {
+            g_rawDs4Pad = parsed;
+            g_rawDs4Handle = input->header.hDevice;
+            g_rawDs4At = now();
+        }
+    }
+}
 
 bool pollDualShock4(PadState& pad) {
     if (g_ds4Device == UINT_MAX && now() >= g_ds4Retry) {
@@ -559,6 +594,9 @@ void pollGamepad() {
         if (st.rt > 60) pad.buttons |= PadRT;
         pad.lx = static_cast<float>(st.lx / 32767.0);
         pad.ly = static_cast<float>(st.ly / 32767.0);
+    } else if (g_rawDs4At > 0 && now() - g_rawDs4At < 2.0) {
+        pad = g_rawDs4Pad;
+        found = true;
     } else {
         found = pollDualShock4(pad);
     }
@@ -969,6 +1007,16 @@ LRESULT CALLBACK windowProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
     switch (msg) {
         case WM_CLOSE: g_quit = true; return 0;
         case WM_DESTROY: PostQuitMessage(0); return 0;
+        case WM_INPUT:
+            processDualShock4Raw(lp);
+            return DefWindowProcW(hwnd, msg, wp, lp);
+        case WM_INPUT_DEVICE_CHANGE:
+            if (wp == GIDC_REMOVAL && reinterpret_cast<HANDLE>(lp) == g_rawDs4Handle) {
+                g_rawDs4Handle = nullptr;
+                g_rawDs4At = 0;
+                g_rawDs4Pad = {};
+            }
+            return 0;
         case WM_ERASEBKGND: return 1;
         case WM_PAINT: {
             PAINTSTRUCT ps;
@@ -1222,6 +1270,15 @@ int WINAPI wWinMain(HINSTANCE instance, HINSTANCE, PWSTR, int show) {
     g_window = CreateWindowExW(0, wc.lpszClassName, kTitle, WS_OVERLAPPEDWINDOW, CW_USEDEFAULT, CW_USEDEFAULT,
                                rc.right - rc.left, rc.bottom - rc.top, nullptr, nullptr, instance, nullptr);
     if (!g_window) return 1;
+    // Listen for raw Sony DualShock 4 HID reports. Windows sees the user's
+    // 054C:09CC pad as a HID game controller, not an XInput device.
+    RAWINPUTDEVICE ds4Input{};
+    ds4Input.usUsagePage = 0x01; // Generic Desktop Controls
+    ds4Input.usUsage = 0x05;     // Game Pad
+    ds4Input.dwFlags = RIDEV_INPUTSINK | RIDEV_DEVNOTIFY;
+    ds4Input.hwndTarget = g_window;
+    if (!RegisterRawInputDevices(&ds4Input, 1, sizeof(ds4Input)))
+        g_log.push_back("DualShock 4 Raw Input registration failed");
 
     {
         std::string error;
@@ -1320,7 +1377,9 @@ int WINAPI wWinMain(HINSTANCE instance, HINSTANCE, PWSTR, int show) {
 #endif
         if (g_pcOptions) pcShow(); // persistent menu, even when the pad connects
         j2me::hd3d::setEnabled(d3d::ready() && g_settings.resolution3d != 1);
-        g_hd3dOffered = d3d::ready() && j2me::hd3d::used();
+        // Keep 3D resolution and anti-aliasing options visible whenever D3D11
+        // is available. Previously they vanished until 3D content was detected.
+        g_hd3dOffered = d3d::ready();
         const double t = now();
         double dt = t - last;
         last = t;
