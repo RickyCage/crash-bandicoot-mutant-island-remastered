@@ -10,6 +10,10 @@
 - [x] Check original FINAL distribution: 15/16 files unchanged; only game EXE replaced in the test copy.
 - [x] Confirm user acceptance of PS4 controller working perfectly in this test copy.
 - [x] Prepare a separate source-only Git branch with original game JAR, derived C++, Java and artwork excluded.
+- [x] Create a private Recomp Launcher local-build test folder and ZIP from the **exact owner-approved FINAL + PS4 executable**, original wooden-menu files and manifest; do not upload this copyrighted-artwork test package.
+- [x] Smoke-test the private local-build folder using the player's own JAR: game stayed running, settings file was created, and the package contained **zero JAR files**.
+- [x] Add a source-integrity guard and CI workflow: verify original FINAL menu code hasn't changed, block accidental inclusion of original game files, and check the launch/save manifest.
+- [x] Check current Recomp Launcher documentation: public code, release ZIP with its manifest, and no shipped game assets are required for listing. A private local-build test is not public-release validation.
 
 ## Pending — do NOT publish a new official Release yet
 

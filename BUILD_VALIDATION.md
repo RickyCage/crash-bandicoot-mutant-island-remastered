@@ -31,3 +31,15 @@ The sanitized Git checkout was copied to a separate short-path QA directory on d
 The QA caught one missing public build prerequisite: `kit/build/build.bat` and its companion build scripts had been excluded by the old directory-wide ignore rule. Six original, generic build-script files were restored for the public source branch and must be explicitly tracked. The privately generated files are still ignored.
 
 This is source/build verification, **not** confirmation that a no-assets ZIP reproduces the owner-approved wooden menu. No new public Release has been published.
+
+## Recomp Launcher private local-build smoke test
+
+A separate **PRIVATE, not-for-upload** Recomp Launcher folder and ZIP were assembled from the user-approved FINAL + PS4 game executable, its existing wooden menu art and font bitmap, the native engine checker, and the Format 1 manifest. The original game JAR was **not** placed in the folder or ZIP (10 archive entries, zero JARs). The game executable SHA-256 was identical to the previously accepted FINAL + PS4 distribution.
+
+The assembled game was started from this independent folder using the user's original JAR as a CLI argument and isolated settings/save paths. It remained running and generated its settings file. This smoke test does **not** establish that the Recomp Launcher GUI itself has completed installation or that the game files can legally be distributed.
+
+## Public-source integrity check
+
+Run `python tools/verify_public_source.py`. The test verifies tracked source paths (no original game JAR, decompiled Java, generated game C++, private font BMPs or binaries), the approved FINAL wooden-menu source fingerprint (allowing only the build-time missing-private-header guard), the included build scripts and the Recomp Launcher launch/save contract. GitHub Actions also runs this check on source changes.
+
+The existing three launcher artwork files in the public repository are **not cleared by this check**; their ownership and license must still be reviewed before a release.
