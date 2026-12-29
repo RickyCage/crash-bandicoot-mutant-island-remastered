@@ -42,3 +42,11 @@ This branch deliberately does **not** contain the recent `menu_assets_generator.
 The manifest passes `--jar {input:game}`, `--save-dir {data}/saves`, and `--config {data}/settings.ini`. The manifest was previously checked in local development, but **the final-based PS4 release candidate still needs end-to-end installation verification**.
 
 Publishing the port source is not itself permission to distribute any game assets, proprietary derived code, or third-party components. Review `NOTICE.md`, `RELEASE_CHECKLIST.md` and third-party licenses.
+
+## Why the original graphical launcher does not open inside RecompLauncher
+
+The original standalone `CrashMutantIsland.exe` is the illustrated window with game-file picker, scale/full-screen and language controls. **Do not delete or replace it in the independent FINAL distribution.**
+
+When playing from RecompLauncher, `recomplauncher.json` intentionally starts `bin/crash_mutant_island.exe` directly and passes the user's JAR as `--jar {input:game}` plus managed save/config locations. RecompLauncher itself handles selecting or remembering the original game file. Consequently the separate graphical launcher is **skipped by design**, not missing from the user's original FINAL build. The game's own Display settings remain available during play.
+
+A **private-only** combined test ZIP named `Crash FINAL PS4 - RECOMP + LAUNCHER - PRIVADO.zip` contains the original standalone launcher **as an optional separate way to start**, while keeping the RecompLauncher entry point unchanged. This ZIP also has original-game-derived bitmaps and must not be publicly distributed. Never change the public manifest to point at the graphical launcher just to make it appear: that bypasses managed JAR arguments, saves and launch expectations.
