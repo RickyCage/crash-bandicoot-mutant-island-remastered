@@ -187,7 +187,7 @@ struct CrashOptionsUi {
         // into a bitmap atlas by the J2ME runtime. It is not a Windows font.
         auto str=[&](int x,int y,int size,const std::string& text,bool center=false,
                      COLORREF color=RGB(255,255,255),int limit=0){
-            if(originalFont) {
+            if(originalFont && !kCrashOriginalAlphabet.empty()) {
                 HDC glyphDc=CreateCompatibleDC(dc);
                 HGDIOBJ oldGlyphBmp=SelectObject(glyphDc,originalFont);
                 int textPixels=0;

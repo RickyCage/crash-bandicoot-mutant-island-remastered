@@ -31,3 +31,7 @@ The Windows port now has a **native Windows Raw Input HID path** for Sony DualSh
 ## Physical acceptance test
 
 On a Windows PC, connect the DualShock 4 via USB without DS4Windows, then separately via Bluetooth. In the new development build check movement, jump, options, pause, D-pad, stick center/deadzone, disconnection, reconnection, and that Xbox control input still works. Report the recognized product name and Windows version if it does not connect.
+
+## Menu regression fixed in test 3
+
+The first DS4 test build showed a wooden menu with no labels because the sanitized public build intentionally excluded the JAR-derived `crash_original_font_metrics.h`, but the UI entered the custom sprite-font path whenever `crash_original_font.bmp` existed. The missing glyph alphabet meant nothing was drawn. The host now switches to Windows-font fallback when glyph metadata is unavailable. For the owner's private test binary, the original locally generated font-metrics header is supplied privately during compilation, restoring the original Crash glyphs. No game-derived header has been committed. The change was rebuilt with **7/7 tests passing**, and the owner's original FINAL binary hash was verified unchanged. **In-game visual appearance still requires human confirmation.**
