@@ -11,6 +11,8 @@ Status: **draft / not yet approved** (29 December 2026).
 - [x] Clean JAR -> Java -> native C++ translation from checked-in public source plus the owner's own JAR succeeded. 49 generated C++ files exactly matched the existing private generation.
 - [x] Clean Windows x64 build completed; seven out of seven CTests passed with current development sources.
 - [x] Two headless engine-state runs matched the published checker trace (180 and 240 ticks, different seeds).
+- [x] Created and tested a repeatable asset-free RecompLauncher ZIP packer: `tools/package_recomplauncher.ps1`. A local RC2 ZIP contains exactly 4 entries, with 0 JARs and 0 original-game graphics; no public upload was performed.
+- [x] Also prepared a **private-only** 8-file RecompLauncher ZIP from the owner's previously validated PS4 build, omitting the original JAR but containing private game-derived wooden-menu artwork. **NEVER publish that private ZIP**.
 
 ## Release blockers
 

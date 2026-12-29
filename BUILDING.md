@@ -60,6 +60,16 @@ bin/crash_mutant_island.exe --jar {input:game} --save-dir {data}/saves --config 
 
 That file belongs **inside the downloadable release ZIP**; including it in the source repository alone is not enough to activate it in an installed release.
 
+### Reproducible packaging for RecompLauncher
+
+After a successful Release build with your own JAR, make an **asset-free candidate** using the checked-in packer. The output path must be outside the Git repository:
+
+```powershell
+.\tools\package_recomplauncher.ps1 -BuildDir ".\cb\port\build\Release" -OutputZip "D:\Crash-Remastered-Recomp-RC.zip"
+```
+
+The packer validates the Format 1 launch contract, checks the required compiled EXE, produces ZIP entries with forward slashes, and verifies that the archive has **only four files**: `recomplauncher.json`, the native EXE under `bin/`, FidelityFX license text, and a test notice. **No original JAR, game bitmap/audio resources, saves or screenshot files are included**. The no-asset candidate uses the functional but visually simplified fallback pause/options menu. Do **not** upload a private approved build with original-game-derived wood or font sprites; those assets must first be regenerated on the player's own computer or otherwise cleared for distribution. This packaging step does not constitute legal clearance or RecompLauncher approval.
+
 ## Legal
 
 The original game remains the property of its rightsholders. This source tree does not grant rights to the original game. Third-party sources keep their respective notices (including FidelityFX and xBRZ). Review those terms before redistribution.
