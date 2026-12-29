@@ -6,6 +6,8 @@
 #include "game_gen.h"
 namespace j2me { void fontMetricsChars(const std::vector<int>& chars); } // runtime/midp.h
 #include "host_util.h"
+#include "menu_assets_generator.h"
+#include <filesystem>
 #include <cstdio>
 #include <cstdlib>
 #include <cstring>
@@ -55,6 +57,8 @@ static void traceThrow(const char* kind) {
 
 namespace {
 std::string g_data = j2mehost::kCheckDataDir;
+std::map<std::string,std::vector<std::uint8_t>> g_jarResources;
+std::string g_sourceJarHash;
 std::map<std::string, std::vector<std::uint8_t>> g_saves;
 std::string g_saveIn, g_saveOut;
 bool g_audio[2] = {}; // per channel (midp.h AudioChannel): started and not stopped
@@ -79,7 +83,7 @@ int sampleRows(int page) {
 const char* const kSaveName = j2mehost::kSaveRecord;
 
 bool readFile(const std::string& path, std::vector<std::uint8_t>& out) {
-    std::ifstream in(path, std::ios::binary);
+    std::ifstream in(std::filesystem::u8path(path), std::ios::binary);
     if (!in) return false;
     out.assign(std::istreambuf_iterator<char>(in), std::istreambuf_iterator<char>());
     return true;
@@ -87,7 +91,7 @@ bool readFile(const std::string& path, std::vector<std::uint8_t>& out) {
 }
 
 namespace j2me {
-bool hostReadResource(const std::string& name, std::vector<std::uint8_t>& out) { return readFile(g_data + "/" + name, out); }
+bool hostReadResource(const std::string& name, std::vector<std::uint8_t>& out) { if(!g_jarResources.empty()){auto i=g_jarResources.find(name);if(i==g_jarResources.end())return false;out=i->second;return true;}return readFile(g_data + "/" + name, out); }
 void hostLog(const std::string& line) { if (!g_quiet) std::fprintf(stderr, "[game] %s\n", line.c_str()); }
 bool hostLoadSave(const std::string& name, std::vector<std::uint8_t>& out) {
     auto it = g_saves.find(name);
@@ -148,10 +152,12 @@ static void writePpm(const std::string& path) {
     }
 }
 
-int main(int argc, char** argv) {
+static int checkerMain(int argc, char** argv) {
     int ticks = 100, dumpTick = -1, callsTick = -1, probeGrabAt = -1, width = gameapi::kBaseWidth, woodAt=-1, woodIndex=0, crashFontAt=-1;
     long long seed = 12345;
-    std::string script, trace, dumpPath, fontsPath, callsPath, fontChars, crashFontFile;
+    std::string script, trace, dumpPath, fontsPath, callsPath, fontChars, crashFontFile, jarPath, menuAssetDir;
+    int menuAssetAt=-1;
+    std::vector<std::uint32_t> fontAssetPixels,woodOriginalPixels;
     std::multimap<int, std::string> shots;
     bool describe = false, interpolation = false, inputBuffer = false, verifyReplay = false, optionsMenu = false, portrait = false, probeInterfaceI = false;
     std::multimap<int, std::string> midShots;
@@ -160,6 +166,8 @@ int main(int argc, char** argv) {
         std::string a = argv[i];
         auto next = [&]() -> std::string { if (i + 1 >= argc) { std::fprintf(stderr, "missing value for %s\n", a.c_str()); std::exit(2); } return argv[++i]; };
         if (a == "--data") g_data = next();
+        else if (a == "--jar") jarPath = next();
+        else if (a == "--generate-menu-assets") {menuAssetDir = next();width=740;ticks=565;woodAt=550;woodIndex=0;crashFontAt=300;menuAssetAt=562;}
         else if (a == "--ticks") ticks = std::atoi(next().c_str());
         else if (a == "--seed") seed = std::atoll(next().c_str());
         else if (a == "--script") script = next();
@@ -190,6 +198,16 @@ int main(int argc, char** argv) {
         else if (a == "--sample-settings") g_samplePages = true; // stand-in settings pages for the options screen
         else if (a == "--hide-game-touch") g_gameTouch = false; // the game's own touch buttons hidden (screenshots)
         else { std::fprintf(stderr, "unknown option %s\n", a.c_str()); return 2; }
+    }
+    if (!jarPath.empty()) {
+        std::vector<std::uint8_t> bytes;
+        if (!readFile(jarPath, bytes)) { std::fprintf(stderr,"Cannot read original JAR\\n"); return 2; }
+        g_sourceJarHash=j2mehost::sha256Hex(bytes);
+        std::vector<j2mehost::ZipEntry> entries;
+        std::string error;
+        if (!j2mehost::readZip(bytes, entries, error)) { std::fprintf(stderr,"JAR error: %s\\n",error.c_str()); return 2; }
+        for (auto& entry: entries) g_jarResources.emplace(std::move(entry.name),std::move(entry.data));
+        if (g_jarResources.empty()) {std::fprintf(stderr,"Empty original JAR\\n");return 2;}
     }
     if (!g_saveIn.empty()) {
         std::vector<std::uint8_t> bytes;
@@ -283,7 +301,16 @@ int main(int argc, char** argv) {
             j2me::v::g_i=6;
             j2me::v::t_v(woodIndex);
         }
+        // During JAR-only menu extraction, capture unselected planks and
+        // then move the original menu highlight down before sampling row 112.
+        if(menuAssetAt>=0 && t==557)gameapi::keyPressed(-2);
+        if(menuAssetAt>=0 && t==558)gameapi::keyReleased(-2);
         gameapi::tick();
+        if(menuAssetAt>=0 && t==552) {
+            gameapi::Frame image=gameapi::frame();
+            if(image.pixels && image.width==740 && image.height==416)
+                woodOriginalPixels.assign(image.pixels,image.pixels+std::size_t(740)*416);
+        }
         if(t==crashFontAt) {
             const std::string charset="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 /:.-+()#%*?_";
             const int cols=16, cellW=30, cellH=29;
@@ -296,15 +323,25 @@ int main(int argc, char** argv) {
                 const int y=(k/cols)*cellH+cellH/2;
                 j2me::v::m_a_GraphicsStringIII(gfx,j2me::jstr(std::string(1,charset[k])),x,y,3);
             }
-            FILE* f=std::fopen(crashFontFile.c_str(),"wb");
-            std::fprintf(f,"P6\n%d %d\n255\n",sw,sh);
+            fontAssetPixels=atlas->pixels;
+            FILE* f=crashFontFile.empty()?nullptr:std::fopen(crashFontFile.c_str(),"wb");
+            if(f)std::fprintf(f,"P6\n%d %d\n255\n",sw,sh);
             for(auto pixel:atlas->pixels) {
-                std::fputc((pixel>>16)&255,f);std::fputc((pixel>>8)&255,f);std::fputc(pixel&255,f);
+                if(f){std::fputc((pixel>>16)&255,f);std::fputc((pixel>>8)&255,f);std::fputc(pixel&255,f);}
             }
-            std::fclose(f);
+            if(f)std::fclose(f);
             std::fprintf(stderr,"CRASH FONT ATLAS letters=%d dims=%dx%d\n",int(charset.size()),sw,sh);
         }
         if(t==woodAt+10)std::fprintf(stderr,"WOOD AFTER state=%d ay=%d\n",j2me::v::g_i,j2me::v::ay_i);
+        if (t == menuAssetAt) {
+            gameapi::Frame current=gameapi::frame();
+            if(fontAssetPixels.empty()||!current.pixels||!menuassets::generate(std::filesystem::u8path(menuAssetDir),fontAssetPixels,480,145,
+                     woodOriginalPixels, std::vector<std::uint32_t>(current.pixels,current.pixels + std::size_t(current.width)*current.height),current.width,current.height,g_sourceJarHash)) {
+                std::fprintf(stderr,"Cannot generate private JAR menu assets\\n");return 6;
+            }
+            std::printf("Generated JAR-native wood, apples, font atlas and metrics (no bundled game assets)\\n");
+            return 0;
+        }
         // Regression: execute the exact s.a(ap,int) call that threw when
         // ap was missing its interface i in the C++ model.
         if (t == probeGrabAt) {
@@ -367,3 +404,20 @@ int main(int argc, char** argv) {
     }
     return 0;
 }
+
+#ifdef _WIN32
+int wmain(int argc, wchar_t** args) {
+    std::vector<std::string> utf8;
+    std::vector<char*> argv;
+    for (int i = 0; i < argc; ++i) {
+        const int chars = WideCharToMultiByte(CP_UTF8, 0, args[i], -1, nullptr, 0, nullptr, nullptr);
+        std::string value(chars > 0 ? std::size_t(chars) : 0, '\0');
+        if (chars > 0) {WideCharToMultiByte(CP_UTF8, 0, args[i], -1, value.data(), chars, nullptr, nullptr);value.pop_back();}
+        utf8.emplace_back(std::move(value));
+    }
+    for (auto& value : utf8) argv.push_back(value.data());
+    return checkerMain(argc, argv.data());
+}
+#else
+int main(int argc, char** argv) { return checkerMain(argc, argv); }
+#endif

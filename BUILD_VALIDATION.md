@@ -47,3 +47,11 @@ These traces validate deterministic headless state behavior for two short runs. 
 4. The existing v1.0.0 Release and `main` branch should remain unmodified until the updated package and licenses are cleared.
 
 The above evidence supports **successful clean JAR-to-native source generation and compilation**, with limited engine-state equivalence and a physically validated PS4 test. It does not by itself confer permission to distribute copyrighted content.
+
+## First-launch menu reconstruction from the player's JAR
+
+A Windows-native helper built from the same translated J2ME engine now accepts `--jar <user-file> --generate-menu-assets <private-directory>`. On first launch, the host creates its private menu directory, runs the helper in a hidden child process, and reloads the resulting BMPs and glyph metadata. A marker stores the JAR SHA-256; matching JARs reuse the cache, a changed JAR regenerates it. No Python, emulator, installer, embedded artwork or internet access is needed at player runtime.
+
+**Test evidence:** the owner-supplied original JAR was passed into the rebuilt helper and to the game's actual Win32 startup path. The startup path generated six private menu files successfully. Pixel comparisons against the owner's previously validated private artwork showed an **identical 480×145 original J2ME font atlas (0 pixels different)**, a wooden menu background **98.06% of pixels identical**, and both Wumpa apple crops **97.32% of pixels identical**. The remaining wood differences arise from slightly different menu highlight/capture frames. Only the owner can confirm whether the on-screen look is satisfactory.
+
+A new RC4 candidate was assembled with the Windows engine, native asset helper, Format 1 manifest, README and FidelityFX license, **five entries and zero JAR/bitmap/game-derived asset files**. The local ZIP integrity check passed. It is a candidate only, not a publicly published Release or an officially approved RecompLauncher package. See `RELEASE_CHECKLIST.md`.

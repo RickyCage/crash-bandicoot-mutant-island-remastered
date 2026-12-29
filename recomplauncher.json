@@ -29,7 +29,9 @@
                                "--save-dir",
                                "{data}/saves",
                                "--config",
-                               "{data}/settings.ini"
+                               "{data}/settings.ini",
+                               "--art-dir",
+                               "{data}/menu-art"
                            ],
                   "opens":  "game"
               },
