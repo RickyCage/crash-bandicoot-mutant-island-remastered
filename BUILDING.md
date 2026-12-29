@@ -46,6 +46,10 @@ python kit/j2pk.py translate
 
 **Build verification status (29 Dec 2026):** The Windows launcher, native engine and checker **successfully compiled in an isolated short-path workspace** after privately supplying 51 previously generated C++ sources from the owner's original JAR; all **5/5 CTest tests passed**. This verifies the checked-in host/kit integration against that private generation, **not** a clean public-source build from a new JAR. The MIDP/CLDC/Nokia stubs have now been fetched from official Maven Central artifacts and their exact SHA-256 pins verified; `j2pk bootstrap` succeeded using a tool cache on drive D:. The subsequent clean JAR-to-source regeneration still needs a successful end-to-end check. The optional original-menu font metadata has a public-source fallback when no metrics header is present; that fallback compiles and passes the same 5 tests, but does not reproduce the original artwork. All three newly compiled EXE hashes differ from the published v1.0.0 binaries. No byte-for-byte or feature-perfect reproducibility is claimed.
 
+## PlayStation 4 controller (experimental)
+
+The native Win32 host now includes a DirectInput-compatible **WinMM joystick fallback** for recognized DualShock 4 devices. This adds button, D-pad and left analog support without requiring DS4Windows on compatible USB/Bluetooth drivers. **A physical DualShock 4 has not been tested**; vibration is not implemented in this fallback. See [CONTROLS-PS4.md](CONTROLS-PS4.md). The six automated tests, including synthetic DS4 input conversion, passed in the isolated build.
+
 ## RecompLauncher
 
 The tested local build uses:

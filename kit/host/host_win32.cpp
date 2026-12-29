@@ -11,6 +11,7 @@
 #include "host_util.h"
 #include "hd3d.h"
 #include "win32_d3d11.h"
+#include "win32_ds4.h"
 
 #include <windows.h>
 #include <objidl.h>
@@ -489,7 +490,38 @@ struct XInputState { DWORD packet; WORD buttons; BYTE lt, rt; SHORT lx, ly, rx, 
 typedef DWORD(WINAPI* XInputGetStateFn)(DWORD, XInputState*);
 XInputGetStateFn g_xinput = nullptr;
 bool g_padConnected = false;
+bool g_xinputActive = false;
 double g_padRetry = 0;
+UINT g_ds4Device = UINT_MAX;
+JOYCAPSW g_ds4Caps = {};
+double g_ds4Retry = 0;
+
+bool pollDualShock4(PadState& pad) {
+    if (g_ds4Device == UINT_MAX && now() >= g_ds4Retry) {
+        g_ds4Retry = now() + 1.0;
+        const UINT count = std::min<UINT>(joyGetNumDevs(), 16);
+        for (UINT i = 0; i < count; ++i) {
+            JOYCAPSW caps{};
+            if (joyGetDevCapsW(i, &caps, sizeof(caps)) == JOYERR_NOERROR &&
+                isDualShock4(caps.szPname)) {
+                g_ds4Device = i;
+                g_ds4Caps = caps;
+                break;
+            }
+        }
+    }
+    if (g_ds4Device == UINT_MAX) return false;
+    JOYINFOEX state{};
+    state.dwSize = sizeof(state);
+    state.dwFlags = JOY_RETURNALL;
+    if (joyGetPosEx(g_ds4Device, &state) != JOYERR_NOERROR) {
+        g_ds4Device = UINT_MAX;
+        g_ds4Retry = now() + 1.0;
+        return false;
+    }
+    pad = ds4ToPad(state, g_ds4Caps);
+    return true;
+}
 
 void loadXInput() {
     for (const wchar_t* dll : {L"xinput1_4.dll", L"xinput1_3.dll", L"xinput9_1_0.dll"}) {
@@ -510,25 +542,33 @@ void crashMenuKey(int vk);
 #endif
 void pcGamepad(const j2mehost::PadState& pad);
 void pollGamepad() {
-    if (!g_xinput) return;
-    if (!g_padConnected && now() < g_padRetry) return; // probing empty slots is slow; retry once a second
-    XInputState st = {};
+    // Prefer XInput (Xbox controllers or a virtual Xbox controller provided by DS4Windows).
+    // Only when no XInput device is present, try a recognized physical DualShock 4.
+    XInputState st{};
     bool found = false;
-    for (DWORD i = 0; i < 4 && !found; ++i) found = g_xinput(i, &st) == ERROR_SUCCESS;
+    if (g_xinput && (g_xinputActive || now() >= g_padRetry)) {
+        for (DWORD i = 0; i < 4 && !found; ++i)
+            found = g_xinput(i, &st) == ERROR_SUCCESS;
+        if (!found) g_padRetry = now() + 1.0;
+    }
+    g_xinputActive = found;
+    PadState pad{};
+    if (found) {
+        pad.buttons = st.buttons; // XInput button masks
+        if (st.lt > 60) pad.buttons |= PadLT;
+        if (st.rt > 60) pad.buttons |= PadRT;
+        pad.lx = static_cast<float>(st.lx / 32767.0);
+        pad.ly = static_cast<float>(st.ly / 32767.0);
+    } else {
+        found = pollDualShock4(pad);
+    }
     if (!found) {
         if (g_padConnected) padDisconnected();
         g_padConnected = false;
-        g_padRetry = now() + 1.0;
         return;
     }
     if (!g_padConnected) overlay("Gamepad connected");
     g_padConnected = true;
-    PadState pad;
-    pad.buttons = st.buttons;  // XInput's masks are host_keys.h's PadButton
-    if (st.lt > 60) pad.buttons |= PadLT;
-    if (st.rt > 60) pad.buttons |= PadRT;
-    pad.lx = static_cast<float>(st.lx / 32767.0);
-    pad.ly = static_cast<float>(st.ly / 32767.0);
 #if GAME_CRASH_INTEGRATED_OPTIONS
     if (g_crashMenu.visible()) { crashMenuPad(pad); return; }
     // Original Nokia focus-loss screen accepts keypad 5, not FIRE (-5).
